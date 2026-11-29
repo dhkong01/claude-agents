@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "indices": {
     "nasdaq": {
       "price": 24129.5,
@@ -9,8 +9,8 @@
       "region": "US"
     },
     "dow": {
-      "price": 50774.9,
-      "change": 591.95,
+      "price": 50774.94,
+      "change": 591.99,
       "change_pct": 1.18,
       "label": "다우존스",
       "region": "US"
@@ -87,5 +87,5 @@
     "mfi_signal": "중립"
   },
   "guru_insights": [],
-  "guru_date": "2026-11-28"
+  "guru_date": "2026-11-29"
 }

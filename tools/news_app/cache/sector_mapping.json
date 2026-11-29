@@ -1,75 +1,66 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "sectors": [
     {
-      "name": "Consumer Discretionary",
-      "direction": "positive",
-      "score": 7.0,
-      "rationale": "미국 연말 쇼핑 시즌을 맞아 베스트바이의 실적 가이던스 상향 및 실속형 소비(Value-hunting) 확산이 유통·소매 섹터 전반에 호재로 작용.",
-      "related_tickers": [
-        "BBY",
-        "WMT",
-        "AMZN"
-      ],
-      "source_regions": [
-        "US"
-      ]
-    },
-    {
       "name": "Semiconductors",
-      "direction": "negative",
-      "score": -4.5,
-      "rationale": "AI 인프라 장기 수요 기대에도 불구하고 대만 TSMC에 대한 외국인 12일 연속 순매도 및 AI 칩 전력 공급 이슈가 단기 수급 부담으로 작용.",
-      "related_tickers": [
-        "TSM",
-        "NVDA"
-      ],
-      "source_regions": [
-        "ASIA"
-      ]
-    },
-    {
-      "name": "Utilities",
       "direction": "positive",
-      "score": 6.0,
-      "rationale": "아시아 지역 내 AI 인프라 확장에 따른 전력 부족 리스크가 부각되며 대만 원전 재가동 투표 등 전력 및 유틸리티 관련 모멘텀 강화.",
+      "score": 8.5,
+      "rationale": "미국의 AI 트레이드 재개(엔비디아, 마이크론 강세)와 대만의 AI 반도체 수요 폭증, 한국 용인 반도체 클러스터 지원책 등 미·아시아 전반의 강력한 AI 수요가 호재로 작용함.",
       "related_tickers": [
-        "CEG",
-        "VST"
+        "NVDA",
+        "MU",
+        "TSM"
       ],
       "source_regions": [
+        "US",
         "ASIA"
       ]
     },
     {
       "name": "Technology",
       "direction": "positive",
-      "score": 5.0,
-      "rationale": "유럽 대표 소프트웨어 기업 SAP가 AI 전환 가속화를 위해 1만 명 규모 대규모 인력 구조조정을 추진하며 비용 효율화 기대감 상승.",
+      "score": 7.5,
+      "rationale": "블랙프라이데이 전자제품 수요 지출 증가 및 AI 관련 주요 종목 반등에 힘입어 긍정적인 투자 심리가 유지됨.",
       "related_tickers": [
-        "SAP"
+        "NVDA",
+        "MSFT"
       ],
       "source_regions": [
-        "EUROPE"
+        "US"
       ]
     },
     {
-      "name": "Healthcare",
+      "name": "Consumer Discretionary",
       "direction": "positive",
-      "score": 4.5,
-      "rationale": "미·중 통상 압박 속에서도 바이엘의 베이징 대규모 투자 등 아시아 시장 진출 및 헬스케어 투자 모멘텀 유지.",
+      "score": 6.5,
+      "rationale": "미국 블랙프라이데이 쇼핑 시즌의 견조한 소비 실적과 일본·중국 유통 기업들의 글로벌 해외 진출 확대가 긍정적 요인으로 작용함.",
       "related_tickers": [
-        "BAYRY"
+        "AMZN",
+        "BABA"
       ],
       "source_regions": [
+        "US",
         "ASIA"
+      ]
+    },
+    {
+      "name": "Financials",
+      "direction": "negative",
+      "score": -6.0,
+      "rationale": "S&P의 프랑스 국가신용등급 전망 하향(부정적) 조치로 유로존 핵심국의 재정 우려 및 금융 리스크가 고조됨.",
+      "related_tickers": [
+        "BNP",
+        "GLE"
+      ],
+      "source_regions": [
+        "EUROPE"
       ]
     }
   ],
   "conflicting_signals": [
     {
-      "sector": "Energy",
-      "note": "유럽은 에너지 가격 하락으로 인한 인플레이션 둔화로 유가 및 관련 기업에 하방 압력이 존재하는 반면, 아시아는 AI 전력 공급 이슈로 인한 에너지 리소스 확보 필요성이 대두되며 지역 간 온도차가 존재함."
+      "sector": "Industrials",
+      "note": "아시아는 중국 중장비 해외 공략 및 일본 방위·우주 안보 강화 등 긍정적 모멘텀이 존재하는 반면, 유럽은 독일 노조 임금 인상 타협 및 감원, 지정학적 리스크로 인한 항공사 파산 등 산업 경쟁력 약화 우려가 대립함."
     }
   ]
 }

@@ -1,9 +1,51 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "region": "ASIA",
   "countries": {
     "KR": {
       "headlines": [
+        {
+          "title": "“후~ 한숨만 나와, 안그래도 살림살이 빡빡한데”…택시비·가스비·수도료 인상",
+          "summary": "택시 기본요금 최대 700원 인상 상하수도·도시가스·주차요금도 ‘들썩’ 누적 적자에 요금 현실화 불가피중동 전쟁으로 인한 물가 불안과 경기 침체 등으로 한동안 인상을 미뤄왔던 지방..",
+          "link": "https://www.mk.co.kr/news/economy/12220831",
+          "source": "매일경제"
+        },
+        {
+          "title": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다",
+          "summary": "여당, 대부업법 개정안 논의 검사 범위·인력 확충은 과제지방자치단체 등록 대부업체의 일탈 사례가 계속 나오면서, 금융당국의 감독권 안에 두도록 하는 법 개정이 추진되고 있다. 금융..",
+          "link": "https://www.mk.co.kr/news/economy/12220817",
+          "source": "매일경제"
+        },
+        {
+          "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI",
+          "summary": "황현천 카카오뱅크 AI서비스개발팀장 AX공로로 ‘금융의 날’ 표창 카카오뱅크 AI모임통장 비서 대화 맥락 사람처럼 파악하게 행원 가르치듯 일일이 교육“고객 접점에 있는 행원을 키..",
+          "link": "https://www.mk.co.kr/news/society/12220805",
+          "source": "매일경제"
+        },
+        {
+          "title": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
+          "summary": "주가연계신탁 시장 주도권 넘어가 은행 수탁액 급감…증권사는 증가 시장 위축 속 업권별 흐름 엇갈려 은행은 주식형 신탁서 입지 확대홍콩 H지수 주가연계증권(ELS) 대규모 손실 사태..",
+          "link": "https://www.mk.co.kr/news/economy/12220801",
+          "source": "매일경제"
+        },
+        {
+          "title": "금융인재개발원, 제주서 ‘금융왕 선발대회’ 열어…“실생활 금융 역량 평가”",
+          "summary": "제주 지역 청소년들이 금융 지식과 경제적 사고력을 겨루는 자리가 마련돼 관심을 끈다. 한국금융인재개발원은 제주중앙중학교에서 ‘금융왕 선발대회 in 제주’를 개최했다고 28일 밝혔다..",
+          "link": "https://www.mk.co.kr/news/economy/12220733",
+          "source": "매일경제"
+        },
+        {
+          "title": "“내 아내는 9만5천원 받고 나는 왜 5만원?”…실손 세대 따라 보험금 달랐다",
+          "summary": "손보사 4곳 독감관련 보험금 지급 작년 1253억…전년 3배 웃돌아 올해는 같은 기간대비 35% 감소본격적인 겨울철을 앞두고 독감 치료비에 대한 관심이 높아지고 있다. 독감 검사부..",
+          "link": "https://www.mk.co.kr/news/economy/12220697",
+          "source": "매일경제"
+        },
+        {
+          "title": "“눈물 머금고 예금 깼는데 괜히 머금었습니다”…이자 손해 줄이는 방법",
+          "summary": "필요한 금액만 제하는 예금 일부해지 서비스 잔액에 기존 금리 적용연 3%의 금리를 적용하는 1년 만기 정기예금에 5000만원을 넣어둔 A씨. 가입 6개월 만에 급하게 500만원이 ..",
+          "link": "https://www.mk.co.kr/news/economy/12220684",
+          "source": "매일경제"
+        },
         {
           "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
           "summary": "외국인 관광객은 달러 스테이블코인으로 결제하고 국내 가맹점은 원화로 대금을 받는다. BC카드가 지난 8월 미국 코인베이스, 국내 디지털자산 기업 웨이브릿지와 검증한 결제 방식이다...",
@@ -21,54 +63,60 @@
           "summary": "세계 물가상승률 4.9%로 재상승 美 성장률 4.3%·근원 PCE 3.3% ECB, 지난달에도 금리인상 검토 日 경기 역성장에도 물가 잡기 무게 고유가에 AI 투자發 수요까지 가세..",
           "link": "https://www.mk.co.kr/news/world/12220621",
           "source": "매일경제"
-        },
-        {
-          "title": "그들이 지갑을 열면 세계 경제가 ‘들썩’ … 블프에 담긴 비밀",
-          "summary": "글로벌 경제 쥐락펴락 소비대국 미국의 이면미국 최대 쇼핑 행사인 블랙프라이데이가 돌아왔습니다. 블랙프라이데이는 매년 11월 넷째 목요일인 추수감사절(Thanksgiving Day)..",
-          "link": "https://www.mk.co.kr/news/economy/12220288",
-          "source": "매일경제"
-        },
-        {
-          "title": "3개월만에 202조원 사라진 국민연금 적립금…국내주식 하락률 가장 컸다",
-          "summary": "3개월만 1866조원서 10.8% 줄어 국내주식 수익률 40.99%P 깎이고 해외주식·해외채권·대체투자도 뚝 기금운용 韓주식 비중 2.9%P 줄여국민연금 기금적립금이 국내외 증시 ..",
-          "link": "https://www.mk.co.kr/news/economy/12220533",
-          "source": "매일경제"
-        },
-        {
-          "title": "학계 \"104조 빚내 재정저수지 만들면 안돼\"",
-          "summary": "미래대응기금을 놓고 청와대와 경제·재정학계 간 장외 설전이 강해지고 있다. 그동안 정치권 일각에서는 야당을 중심으로 미래대응기금에 대해 \"정권이 필요한 대로 꺼내 쓸 수 있는 쌈짓..",
-          "link": "https://www.mk.co.kr/news/economy/12220471",
-          "source": "매일경제"
-        },
-        {
-          "title": "박홍근 “미래대응기금, 연기금투자풀에 여유자금 위탁 검토”",
-          "summary": "연기금투자풀 출범 25주년 행사 25년 새 위탁 규모 50배 성장 우수기관 공로패·감사패 수여박홍근 기획예산처 장관이 27일 “미래대응기금도 자산운용 체계를 안정적으로 구축하기 전..",
-          "link": "https://www.mk.co.kr/news/economy/12220465",
-          "source": "매일경제"
-        },
-        {
-          "title": "김정관 산업장관 “R&D 노동특례 늦어지면 청년 일자리 잃을 것”",
-          "summary": "中 기술혁신 속도에 위기감 첨단산업 R&D 인력 한정 특례 충분한 휴식·정당한 보상 전제 노동부는 현행 제도 유지 무게김정관 산업통상부 장관이 초광역특구법(메가특구법)에 담긴 연구..",
-          "link": "https://www.mk.co.kr/news/economy/12220464",
-          "source": "매일경제"
-        },
-        {
-          "title": "환율, 물가가 먼저…한은 총재 통화정책에 ‘주가’는 후순위였다 [BOK WATCHER]",
-          "summary": "신현송 총재 취임 후 성적표‘환율 →물가 →주가’ 신현송 한국은행 총재가 통화정책을 펼 때 고려하는 순서로 관측되는 부분이다. 한국은행 금융통화위원회는 11월 26일 올해 마지막 ..",
-          "link": "https://www.mk.co.kr/news/economy/12220459",
-          "source": "매일경제"
-        },
-        {
-          "title": "국회 예비심사없이 훑은 162조 미래기금…결국 비공개 소소위서 담판 전망",
-          "summary": "공식 소위 심사서 여야 모두 부실 편성 지적 국토부는 전날 자료 부실로 26분 만에 퇴장 아동기본수당은 일반회계 이관 거론 일반회계 보류 120건과 주말 감·증액 일부 지방 일반재..",
-          "link": "https://www.mk.co.kr/news/economy/12220447",
-          "source": "매일경제"
         }
       ],
-      "summary": "한국은행의 매파적 통화정책 기조와 환율 방어 우선 전략 속에서 국민연금 적립금 급감 및 162조 원 규모의 미래대응기금을 둘러싼 정치권·학계의 재정 건전성 공방이 심화되고 있습니다."
+      "summary": "공공요금 인상 압박과 글로벌 긴축 우려가 겹치는 가운데, 용인 반도체 클러스터 송전망 확충에 따른 민심 수습용 지원책이 가시화되고 있습니다."
     },
     "JP": {
       "headlines": [
+        {
+          "title": "From family noodle stall to three Michelin stars",
+          "summary": "",
+          "link": "https://asia.nikkei.com/life-arts/life/eat-drink/from-family-noodle-stall-to-three-michelin-stars",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/markets/china-debt-crunch/hong-kong-exchange-to-delist-china-evergrande-ev-unit-over-missing-earnings",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Who benefits most from Singapore's Saudi oil deal?",
+          "summary": "",
+          "link": "https://asia.nikkei.com/opinion/who-benefits-most-from-singapore-s-saudi-oil-deal",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/retail/japan-s-workman-to-open-30-taiwan-stores-by-2030-in-overseas-first",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Mitsubishi Corp. sidesteps China risk with Uzbekistan tungsten deal",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/materials/mitsubishi-corp.-sidesteps-china-risk-with-uzbekistan-tungsten-deal",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
+          "summary": "",
+          "link": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Through the Lens: Taiwan's democratic spectacle",
+          "summary": "",
+          "link": "https://asia.nikkei.com/photos/through-the-lens-taiwan-s-democratic-spectacle",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Conservatives wipe out Labor in Australian state election",
+          "summary": "",
+          "link": "https://asia.nikkei.com/politics/conservatives-wipe-out-labor-in-australian-state-election",
+          "source": "Nikkei Asia"
+        },
         {
           "title": "Japan looks to space for security with defense force update",
           "summary": "",
@@ -76,86 +124,20 @@
           "source": "Nikkei Asia"
         },
         {
-          "title": "Taiwan votes for thousands of officials with all eyes on Taipei mayor races",
-          "summary": "",
-          "link": "https://asia.nikkei.com/politics/taiwan-votes-for-thousands-of-officials-with-all-eyes-on-taipei-mayor-races",
-          "source": "Nikkei Asia"
-        },
-        {
           "title": "Century-old Hong Kong teahouse reinvents 'yum cha' after dark",
           "summary": "",
           "link": "https://asia.nikkei.com/business/food-beverage/century-old-hong-kong-teahouse-reinvents-yum-cha-after-dark",
           "source": "Nikkei Asia"
-        },
-        {
-          "title": "Australian state election provides 'dry run' for federal contest",
-          "summary": "",
-          "link": "https://asia.nikkei.com/politics/australian-state-election-provides-dry-run-for-federal-contest",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Hitachi shares stagnate as investors seek fresher growth story",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/markets/equities/hitachi-shares-stagnate-as-investors-seek-fresher-growth-story",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Tokyo leads world in office rent, price growth as employers vie for prime space",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/markets/property/tokyo-leads-world-in-office-rent-price-growth-as-employers-vie-for-prime-space",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Japan's recruitment of foreign truck drivers at just 4% of goal",
-          "summary": "",
-          "link": "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-recruitment-of-foreign-truck-drivers-at-just-4-of-goal",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Linear thinking: Can Japan's fastest train speed up inland economies?",
-          "summary": "",
-          "link": "https://asia.nikkei.com/spotlight/big-in-asia/linear-thinking-can-japan-s-fastest-train-speed-up-inland-economies",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Itochu poised for Southeast Asian cloud services growth with Malaysia deal",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/business-deals/itochu-poised-for-southeast-asian-cloud-services-growth-with-malaysia-deal",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Japan's Happy Nuts Day bets on US taste for premium peanut butter",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/food-beverage/japan-s-happy-nuts-day-bets-on-us-taste-for-premium-peanut-butter",
-          "source": "Nikkei Asia"
         }
       ],
-      "summary": "일본은 방위력 강화를 위한 우주 안보 협력 확대와 함께 외국인 트럭 운전사 고용 부진 등 구조적 노동력 부족 해소를 위한 정책적 돌파구 마련에 집중하고 있습니다."
+      "summary": "방위력 강화 및 우주 안보 확보에 박차를 가하는 동시에, 현지 유통 기업들의 대만 등 해외 진출이 본격화되는 양상입니다."
     },
     "TW": {
       "headlines": [
         {
-          "title": "What Is Going on With Taiwan Semiconductor Stock on Friday?",
+          "title": "Taiwan’s Fate: Off the Agenda but on the Table",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVBSWEZBNDJka1RkZl9uZTZWVWM0Mmgtb1plcFpvVzMwWmFrMFRhM2ZYQ1BqZndvTkxTZWhfNWtfV1lVSVlIVkN6bDNKam83LWtFUnVjZ2NUNkgxX0x0cTY5RWludlBXMUUtRXVwM1BGWG9WaXdaVVAyeE9LN3V6RmFPZExkNW5sem5ST3Q1SkZwYWFFdkFPdi1fSE1vSlVubGl0NFpucjlMZXFYTjRpbVhHbFgwZzg2NU5v?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWxYV1RjLTllUWh2RUdOanBUQ3N3SDN2SWU1eDI2OWltYTJEOWtLV25KQ3V2YjhBSU9JSTREYWhlbnVobE1jZnFDVVRqMFY5SDlfTEVGcmZBUEkxSV9CdnQ1Y0JRSHFmdGFkWDJqUFQxNVZTc3RTX25uS0M0T1JuMk5ZdldWamVaWXdLWS1aOWlBVWZvTEJQcmxydFJpdVc4Q01HUW01SFFhaHZ0bk15WXd0NGjSAboBQVVfeXFMTzRCN3VrSWFXeTI2S1ZxTlUzUElkbGdSSGUyMHdnWGpYSkVVUm9US0lnZzRfRlhDazQ3X01YZUVGZk90WWRudVNvZnFpTnBpd0pzR05hbG5KNTFoV196ejdSZ2pkbEtjTjRuQm1HMTlMc1dEeERwM0YxUGxDSlJOTUp1QlJad0o4N3kzbVY1ZmZhVDhCajMtQXQyZTJjN1BsRHpid0pIMkt3R1NQdWZ5SFJPaGg3czY1a3F3?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "Trump speaking at Nvidia chipmaker after pushing for CEO Huang's return",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2d4b3dCN0c5VHhmbGp0eWJ5WHRId2NfV2dwM1FuZHZlRUN5Zkk3TFNGdldtdlYxNURfY0tXbHRYVEtHMERrVVlFYzVUUjlBQmJNcjFYaEVQLUFwRmRfSzhWakotRGdhdEFwODdCT294Nks1Y3ByWWFCNUR0NjVMRk4ybGZSTHNYcWc4T1BQLWFVVW5nVDFjLV95b0hkSGdJcTFr?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "Taiwan Semiconductor Manufacturing Company in Brazos County and Arizona",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamY1VmVlZlVfUFpEaGVCVUZxNUFLbTY5Q2VONlE2d1VzVmlUUnRmMHlxT0s3Z2p4X0trcGYyZVJvdXRPS3Fad0lkZkdjUUNiYW9fY2VtOHNSZFpqSEZaXzFVMWFVQm1nU2Nvak9xbnR2c0RfZzl6YUgxa3F2UTFUc0x1TnVLaGh0T2wyZld3d29BenpXamdtV2J2bjJRMm5hT2NlekJ3?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMThRdlV0dVRsOEpoNHRzQW1qSHlLdUZFUmJWUmZhU3VhNm5pc05nVDBMbVZPbnYxZlh1RmozTFB0a19RYmRhR0RHVEpCd0hnVXQ3d0Y0QThGM0h4c2JLNzI2M01XRG04cS1UbHpsVGQyMkZ0SV9CZ1EycUs3el90UkJlS05KU2NLWnlvUGhSemlUb25VR2ZrZFVjMkdWM2M?oc=5",
           "source": "Google News"
         },
         {
@@ -165,40 +147,64 @@
           "source": "Google News"
         },
         {
-          "title": "I've traveled around Asia to countries like Japan and Thailand. They were nice, but the place I loved most surprised me.",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcG5zNEVha2taeUFZbmNMNERnd2tZeWJYSFF3ZHlxbUJCRmtZRk92a2ZQcWowR0JPTjJTS1d6bTF3YVZRckIwYTViTXNxTVE0RmFibERoTDViQzkyak4wREs2V2NsUkRaUGV3RnBCRnZoajRFQTdyN0ZpazQ2d2JHU2RETU9EMnNjTEJMR1FMRHA?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "Taiwan Semiconductor Manufacturing (NYSE:TSM) Stock May Be Reasonable After New Export Curbs",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1JvdC0wSGFvVjBwYUYzVlhoX2FHMkdLMUdUUUtibHZhUmJzWkxoT24wQlBjeGZfWGxydF92YnAxN3BDRl9VdkFtTVRiY0tyc1ZjS1RYWE16NUN1X2ZDLW1SRW9vYmdxSmhFMzU5UmdJSV81RE9XOGNIWEYwZFJCMm1OWTFzWS1hckRybm9MVXZLUV9HVTRNZmZRNVdMNDlhVkprUC1DYTBKOHdv?oc=5",
-          "source": "Google News"
-        },
-        {
           "title": "Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM) Share Price | RNS News, Quotes, & Charts | TSM |",
           "summary": "",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDJHVU5wRW5MVlM3U2M1eXNuSWZ2aVpqdmxEYWtodEp4VnNtUTNTeGlVWXJNZXQ0RUVlaHBrX09jV3Y3bGh3RjNRZllEd3VvV1JDOWJ4bW1OV0xTNlRZb1FpOE1wY2pHNUpmc1pfbVNxSldHbWdYRnJpRU1ieWxPbUVHZmxfcjFleW5EQ2hjeUdaZEdnZUE?oc=5",
           "source": "Google News"
         },
         {
-          "title": "Taiwan's nuclear referendum puts power for AI chips on the ballot",
+          "title": "What Is Going on With Taiwan Semiconductor Stock on Friday?",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTExfelhvNEFlUWI2TlZPNW90cFl5bEU3akJpdHFUX2xoWFYtaVljM1pIci0tTFVVdjlIWTQxYmZkRnV6dGxHTHRETllqeGlIRHZMSy02bHFIZXoybU43VHBkXzVRd0hGc1FqaVVzdGV2R3pRc1NGUDJDV2ZfY2Y3M2QtaUtaY3IwZW90OF9WRzFpTUdTWmMw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVBSWEZBNDJka1RkZl9uZTZWVWM0Mmgtb1plcFpvVzMwWmFrMFRhM2ZYQ1BqZndvTkxTZWhfNWtfV1lVSVlIVkN6bDNKam83LWtFUnVjZ2NUNkgxX0x0cTY5RWludlBXMUUtRXVwM1BGWG9WaXdaVVAyeE9LN3V6RmFPZExkNW5sem5ST3Q1SkZwYWFFdkFPdi1fSE1vSlVubGl0NFpucjlMZXFYTjRpbVhHbFgwZzg2NU5v?oc=5",
           "source": "Google News"
         },
         {
-          "title": "Foreign Investors Dump Taiwan Semiconductor Manufacturing for 12th Straight Day as State-Backed Funds Counter With NT$28.996 Billion Buying Spree",
+          "title": "Taiwan elections: KMT loses 25-year hold on Hsinchu tech hub in magistrate vote",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtQTFxdElmUUJiV2VqLXRmX2Yya1dEaWFwVm1rZHNnUkFPYUViLTJfcHU2OXlMaXdsSEktTDNUR21RR2RJcnh1RnByZlNyTmtqV2I2Wm5zVWE5VHUxV05CdUgwN09fWldwRDIxNXFySDhTT1o3dGc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGdNNngxRlVWd0xGdzJYNk1iX2JhQmRqZ3dHbHFzdzRuTjliRzgwa1V1TGNZWEdhZktRSm1xZkI2a1ZfMXlVeHhHdndtQnRYQmRoZWItOWpjZFhocy0xWXYtb3VNcmo0VkJMOUhleGtOYmJ2QUg3cDNpSXJoQnJKUWpqYk5OLVRCcjlyaExpcnpBb3NOT0pHb1RoVG5UTS1xTGdWcXROcHJLajNyOGFrZUhFdFRLc0lwYUZGbGVVdDNFVUZzajZVT9IByAFBVV95cUxQOUlqV0UyVTBRNWdnSGZPV3VxbTBEc1otamNKUG1qN256dGNNZTEyeFdTeW00QVd1eVlSUWFkS1RjRmhISDlvM2tISGFiaWY0cndXLUZtNF9QVk1WcmZISVJXTE41RUEyYkF6WS1uTzBqTW54MFVmRnN1S25DZ0xXNmpORHVTcDZnS01GdXNNSVEyLXN1TDlRd3MtTTlGSmxDNEFyQ1VXcVY0TUI3LXVhZzI4YzYtMXQ5RXdlQWJDNmZLTzJHYThzaA?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1lkakFoSnF2VGJSOUxUR2NYTGVNaEZBYVFNU3N6RC0yOF9xODdILU9Lcm41Ujk0N1dHOXpOMW1OMGE0Q0V6UDYxR0dNalFVRWlabDZzQUZsemhRaGpnejk0UzdCRUIzOHBJamNCbVRSc050SHJLb0ZkbV84d2dlenhkeG83UjFyS1kxY25maVBZUFlfYlBfLUExLU9DMzBUaWxmOHZkbVZVZ1ZNQjlvQ0ZKWjhYTjI5OVlQWGRCb0NaSElwal9MMzktQQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "If You Invest $1,000 in Taiwan Semiconductor Today, Here’s What It Could Be Worth by 2030",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORzhyb3h5OUhfZHdvTktTUXJQWU96aTFDbW1Cd1dxcnRyNldhd3RJT2xlejM4RnR3RENXMWh4eVdhVjE3UFdZUTJkbDlWOVhtS2JmTEZwYlNKV296QkJhRDFuUnA3YWYyM0hjTDNucWxuOHFXaDFxNUZDTDMxRXhBazhyVkJiMGk1V1JwZ2tLcHQwUy0xTHNvQkJlSkhGbXBLWS1KQ2R1aHNCUmtQTVVPc2IxZGNXbzZXdzhDUmcweWFVd0R1cVN0NQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Trump is expected to visit TSMC's Phoenix campus, where they make Nvidia chips",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk0yQzQ4a2FQV0RzZlhGd2c0TkMtMHgwVDE2dzlYX1dSTjc3d3NJNkZxVG1SQjExaGwzQWJJYVVNa000UEFRUmNCcGJLaW5wSDAxampxNXIxZGtqS2lMOFhaZ1VkdzZQUGZNQjdVbkFYYl9tRDdEem1na0EyQkVlc1hQOGh0WUJCTHVPRnVxYUpZNzNPMkVvRW5VNF92WmoyVGp3SVJhYzF3bEVscjFCbzlfSWtwX1dr?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUdjZHEtamo1cF80S3dpX1JYaWdORUJDSXhaTzlfRWJNam1CZ3pXdGVtTGJNSGR1TzJBLU5NdVlXR05za21LYWw3WGF2Z2xFTDZBc0xnUWxlZlotRWl3MVdwdUdYWmFHa1JzUEpIcVgwZWswWkU3MzBmM3phOUFYXzN0b2_SAYoBQVVfeXFMTm53MkdRcUtTRHFSVUFocWo0U2JzanlSdjFQNk1qNExfVTdlOERCSm1HU3lLdkZtb0hYM3dRNGVKWlNnSDE4X19UUnJQVUptRzlYWFF2c3lqUHQzOWpsSk4wdWgxY2ZqLW9XdmIwT2FtNUxxaGJBakI1bDhMVU9CNzR6TU1nbl92YnFR?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Why is Taiwan Semiconductor Manufacturing stock plunging today?",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVd5WFh1M1FmYzI0bFhrSy04dFYzdGxlRng2MU1CYXFRcjJ1TTdYeGVYNU03eFhjcW1QV1JpNlQyN0YxQ05CS1ZoRG5IRFFVZWs5N0dxVUtGUGdDV0xOeWFQYU5FNWdUVjVMSWJfenJwdG1CMXJnQlA2V0YtUUxhaENobEluX056UEZnOG5vbVNhWTVrQW1HVm5YcGZvY25adUpNWndaSmJYaHFCU2NFWmJmTk5tZm5uYmtYZ01Td2xIQQ?oc=5",
           "source": "Google News"
         }
       ],
-      "summary": "대만 반도체(TSMC) 주식이 외국인 투자자들의 12일 연속 순매도세에 직면한 가운데, AI 칩 전력 공급과 직결된 원전 재가동 국민투표 이슈가 핵심 변수로 부상했습니다."
+      "summary": "AI 반도체 수요 폭증에 힘입어 반세기만의 최대 호황 기대감이 고조되는 한편, TSMC를 둘러싼 지정학적 일정과 주가 변동성이 주목받고 있습니다."
     },
     "CN": {
       "headlines": [
+        {
+          "title": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
+          "summary": "China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggern",
+          "link": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
+          "source": "SCMP Business"
+        },
         {
           "title": "As convenience stores face pressure, 7-Eleven set to open largest China outlet in Kunming",
           "summary": "Convenience store giant 7-Eleven is expected to open its biggest outlet in China in Kunming, the capital of southwestern Yunnan province, next month. About 20 times larger than one of its regular shops, the 1,800 square metre (19,375 square foot) 7-Market store near the Dianchi Convention and Exhibi",
@@ -252,28 +258,20 @@
           "summary": "China will consider rolling out fresh measures to support the stock market, which top policymakers say is critical to economic growth, according to a State Council meeting. The government would continue to improve the market-stabilising mechanism, efficiently implement existing policies and plan inc",
           "link": "https://www.scmp.com/business/china-business/article/3376011/chinas-state-council-says-it-considering-more-measures-bolster-flagging-stocks",
           "source": "SCMP Business"
-        },
-        {
-          "title": "Bayer unveils big China investment, outpacing US peers hesitant on Washington curbs",
-          "summary": "German pharmaceutical giant Bayer on Thursday announced its largest single investment in China, while US biotechs face hurdles due to newly proposed restrictions by Washington. Bayer announced plans to invest up to 500 million euros (US$550 million) in its Beijing production site, making it the comp",
-          "link": "https://www.scmp.com/business/companies/article/3375999/bayer-unveils-big-china-investment-outpacing-us-peers-hesitant-washington-curbs",
-          "source": "SCMP Business"
         }
       ],
-      "summary": "국무원의 증시 부양 추가 조치 검토와 함께 홍콩의 금 수입 급증, 바이엘의 대규모 베이징 투자 등 미·중 통상 압박 속에서도 실리적 돌파구를 찾는 흐름이 교차하고 있습니다."
+      "summary": "국부증시 부양을 위한 추가 정책 검토와 함께, 중장비·유통 대기업들의 해외 시장 공략 및 글로벌 공급망 다변화 전략이 이어지고 있습니다."
     }
   },
-  "trend_headline": "AI 전력난·수출통제 속 각국 자본시장 셈법 복잡",
-  "summary": "오늘 아시아 시장은 AI 인프라 수요 급증에 따른 전력·반도체 연계 이슈와 미국의 통상 압박 속에서 국가별 자본시장 방어 전략이 교차하는 하루였습니다. 한국의 재정 건전성 공방, 대만의 원전 투표, 중국의 증시 부양책과 글로벌 공급망 재편이 동시에 주목받고 있습니다.",
+  "trend_headline": "AI 수요와 공급망 재편 속 교차하는 아시아, 각국 숨 고르기",
+  "summary": "오늘 아시아 시장은 폭발적인 AI 반도체 수요가 이끄는 대만의 호황과 공급망 리스크 대응 움직임이 중심에 선 가운데, 중국의 증시 부양 의지와 한국·일본의 물가·안보 현안이 복합적으로 전개되는 하루였습니다.",
   "cross_country_themes": [
-    "AI 인프라 및 전력 공급 리스크",
-    "미국 대선 및 대외 통상 압박에 따른 대응",
-    "증시 방어 및 유동성 관리"
+    "AI 및 반도체 공급망",
+    "글로벌 통화정책 및 물가 압박"
   ],
   "sector_hints": [
     "Semiconductors",
-    "Energy & Utilities",
-    "Biotech",
-    "Finance"
+    "Machinery",
+    "Retail"
   ]
 }

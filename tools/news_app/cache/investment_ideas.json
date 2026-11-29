@@ -1,146 +1,126 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "horizons": {
     "1w": [
       {
-        "theme": "연말 쇼핑 시즌 실적 호조 및 가성비 소비 수혜",
+        "theme": "블랙프라이데이 소비 호조 및 AI 단기 반등 모멘텀",
         "sectors": [
-          "Consumer Discretionary"
+          "Consumer Discretionary",
+          "Technology"
         ],
         "tickers": [
-          "BBY",
-          "WMT",
-          "AMZN"
+          "AMZN",
+          "NVDA"
         ],
-        "rationale": "블랙프라이데이를 비롯한 연말 쇼핑 시즌에 베스트바이 등 주요 유통업체의 예상치 상회 실적과 가이던스 상향이 단기 모멘텀으로 작용.",
-        "risk": "고인플레이션 지속에 따른 소비 심리 위축 리스크",
+        "rationale": "미국 블랙프라이데이의 견조한 실적과 엔비디아, 마이크론 등 AI 밸류체인 반등에 따른 단기 모멘텀 형성.",
+        "risk": "단기 차익실현 물량 출회 및 물가 압박 재확산",
         "conviction": "high"
       },
       {
-        "theme": "반도체 단기 수급 부담 및 전력 리스크 조정",
+        "theme": "유로존 재정 불안에 따른 금융주 리스크",
         "sectors": [
-          "Semiconductors"
+          "Financials"
         ],
         "tickers": [
-          "TSM",
-          "NVDA"
+          "BNP",
+          "GLE"
         ],
-        "rationale": "대만 TSMC에 대한 외국인 12일 연속 순매도 및 AI 칩 전력 공급 이슈로 인한 단기 수급 및 가격 조정 압력.",
-        "risk": "AI 장기 수요 기대감 재부상에 따른 빠른 반등 가능성",
+        "rationale": "프랑스 국가신용등급 전망 하향 조치로 유로존 핵심국의 재정 우려 및 단기 금융 리스크 고조.",
+        "risk": "ECB 등 정책 당국의 구제 및 완화적 발언",
         "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "유럽 IT 기업의 AI 전환 구조조정 및 비용 효율화",
-        "sectors": [
-          "Technology"
-        ],
-        "tickers": [
-          "SAP"
-        ],
-        "rationale": "SAP의 AI 중심 1만 명 규모 대규모 인력 구조조정 발표가 단기 자금 유입 및 마진 개선 기대감을 형성.",
-        "risk": "구조조정 진행 과정에서의 단기 퇴직 비용 발생 및 노사 갈등",
-        "conviction": "medium"
-      },
-      {
-        "theme": "AI 전력 부족 이슈 부각에 따른 유틸리티 자금 유입",
-        "sectors": [
-          "Utilities"
-        ],
-        "tickers": [
-          "CEG",
-          "VST"
-        ],
-        "rationale": "아시아 AI 인프라 확장에 따른 전력 부족 부각 및 대만 원전 투표 이슈 등으로 유틸리티 및 전력 관련주 섹터 모멘텀 지속.",
-        "risk": "에너지 가격 변동성 및 규제 변화",
-        "conviction": "high"
-      }
-    ],
-    "3m": [
-      {
-        "theme": "인플레이션 둔화 속 실속형 소비 정착 및 분기 실적 기여",
-        "sectors": [
-          "Consumer Discretionary"
-        ],
-        "tickers": [
-          "WMT",
-          "AMZN"
-        ],
-        "rationale": "유럽의 에너지 가격 하락으로 인한 인플레이션 둔화와 미국 내 실속형 소비 확산이 유통기업 분기 실적에 긍정적 영향.",
-        "risk": "경기 둔화 우려에 따른 전반적인 구매력 약화",
-        "conviction": "medium"
-      },
-      {
-        "theme": "통상 압박 속 헬스케어의 아시아 시장 투진",
-        "sectors": [
-          "Healthcare"
-        ],
-        "tickers": [
-          "BAYRY"
-        ],
-        "rationale": "미·중 통상 압박 속에서도 바이엘의 베이징 대규모 투자 등 신흥 시장 진출 모멘텀이 긍정적 요인으로 작용.",
-        "risk": "글로벌 무역 규제 강화 및 지정학적 불확실성",
-        "conviction": "low"
-      }
-    ],
-    "6m": [
-      {
-        "theme": "AI 인프라 전력 수요 급증과 원자력·에너지 구조 재편",
-        "sectors": [
-          "Utilities"
-        ],
-        "tickers": [
-          "CEG",
-          "VST"
-        ],
-        "rationale": "AI 인프라 확장에 따른 장기 전력 부족 리스크와 대만 원전 재가동 논의 등 원자력 및 유틸리티 산업의 구조적 수급 변화.",
-        "risk": "에너지 가격 하락으로 인한 수익성 하방 압력 및 정책 지연",
-        "conviction": "high"
-      },
-      {
-        "theme": "대외 통상 압박 대응을 위한 글로벌 공급망 다변화",
-        "sectors": [
-          "Technology",
-          "Consumer Discretionary"
-        ],
-        "tickers": [
-          "SAP",
-          "AMZN"
-        ],
-        "rationale": "유로존의 인도네시아 FTA 추진 및 미국 관세 압박에 대응한 공급망 재편이 중기 산업 구조 변화를 유도.",
-        "risk": "보호무역주의 심화 및 협정 체결 지연",
-        "conviction": "medium"
-      }
-    ],
-    "1y": [
-      {
-        "theme": "AI 기술 패러다임 전환 및 인프라 장기 사이클",
+        "theme": "글로벌 AI 반도체 밸류체인 자금 유입",
         "sectors": [
           "Semiconductors",
           "Technology"
         ],
         "tickers": [
           "NVDA",
+          "MU",
           "TSM"
         ],
-        "rationale": "단기 수급 불안에도 불구하고 AI 기술 패러다임 전환과 글로벌 인프라 투자의 장기 우상향 트렌드 지속.",
-        "risk": "지정학적 갈등 심화 및 글로벌 공급망 분절화",
+        "rationale": "대만의 AI 반도체 수요 폭증과 한국 용인 클러스터 지원 등 미·아시아 전반의 강력한 모멘텀에 기반한 자금 유입 지속.",
+        "risk": "글로벌 통화정책 불확실성 및 IT 스펜딩 지연",
         "conviction": "high"
       },
       {
-        "theme": "통상 환경 변화와 글로벌 거시 레짐 재편",
+        "theme": "가치 중심 소비 및 유통주 글로벌 확장",
         "sectors": [
-          "Technology",
-          "Healthcare"
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "BAYRY",
-          "SAP"
+          "AMZN",
+          "BABA"
         ],
-        "rationale": "미국 대선 및 통상 압박, 각국의 증시 부양책과 자본시장 방어 전략이 글로벌 거시 레짐 변화와 자본 재배치를 유발.",
-        "risk": "글로벌 경기 침체 전환 및 무역 마찰 격화",
+        "rationale": "소비자들의 가치 중심 소비 트렌드 입증과 중·일 유통 기업들의 글로벌 해외 진출 확대에 따른 양호한 수급.",
+        "risk": "지정학적 리스크에 따른 유가 및 물가 상승",
         "conviction": "medium"
+      }
+    ],
+    "3m": [
+      {
+        "theme": "AI 테크 및 반도체 분기 실적 가시성",
+        "sectors": [
+          "Semiconductors",
+          "Technology"
+        ],
+        "tickers": [
+          "NVDA",
+          "MSFT",
+          "TSM"
+        ],
+        "rationale": "폭발적인 AI 반도체 수요가 분기 실적 성장으로 실현되며 기술주 전반의 펀더멘털을 견인.",
+        "risk": "고금리 장기화에 따른 밸류에이션 리레이팅 제한",
+        "conviction": "high"
+      },
+      {
+        "theme": "유럽 재정 불안 및 구조조정 여파",
+        "sectors": [
+          "Financials",
+          "Industrials"
+        ],
+        "tickers": [
+          "BNP"
+        ],
+        "rationale": "독일 노조 임금 타협 및 대규모 감원, 항공유 급등으로 인한 실물 경제 충격이 분기 실적에 악영향.",
+        "risk": "유로존 재정 정책 공조 및 경기 부양책 타결",
+        "conviction": "medium"
+      }
+    ],
+    "6m": [
+      {
+        "theme": "AI 반도체 공급망 재편 및 방산 안보 강화",
+        "sectors": [
+          "Semiconductors",
+          "Industrials"
+        ],
+        "tickers": [
+          "TSM",
+          "MU"
+        ],
+        "rationale": "공급망 리스크 대응을 위한 미·아시아 지역 내 생산기지 재편과 일본·아시아 중심의 안보 및 우주 인프라 투자 지속.",
+        "risk": "유럽발 글로벌 경기 둔화 심화 및 지정학적 갈등 격화",
+        "conviction": "high"
+      }
+    ],
+    "1y": [
+      {
+        "theme": "AI 기술 패러다임 전환과 거시 레짐 차별화",
+        "sectors": [
+          "Technology",
+          "Semiconductors"
+        ],
+        "tickers": [
+          "NVDA",
+          "MSFT",
+          "TSM"
+        ],
+        "rationale": "AI 생태계 확장에 따른 구조적 성장이 본격화되는 반면, 유럽 중심의 구조적 산업 약화와 대비되며 미·아시아 주도권 강화.",
+        "risk": "글로벌 지정학 구조 개편에 따른 공급망 분절화 및 인플레이션 고착화",
+        "conviction": "high"
       }
     ]
   }

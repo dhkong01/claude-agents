@@ -1,7 +1,37 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "region": "US",
   "headlines": [
+    {
+      "title": "Netflix s gaming strategy is maturing. Will it pay off?",
+      "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "I ve been married for 58 years. It s our money, not his and hers. Why do so many couples keep their finances separate?",
+      "summary": "My wife stopped working outside the home in 1970.",
+      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzdlhETXluXzBZV0ttaHUzb0QtTk9SV3IzT1ItMGpha1hwb1c5Nl9kMjBHTmotX2otQ01GeGM0OXRaelBhNFpOakRuNEl1MndaWGlEWGJ5ZkxJNFZod3JmZ3RNaDFLdkZQRl9wUGZsMFlTS0FjQWhz?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeERPaUc0d3VzYWdqd2Zvd1F0aml1STdua1RMVWUzelJiZEZEb2tHd1MxQlQ3UFFSV1k2UGpoV3p5RmFNdzdsY3gxa29vdl9aUDdiUHhma2c4RWI0SmU0WlllVXlLaGI2NjFObWtaYUQxYWVaZkx4azdNbHlid0I2cmZkcDhGbnk3ZFdxQjZPcVVsVmhqN01LWlVnTlFJbUpZQUtLQXk5TC1HcF8yYzlQenhYeFY?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Stock Futures Edge Higher Ahead of Jobs Report, Huang’s Capitol Hill Trip",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TaWRVZk5iU2I1TllfNGh2Y2lXeS1NZ3lVaHp4MDNJUWNEejgyRUJ5dTc2c05GdWRGclZGb3F5c0JwVG5XRVh2WnhVVHBna3ZINXpmQV82ZjdYa0d0RHZieUZTQVc5S3lWRUczYTdPNV9vY2Mta00wcmx3?oc=5",
+      "source": "Barron's"
+    },
     {
       "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
       "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
@@ -9,27 +39,27 @@
       "source": "CNBC"
     },
     {
-      "title": "I ve been a stay-at-home mom : I m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-      "summary": "Our financial and healthcare situation has become increasingly concerning.",
-      "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it s done for my 401(k). Am I a hypocrite?",
+      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
+      "title": "The Week That Will Show Washington’s AI Party Is Over",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3ozNExRZWVIMXV6bkRTZFhxSDBOX2hfLTJDbHlzOGpUQXVtRVB5ZVZzXzBpRzVGbDd3UzhHbUROZlQ0UVNrV2VLNGFuRjVGdGVBWUNsNFZBRXFWOU1BZ2czTlJ2bWFWNVNJa3RPM29JTXREQ3pyeWhYWUlaa004RFlFeThpdWUtSERROHFUVW5yTktIUjRsY0JuRHM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFNnRHlZbVlodFg0cUx1MmY4andVdnVUSTYwbWdEQ0R3QWxJMTV0VjRZUHpndUtHcmo2SXZVaGRVaFFwMEVNWUtQMWdoM1Z2OVl6dWk1MFRCdGJjQklLc0VER3ljd21qMTVCSTVlWG1SWGplNGJTWHJaMlhIenhYQ0F0N0k2bzA1WUFpeFdlaw?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+      "title": "South Korean Stocks Climb on Potential Doubling of Rescue Fund",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQy01Yk5rQzBNeXRNTkFlRnVFUFNrUlRENG1lclhZZDdZZU93RlpDOG5jMjMwR2R5VnljQ3pfa2NFeDh3eExySzA4NDVrampjQjJfOWlSVmczYmFpRXA0amFESkZxTkJRZDBrQjM5RjNmcENtN29ZajFiUElEanQtVWV2cGtzSHRYcHV5Q0NMaVRULUlKdUVZNTVsd05MWms4SDRJMnFpcUJLdmltUW9Ua0l0dw?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Micron Stock Is Jumping but There’s Bad News on Memory Prices",
+      "title": "Retiring Early vs. Working Past 65: How Staying on the Job Affects Your Mind",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03a3R5bkdkT2gwM2wxcVVqVFgzaVEwUmF6bXUyNk9xSGxJRGFaV1lWRE5KT1BDVlpQMHVnaU95c3ljeUdsbE9IdVVKTnZiZ2V1eHphdnBHd2ZTS0VZUkZnSU50cWs5UHRZMENNNzEtZDEwQjNBYXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUtJemxOU0N3NFByX1NZV2ZXR3VVQlFsWmlGeDBOWXYwQl9idG1HVEYwUVprSV9tQVZrYUlqaWw4ZXFQbmg4NlhpX3VpZ3NTUWhtY1RhY3BUZHExRGpFSzZmeExoMU5oRmgxSFVtYnREcDZzQ1RwMVBhQUtSLWtZWFZtaw?oc=5",
       "source": "Barron's"
     },
     {
@@ -39,64 +69,28 @@
       "source": "CNBC"
     },
     {
-      "title": "I m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-      "summary": "We have a house worth $450,000. Our combined annual income is $125,000.",
-      "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "title": "I m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+      "summary": "Given my age, I never make a major new purchase without thinking about the future.",
+      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "No Evidence China Orchestrated Jensen Huang’s Affair, Officials Brief Congress",
+      "title": "Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1MzT3BJb0JlQ2xzdTJRZi12MllDSlBzS3IwMlZkYVZhV2NuUnpPWGV3LW9lVUg3MTg5QzZ5amhpRTZMeThEYXpLSHc5Q1RJdkh0RVVmMmd0aEQ4OHZIYTBWZ0JiWV9FU2dPbnNjQ1c4LXpfNFZaWmlMckdqWkl1U2Nvb1NoZUdlYVNNQ2xYVHNPc2ZQY05qS0xTd1lUUkowaHdEQUlLVGhJYjdPM01JMFByUDV3QjRhQmJ4aThsSDhSQTIwSUpfMy1UZlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjk3enl6Y0dERlh6RHpxcFRwWGJIVXI0VGxmS084ZFM5TFBETklrNzhySzlGY292WGhCNE4zYWdtYTBFd0pyazNlOTJUOHMzS2s1VVcwYUdHTUZ4elVvTTJFd21FRXRobXhON1NpWnk0Y3RXdWlSbTVyV2d0UHVxUF8wWnpWNUdiU3J0S3FGR05VbFNISTZsNUZhem9EVkw0a0RpWTVvSUIyRWlweVE?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+      "title": "Spanish Conservatives Win and Look to Govern With Far-Right Vox",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON04xQzczNXhMSTdiaTlvdWs1RVJHT3JKRzV6ZUdKR0hybk1LVV9OVEhIVjRpXy1zM0FBU3hWQUFTQ0lmaThvUkstZEFEWi1obnFYME10ZkxEMHN5ckRsSTBkUXhoMTU5WFlIME1ibDJ1UUxfWVNTV0lWUXdYbHlCWlJ0TXVuaTIxb2hnVnhUOHU3MERTMzQzbThmTjh0aVRZaU1BWWl3NnVBUXZTclgxVU53ajk?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade",
+      "title": "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbEc0WGNCdmFyMHpucHVpbS05ZjVTNWxaRHdvM1BrMXNFaWJJYUlpYTR5VkhQLXloS1kxWmZ2TTVfQnpUbWYweVhjN2dXS20zVHVmS016WWtBZERIU2hnVUthUmxmOXJfTWFWOXM5Q1V2b044?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNnF4NE1xZl9zWktTckdGaTBNM1JUR1JJQkNWWkNXbnRjZFBvOXNvQ2k1LWFkUE5zWHJLRmJqcEI1X0dWMm92ZlFxZUlvaTg3a2VxOEpPYU1tOEtUUjN4TE9mb2FPZEVHdlVLeHdCenpXLVI4d3c3ZDJ3emlrTS1fRWpn?oc=5",
       "source": "Barron's"
-    },
-    {
-      "title": "Macy s postpones Thanksgiving Day Parade due to severe weather",
-      "summary": "Macy's announced Wednesday that its annual Thanksgiving Day Parade is being postponed to Saturday due to severe weather.",
-      "link": "https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who s right?",
-      "summary": "We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.",
-      "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Essay | Has the AR-15 Become Too Big to Ban?",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTUdJYVB4eVF4WHdMS242NS12enBraHJMR1JLOURRTDA3VHZHbGZXa1cyZXdXM3FuNjFCckVIWFVsTEtxSjJoRllPUXBZS285cV92dGNZUHU4akFxaWFZN3E0YXl4dnV6bERPTg?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQVFpVFVPdVdzQUw4Y1hQTXJfaWIwQ3pINW5kUlJCUnZwZ2RKVzNydTFMbndZak5SajMyZXotdGJWWTFNVENLblV6YWM4bkxUaTZWQXpoT2R4WGhaZHRvbE1CVDJqQ2h3MU1VT0tKTmkyVzFPS2wweFBuWlhjY0NVdUNXRVRvNGpPUEVFM19SWl8tSGIwdXVDbTBjUF8xUUs3TVVCNHBXdzFiQUl4Tk5iTlBxYXBfZw?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Is the Stock Market Open Today? Here Are the Trading Hours for Black Friday.",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdE1vOU1PTGJIaVYycVc3blFIMkdWbGY5VzZhcTkwWGl0QTJ0Y0xLVVc4dXBGVzVaclhhLXE3LWlDeGxLN2cwUVhRNEUwMS16cWxXcU9xSEF6THhnNEFJeHFwVUlVcEE1cjNJZk9nX2JfeWc2bXgtMlFOU2FyX3RHbF81c0xKeWxlek8xaF9udFlGdEdpTkpXaXNxSXZNX05rbWlkaTUxb0RMekhfRHc?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "Secondhand shopping is going mainstream this holiday season as consumers seek value",
-      "summary": "More consumers are shopping secondhand this holiday season as they emphasize value and uniqueness in their purchases.",
-      "link": "https://www.cnbc.com/2026/11/25/secondhand-holiday-shopping-grows-as-shoppers-seek-value.html",
-      "source": "CNBC"
     },
     {
       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who s to blame?",
@@ -105,34 +99,40 @@
       "source": "MarketWatch"
     },
     {
-      "title": "The Mad Dash for Memory Chips—and the Pain It’s Causing Holiday Shoppers",
+      "title": "Opinion | Jensen Huang Bails Out Zohran Mamdani",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3lzWDNiMFhrQzZ2alpLdlZEMW1wM3oycmhQUFllTGgyMVlqdlNxejY0WWZvOC1DcUkyaUREQm8xZUIxbmNYMjZtZ2UtVWxEUlpQSDFBOTQ1WVdVb1lHOU1ydGhFbFFUWl9YQU0xbWVsMHhXdFI3Tnhkb1FKSEhfaGZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTkxHb0dlTnB5REVrS1pHYUIwMkVNRUtraHFWdG5BQVJmX25DSnRSSkltRnNnS01KdHN2WXMteF9RdWFpc0RkRlJrYnhMdWJONU90enpId08tTXNaY251NzBDRVdqS0V3MnMwb0U5UjlsUTRxeTlaV1dJb2VKWDg?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Trumps’ Crypto Token Sinks 50% as Billionaire Ups Attack",
+      "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0hoekpQejZBQm1kR3pDUGRUYVBMZlhjb1EyTnpNWkxNVWpPeVlDQ2Q5VHphSTVrX0IzMzhqMThBTFR0aGd5SjB3X3Z1d1ZJbFpYeGIwRGRzUTdjc1BmU3FBUW9UaEZ0WkYtc09RVENzelJhZTVzTU1aNG15UXh0eEtqX0lNQWVlaHBfRk1QR3ZGVllXZms2R25EV01Mc0J6RDhMYVRaMjJWMlZTdlJGdzluTkw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "SpaceX Stock Jumps Thanks to AI Rally. Why It Should Be Rising Even More.",
+      "title": "Trump Account Contributions Are Coming Soon. Is Your Company on the List?",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZFgxODI4YVZ5dndQbExVcWtOM291QjdHT0FTbHJGckp3ckE3RE9hbUtTSFVZSVNpQzFhMndsY0FBYXFxLXJLSFF6WUp1MUpGRkFYR0w2SVF5WU1EdnhjMWVNVlo0MlpkLXoybzlLcnI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONmFtckdKLTNfNWlPcWM5Yk9WQmlMWHo0N3hoX2NGOFhiT0lFTjZfbnh4QXpiYU5kbjVWS082NTZwbURzM1NFOE1LZkREbmRlMUZnaUhCZXFibEVaY1FORERJMDU3Rmx5cnlDQ3NYbkR3UEtrc3pDOEpOU29XTF80eTl0UkhvT3NyS21OMm5TQ3NpckhfUHpRRjd3?oc=5",
       "source": "Barron's"
+    },
+    {
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "summary": "He explained that he wasn t trying to hide the payment, but his former wife lost her job in a medical billing company.",
+      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "source": "MarketWatch"
     }
   ],
-  "trend_headline": "블랙프라이데이 실적과 AI 반도체 반등",
-  "summary": "소비자들의 가치 중심 소비가 입증되면서 블랙프라이데이 쇼핑 시즌이 견조한 실적을 기록했고, 주식 선물시장은 AI 관련주를 중심으로 반등세를 보였습니다. 특히 마이크론과 엔비디아 등 반도체 및 AI 밸류체인 관련 종목들이 강세를 나타내며 시장의 반등을 이끌었습니다.",
+  "trend_headline": "AI 반등과 젠슨 황의 의회 행보에 쏠린 시선",
+  "summary": "엔비디아 CEO 젠슨 황의 의회 증언과 주요 고용 보고서 발표를 앞두고, 아시아 증시와 나스닥 선물은 AI 관련주 반등에 힘입어 상승세를 보이고 있습니다. 반면 일각에서는 AI 랠리의 지속 가능성에 대한 회의론과 함께 아마존의 자체 AI 칩 사업 진출 등 경쟁 구도 심화 우려도 공존하고 있습니다.",
   "key_points": [
-    "블랙프라이데이 쇼핑 시즌 동안 전자제품 수요 등을 중심으로 소비 지출 증가세 확인",
-    "마이크론 및 엔비디아 등 주요 AI 및 반도체 관련 종목들의 주가 상승",
-    "미국 주식 선물시장은 AI 트레이드 재개 기대를 바탕으로 상승 출발"
+    "엔비디아 CEO 젠슨 황의 캐피톨힐(의회) 방문 및 증언 예정",
+    "아시아 증시와 나스닥 선물, AI 주가 반등에 힘입어 상승세 기록",
+    "아마존의 자체 AI 칩 사업 진출로 엔비디아와의 경쟁 구도 심화"
   ],
   "sector_hints": [
     "Technology",
-    "Consumer Discretionary",
-    "Semiconductors"
+    "Semiconductors",
+    "Consumer Discretionary"
   ]
 }

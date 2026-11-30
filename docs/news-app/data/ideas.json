@@ -1,126 +1,145 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "horizons": {
     "1w": [
       {
-        "theme": "블랙프라이데이 소비 호조 및 AI 단기 반등 모멘텀",
+        "theme": "엔비디아 청문회 및 고용지표 대기 AI 모멘텀",
         "sectors": [
-          "Consumer Discretionary",
+          "Semiconductors",
           "Technology"
         ],
         "tickers": [
-          "AMZN",
-          "NVDA"
+          "NVDA",
+          "QQQ"
         ],
-        "rationale": "미국 블랙프라이데이의 견조한 실적과 엔비디아, 마이크론 등 AI 밸류체인 반등에 따른 단기 모멘텀 형성.",
-        "risk": "단기 차익실현 물량 출회 및 물가 압박 재확산",
+        "rationale": "엔비디아 CEO 젠슨 황의 의회 증언과 미국 주요 고용 보고서 발표를 앞두고 나스닥 선물 및 AI 관련주 단기 반등세 유지.",
+        "risk": "고용 지표 발표 후 금리 경로 불확실성 확대 및 AI 랠리 회의론 재점화 가능성",
         "conviction": "high"
       },
       {
-        "theme": "유로존 재정 불안에 따른 금융주 리스크",
+        "theme": "아시아 긴축 및 프랑스 신용 악재에 따른 단기 금융 변동성",
         "sectors": [
           "Financials"
         ],
         "tickers": [
-          "BNP",
-          "GLE"
+          "BNPQY",
+          "JPM"
         ],
-        "rationale": "프랑스 국가신용등급 전망 하향 조치로 유로존 핵심국의 재정 우려 및 단기 금융 리스크 고조.",
-        "risk": "ECB 등 정책 당국의 구제 및 완화적 발언",
+        "rationale": "프랑스 신용등급 전망 하향 조정과 한국·일본 등 아시아권 금리 인상/긴축 압박이 단기 센티먼트를 압박.",
+        "risk": "유로존 인플레이션 둔화에 따른 통화정책 완화 시그널의 조기 제시",
         "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "글로벌 AI 반도체 밸류체인 자금 유입",
+        "theme": "AI 반도체 밸류체인 자금 유입 및 공정 모멘텀",
         "sectors": [
-          "Semiconductors",
-          "Technology"
+          "Semiconductors"
         ],
         "tickers": [
-          "NVDA",
-          "MU",
-          "TSM"
+          "TSM",
+          "NVDA"
         ],
-        "rationale": "대만의 AI 반도체 수요 폭증과 한국 용인 클러스터 지원 등 미·아시아 전반의 강력한 모멘텀에 기반한 자금 유입 지속.",
-        "risk": "글로벌 통화정책 불확실성 및 IT 스펜딩 지연",
+        "rationale": "대만 증시의 4만 선 돌파 및 TSMC A14 프로세스 킷 개발 등 실질적인 AI 반도체 수요 확인에 따른 1개월 수급 우위 지속.",
+        "risk": "빅테크 자체 칩 개발 움직임 가속화로 인한 기존 반도체 대표주 밸류에이션 부여 한계",
         "conviction": "high"
       },
       {
-        "theme": "가치 중심 소비 및 유통주 글로벌 확장",
+        "theme": "고금리 누적 여파에 따른 부동산 섹터 이자 부담",
         "sectors": [
-          "Consumer Discretionary"
+          "Real Estate"
         ],
         "tickers": [
-          "AMZN",
-          "BABA"
+          "VNQ"
         ],
-        "rationale": "소비자들의 가치 중심 소비 트렌드 입증과 중·일 유통 기업들의 글로벌 해외 진출 확대에 따른 양호한 수급.",
-        "risk": "지정학적 리스크에 따른 유가 및 물가 상승",
+        "rationale": "한국 등 아시아 금리 인상(3.25%)으로 주담대 금리가 5%에 육박하는 등 가계 및 부동산 투자 심리 단기 경색 지속.",
+        "risk": "정부 차원의 주택시장 자금 지원 정책 및 규제 완화 발표",
         "conviction": "medium"
       }
     ],
     "3m": [
       {
-        "theme": "AI 테크 및 반도체 분기 실적 가시성",
+        "theme": "유로존 인플레이션 둔화 vs 재정 건전성 우려의 상충",
         "sectors": [
-          "Semiconductors",
+          "Financials",
           "Technology"
         ],
         "tickers": [
-          "NVDA",
-          "MSFT",
-          "TSM"
+          "BNPQY",
+          "MSFT"
         ],
-        "rationale": "폭발적인 AI 반도체 수요가 분기 실적 성장으로 실현되며 기술주 전반의 펀더멘털을 견인.",
-        "risk": "고금리 장기화에 따른 밸류에이션 리레이팅 제한",
-        "conviction": "high"
+        "rationale": "유로존 인플레이션 둔화로 중앙은행 피벗 기대감이 고조되는 반면, 프랑스 재정 약화 및 지정학적 에너지 비용 우려가 분기 실적에 복합 작용.",
+        "risk": "지정학 리스크 장기화로 인한 에너지 비용 재급등 및 인플레이션 반등",
+        "conviction": "medium"
       },
       {
-        "theme": "유럽 재정 불안 및 구조조정 여파",
+        "theme": "아시아 금융권 리스크 관리 및 융자 위축 효과",
         "sectors": [
-          "Financials",
-          "Industrials"
+          "Financials"
         ],
         "tickers": [
-          "BNP"
+          "JPM"
         ],
-        "rationale": "독일 노조 임금 타협 및 대규모 감원, 항공유 급등으로 인한 실물 경제 충격이 분기 실적에 악영향.",
-        "risk": "유로존 재정 정책 공조 및 경기 부양책 타결",
+        "rationale": "일본 지방은행 리스크 관리 강화와 한국 가계 대출 이자 부담 증대가 분기 실적 및 대손충당금 부담으로 이전.",
+        "risk": "금리 상향에 따른 예대마진 개선 효과가 대손 비용 상승을 상쇄할 가능성",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "AI 반도체 공급망 재편 및 방산 안보 강화",
+        "theme": "차세대 반도체 초미세 공정 사이클 본격화",
         "sectors": [
-          "Semiconductors",
-          "Industrials"
+          "Semiconductors"
         ],
         "tickers": [
-          "TSM",
-          "MU"
+          "TSM"
         ],
-        "rationale": "공급망 리스크 대응을 위한 미·아시아 지역 내 생산기지 재편과 일본·아시아 중심의 안보 및 우주 인프라 투자 지속.",
-        "risk": "유럽발 글로벌 경기 둔화 심화 및 지정학적 갈등 격화",
+        "rationale": "TSMC A14 공정 킷 개발 등 글로벌 반도체 기술 경쟁과 강력한 AI 하드웨어 수요가 6개월 단위 산업 공급망 재편을 주도.",
+        "risk": "초미세 공정 수율 확보 지연 및 대만 해협 지정학적 긴장감 조성",
         "conviction": "high"
+      },
+      {
+        "theme": "유럽 완성차 규제 비용 부담 및 내수 소비 디커플링",
+        "sectors": [
+          "Consumer Discretionary"
+        ],
+        "tickers": [
+          "AMZN"
+        ],
+        "rationale": "유럽의 Euro 7 규제 도입에 따른 자동차 업계 비용 부담과 일본 면세 시스템 기반 관광 소비 확대 등 지역별 모빌리티/소비 섹터 분화 심화.",
+        "risk": "유럽 환경 규제 적용 유예 또는 규제 완화 합의 도출",
+        "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "AI 기술 패러다임 전환과 거시 레짐 차별화",
+        "theme": "빅테크 자체 AI 칩 내재화 및 하드웨어 생태계 패러다임 전환",
         "sectors": [
           "Technology",
           "Semiconductors"
         ],
         "tickers": [
+          "AMZN",
           "NVDA",
-          "MSFT",
-          "TSM"
+          "MSFT"
         ],
-        "rationale": "AI 생태계 확장에 따른 구조적 성장이 본격화되는 반면, 유럽 중심의 구조적 산업 약화와 대비되며 미·아시아 주도권 강화.",
-        "risk": "글로벌 지정학 구조 개편에 따른 공급망 분절화 및 인플레이션 고착화",
+        "rationale": "아마존의 자체 AI 칩 진출을 필두로 빅테크 기업들의 AI 칩 자체 개발(내재화) 기조가 강화되며 1년 단위 기술 및 공급망 패러다임 재편.",
+        "risk": "자체 칩 개발 대비 기존 GPU 대비 성능 미진으로 엔비디아 의존도 지속",
         "conviction": "high"
+      },
+      {
+        "theme": "글로벌 통화정책 디커플링과 국가 재정 레짐 변화",
+        "sectors": [
+          "Financials",
+          "Real Estate"
+        ],
+        "tickers": [
+          "BNPQY",
+          "VNQ"
+        ],
+        "rationale": "아시아의 금리 인상 기조와 유럽의 국가 신용등급 하향 등 지역별 거시 레짐 차별화가 장기 자산 배분 구조 개편을 유도.",
+        "risk": "글로벌 경기 둔화 시 중앙은행들의 동시 다발적 전격 금리 인하 전환",
+        "conviction": "medium"
       }
     ]
   }

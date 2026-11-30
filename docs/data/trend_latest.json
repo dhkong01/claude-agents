@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "mode": "weekly",
+  "date": "2026-11-29",
+  "mode": "daily",
   "rs_top10": [
     {
       "ticker": "PANW",
@@ -45,34 +45,36 @@
   ],
   "rs90_count": 14,
   "geo_risk": {
-    "date": "2026-11-28",
-    "risk_score": 10.0,
-    "risk_level": "HIGH",
-    "market_bias": "RISK_OFF",
-    "high_risk_signals": 3,
-    "medium_risk_signals": 4,
+    "date": "2026-11-29",
+    "risk_score": 4.5,
+    "risk_level": "MEDIUM",
+    "market_bias": "NEUTRAL",
+    "high_risk_signals": 1,
+    "medium_risk_signals": 2,
     "sector_impacts": {
       "Energy": "ELEVATED",
       "Semiconductors": "ELEVATED",
       "Defense": "ELEVATED"
     },
     "top_risk_events": [
-      "Russia’S Big Ambitions For A.I. Are Undercut By Constraints Of War"
+      "New Restrictions On War Coverage Stir Press Freedom Concerns In Ukraine",
+      "Pakistan Sends Troops To Saudi Arabia For Defense Amid War With Houthis",
+      "Saudi Warplanes And Cardamom Tea"
     ],
-    "recommendation": "고위험 국면 (Energy, Semiconductors, Defense 비중 축소). 포지션 축소 및 현금 비중 확대 권장.",
+    "recommendation": "중간 리스크. 분산 포트폴리오 유지. Energy, Semiconductors, Defense 섹터 모니터링.",
     "hedge": {
-      "long_pct": 15,
-      "sqqq_pct": 25,
-      "cash_pct": 60,
-      "per_stock_pct": 3.0,
-      "action": "MAX_DEFENSIVE",
+      "long_pct": 75,
+      "sqqq_pct": 10,
+      "cash_pct": 15,
+      "per_stock_pct": 15.0,
+      "action": "LIGHT_HEDGE",
       "sqqq_active": true,
       "elevated_sectors": [
         "Energy",
         "Semiconductors",
         "Defense"
       ],
-      "reasoning": "Risk 10.0 — 극단 방어. SQQQ 25% + 현금 60%. 롱 최소화. [Energy, Semiconductors, Defense ELEVATED]"
+      "reasoning": "Risk 4.5 — SQQQ 10% 소형 헤지, 현금 15% 확보. [Energy, Semiconductors, Defense ELEVATED]"
     }
   },
   "vcp_top20": [
@@ -1459,6 +1461,23 @@
   ],
   "top5": [
     {
+      "ticker": "CCEP",
+      "final_score": 54.9,
+      "canslim_score": 0,
+      "rs_rating": 87.2,
+      "vcp_score": 105,
+      "donchian_signal": "BREAKOUT",
+      "current_price": 118.06,
+      "donchian_upper": 117.99,
+      "donchian_lower": 114.67,
+      "dist_to_upper_pct": -0.1,
+      "dist_to_lower_pct": 2.9,
+      "pivot": 118.15,
+      "sector": "",
+      "in_both": false,
+      "allocation_pct": 15.0
+    },
+    {
       "ticker": "REGN",
       "final_score": 44.7,
       "canslim_score": 64,
@@ -1473,7 +1492,7 @@
       "pivot": null,
       "sector": "Healthcare",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 15.0
     },
     {
       "ticker": "ADP",
@@ -1490,7 +1509,7 @@
       "pivot": 315.0,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 15.0
     },
     {
       "ticker": "CTAS",
@@ -1507,7 +1526,7 @@
       "pivot": 228.13,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 15.0
     },
     {
       "ticker": "AAPL",
@@ -1524,24 +1543,7 @@
       "pivot": null,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 3.0
-    },
-    {
-      "ticker": "MDLZ",
-      "final_score": 68.0,
-      "canslim_score": 61,
-      "rs_rating": 81.0,
-      "vcp_score": 95,
-      "donchian_signal": "HOLD",
-      "current_price": 67.77,
-      "donchian_upper": 67.81,
-      "donchian_lower": 65.69,
-      "dist_to_upper_pct": 0.1,
-      "dist_to_lower_pct": 3.1,
-      "pivot": 67.88,
-      "sector": "Consumer Defensive",
-      "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 15.0
     }
   ],
   "sqqq_channel": {
@@ -1553,5 +1555,117 @@
     "dist_to_lower_pct": 10.6,
     "channel_width_pct": 40.7,
     "ticker": "SQQQ"
-  }
+  },
+  "price_freshness": {
+    "status": "FRESH",
+    "latest_date": "2026-11-27",
+    "checked_at": "2026-11-30 03:42",
+    "sample": {
+      "SPY": 728.32,
+      "QQQ": 650.99,
+      "NVDA": 150.49
+    }
+  },
+  "tracking": [
+    {
+      "ticker": "CCEP",
+      "current": 118.06,
+      "donchian_upper": 117.99,
+      "donchian_lower": 114.67,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -0.1,
+      "dist_to_lower_pct": 2.9,
+      "channel_width_pct": 2.9
+    },
+    {
+      "ticker": "REGN",
+      "current": 992.14,
+      "donchian_upper": 987.09,
+      "donchian_lower": 920.69,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -0.5,
+      "dist_to_lower_pct": 7.2,
+      "channel_width_pct": 7.2
+    },
+    {
+      "ticker": "ADP",
+      "current": 319.43,
+      "donchian_upper": 316.72,
+      "donchian_lower": 301.19,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -0.8,
+      "dist_to_lower_pct": 5.7,
+      "channel_width_pct": 5.2
+    },
+    {
+      "ticker": "CTAS",
+      "current": 228.58,
+      "donchian_upper": 228.51,
+      "donchian_lower": 218.92,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -0.0,
+      "dist_to_lower_pct": 4.2,
+      "channel_width_pct": 4.4
+    },
+    {
+      "ticker": "AAPL",
+      "current": 358.54,
+      "donchian_upper": 356.27,
+      "donchian_lower": 342.56,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -0.6,
+      "dist_to_lower_pct": 4.5,
+      "channel_width_pct": 4.0
+    },
+    {
+      "ticker": "PANW",
+      "current": 366.76,
+      "donchian_upper": 380.57,
+      "donchian_lower": 309.29,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 3.8,
+      "dist_to_lower_pct": 15.7,
+      "channel_width_pct": 23.0
+    },
+    {
+      "ticker": "CRWD",
+      "current": 217.2,
+      "donchian_upper": 261.15,
+      "donchian_lower": 208.97,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 20.2,
+      "dist_to_lower_pct": 3.8,
+      "channel_width_pct": 25.0
+    },
+    {
+      "ticker": "AMD",
+      "current": 424.54,
+      "donchian_upper": 585.3,
+      "donchian_lower": 406.03,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 37.9,
+      "dist_to_lower_pct": 4.4,
+      "channel_width_pct": 44.2
+    },
+    {
+      "ticker": "ZS",
+      "current": 239.49,
+      "donchian_upper": 247.82,
+      "donchian_lower": 185.19,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 3.5,
+      "dist_to_lower_pct": 22.7,
+      "channel_width_pct": 33.8
+    },
+    {
+      "ticker": "GILD",
+      "current": 177.0,
+      "donchian_upper": 178.29,
+      "donchian_lower": 166.43,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 0.7,
+      "dist_to_lower_pct": 6.0,
+      "channel_width_pct": 7.1
+    }
+  ]
 }

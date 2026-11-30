@@ -1,6 +1,23 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "stocks": [
+    {
+      "ticker": "CCEP",
+      "final_score": 54.9,
+      "canslim_score": 0,
+      "rs_rating": 87.2,
+      "vcp_score": 105,
+      "donchian_signal": "BREAKOUT",
+      "current_price": 118.06,
+      "donchian_upper": 117.99,
+      "donchian_lower": 114.67,
+      "dist_to_upper_pct": -0.1,
+      "dist_to_lower_pct": 2.9,
+      "pivot": 118.15,
+      "sector": "",
+      "in_both": false,
+      "allocation_pct": 15.0
+    },
     {
       "ticker": "REGN",
       "final_score": 44.7,
@@ -16,7 +33,7 @@
       "pivot": null,
       "sector": "Healthcare",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 15.0
     },
     {
       "ticker": "ADP",
@@ -33,7 +50,7 @@
       "pivot": 315.0,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 15.0
     },
     {
       "ticker": "CTAS",
@@ -50,7 +67,7 @@
       "pivot": 228.13,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 15.0
     },
     {
       "ticker": "AAPL",
@@ -67,38 +84,21 @@
       "pivot": null,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 3.0
-    },
-    {
-      "ticker": "MDLZ",
-      "final_score": 68.0,
-      "canslim_score": 61,
-      "rs_rating": 81.0,
-      "vcp_score": 95,
-      "donchian_signal": "HOLD",
-      "current_price": 67.77,
-      "donchian_upper": 67.81,
-      "donchian_lower": 65.69,
-      "dist_to_upper_pct": 0.1,
-      "dist_to_lower_pct": 3.1,
-      "pivot": 67.88,
-      "sector": "Consumer Defensive",
-      "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 15.0
     }
   ],
   "hedge": {
-    "long_pct": 15,
-    "sqqq_pct": 25,
-    "cash_pct": 60,
-    "per_stock_pct": 3.0,
-    "action": "MAX_DEFENSIVE",
+    "long_pct": 75,
+    "sqqq_pct": 10,
+    "cash_pct": 15,
+    "per_stock_pct": 15.0,
+    "action": "LIGHT_HEDGE",
     "sqqq_active": true,
     "elevated_sectors": [
       "Energy",
       "Semiconductors",
       "Defense"
     ],
-    "reasoning": "Risk 10.0 \u2014 \uadf9\ub2e8 \ubc29\uc5b4. SQQQ 25% + \ud604\uae08 60%. \ub871 \ucd5c\uc18c\ud654. [Energy, Semiconductors, Defense ELEVATED]"
+    "reasoning": "Risk 4.5 \u2014 SQQQ 10% \uc18c\ud615 \ud5e4\uc9c0, \ud604\uae08 15% \ud655\ubcf4. [Energy, Semiconductors, Defense ELEVATED]"
   }
 }

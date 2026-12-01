@@ -1,33 +1,32 @@
 {
-  "date": "2026-11-29",
-  "risk_score": 4.5,
-  "risk_level": "MEDIUM",
-  "market_bias": "NEUTRAL",
+  "date": "2026-12-01",
+  "risk_score": 1.5,
+  "risk_level": "LOW",
+  "market_bias": "RISK_ON",
   "high_risk_signals": 1,
-  "medium_risk_signals": 2,
+  "medium_risk_signals": 0,
   "sector_impacts": {
     "Energy": "ELEVATED",
-    "Semiconductors": "ELEVATED",
+    "Semiconductors": "WATCH",
     "Defense": "ELEVATED"
   },
   "top_risk_events": [
-    "New Restrictions On War Coverage Stir Press Freedom Concerns In Ukraine",
-    "Pakistan Sends Troops To Saudi Arabia For Defense Amid War With Houthis",
-    "Saudi Warplanes And Cardamom Tea"
+    "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+    "Are We Closer Than We Think To World War Iii?",
+    "Another Step Toward A Changed Europe?"
   ],
-  "recommendation": "\uc911\uac04 \ub9ac\uc2a4\ud06c. \ubd84\uc0b0 \ud3ec\ud2b8\ud3f4\ub9ac\uc624 \uc720\uc9c0. Energy, Semiconductors, Defense \uc139\ud130 \ubaa8\ub2c8\ud130\ub9c1.",
+  "recommendation": "\uc800\uc704\ud5d8 \uad6d\uba74 \u2014 \ucd94\uc138 \ucd94\uc885 \ucd5c\uc801 \ud658\uacbd. \uacf5\uaca9\uc801 \ud3ec\uc9c0\uc158 \uac00\ub2a5.",
   "hedge": {
-    "long_pct": 75,
-    "sqqq_pct": 10,
-    "cash_pct": 15,
-    "per_stock_pct": 15.0,
-    "action": "LIGHT_HEDGE",
-    "sqqq_active": true,
+    "long_pct": 100,
+    "sqqq_pct": 0,
+    "cash_pct": 0,
+    "per_stock_pct": 20.0,
+    "action": "FULL_LONG",
+    "sqqq_active": false,
     "elevated_sectors": [
       "Energy",
-      "Semiconductors",
       "Defense"
     ],
-    "reasoning": "Risk 4.5 \u2014 SQQQ 10% \uc18c\ud615 \ud5e4\uc9c0, \ud604\uae08 15% \ud655\ubcf4. [Energy, Semiconductors, Defense ELEVATED]"
+    "reasoning": "Risk 1.5 \u2014 \ucd94\uc138 \ucd94\uc885 100% \ub871 \uc720\uc9c0. SQQQ \ubd88\ud544\uc694. [Energy, Defense ELEVATED]"
   }
 }

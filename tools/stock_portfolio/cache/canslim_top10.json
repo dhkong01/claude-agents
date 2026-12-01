@@ -1,68 +1,14 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "analyzed": 139,
   "top10": [
     {
-      "ticker": "REGN",
-      "canslim_score": 64,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 10,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "market_cap": 102634758144,
-      "price": 992.14,
-      "rs_rating": 97.6
-    },
-    {
-      "ticker": "ABNB",
-      "canslim_score": 61,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 7,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Consumer Cyclical",
-      "industry": "Travel Services",
-      "market_cap": 106912333824,
-      "price": 179.16,
-      "rs_rating": 90.0
-    },
-    {
-      "ticker": "MDLZ",
-      "canslim_score": 61,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 10,
-        "S": 7,
-        "L": 7,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Consumer Defensive",
-      "industry": "Confectioners",
-      "market_cap": 85785862144,
-      "price": 67.77,
-      "rs_rating": 81.0
-    },
-    {
       "ticker": "PANW",
-      "canslim_score": 58,
+      "canslim_score": 61,
       "scores": {
         "C": 10,
         "A": 7,
-        "N": 4,
+        "N": 7,
         "S": 10,
         "L": 10,
         "I": 10,
@@ -70,9 +16,27 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 301109968896,
-      "price": 366.76,
+      "market_cap": 331651153920,
+      "price": 403.96,
       "rs_rating": 99.0
+    },
+    {
+      "ticker": "REGN",
+      "canslim_score": 61,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 10,
+        "S": 4,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "market_cap": 100303036416,
+      "price": 969.6,
+      "rs_rating": 95.6
     },
     {
       "ticker": "AMD",
@@ -88,9 +52,27 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 702641537024,
-      "price": 424.54,
+      "market_cap": 708003954688,
+      "price": 427.78,
       "rs_rating": 96.9
+    },
+    {
+      "ticker": "MU",
+      "canslim_score": 58,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 1,
+        "S": 10,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "market_cap": 783626731520,
+      "price": 690.46,
+      "rs_rating": 96.2
     },
     {
       "ticker": "TXN",
@@ -106,9 +88,27 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 257546158080,
-      "price": 281.85,
+      "market_cap": 259912826880,
+      "price": 284.44,
       "rs_rating": 91.4
+    },
+    {
+      "ticker": "AMGN",
+      "canslim_score": 58,
+      "scores": {
+        "C": 7,
+        "A": 7,
+        "N": 10,
+        "S": 7,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "market_cap": 252346023936,
+      "price": 466.52,
+      "rs_rating": 90.8
     },
     {
       "ticker": "ROP",
@@ -124,27 +124,27 @@
       },
       "sector": "Technology",
       "industry": "Software - Application",
-      "market_cap": 47978201088,
-      "price": 484.45,
-      "rs_rating": 90.7
+      "market_cap": 47749427200,
+      "price": 482.14,
+      "rs_rating": 90.1
     },
     {
-      "ticker": "KDP",
+      "ticker": "ABNB",
       "canslim_score": 58,
       "scores": {
         "C": 10,
-        "A": 7,
+        "A": 10,
         "N": 7,
-        "S": 10,
+        "S": 7,
         "L": 7,
         "I": 10,
         "M": 7
       },
-      "sector": "Consumer Defensive",
-      "industry": "Beverages - Non-Alcoholic",
-      "market_cap": 50608951296,
-      "price": 35.45,
-      "rs_rating": 84.5
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "market_cap": 106285752320,
+      "price": 178.11,
+      "rs_rating": 88.7
     },
     {
       "ticker": "CSX",
@@ -160,27 +160,27 @@
       },
       "sector": "Industrials",
       "industry": "Railroads",
-      "market_cap": 94713806848,
-      "price": 51.38,
-      "rs_rating": 82.4
+      "market_cap": 94492590080,
+      "price": 51.26,
+      "rs_rating": 86.6
     },
     {
-      "ticker": "SBUX",
-      "canslim_score": 58,
+      "ticker": "MDLZ",
+      "canslim_score": 57,
       "scores": {
         "C": 10,
         "A": 10,
         "N": 10,
-        "S": 4,
-        "L": 7,
+        "S": 7,
+        "L": 3,
         "I": 10,
         "M": 7
       },
-      "sector": "Consumer Cyclical",
-      "industry": "Restaurants",
-      "market_cap": 124042878976,
-      "price": 108.8,
-      "rs_rating": 80.3
+      "sector": "Consumer Defensive",
+      "industry": "Confectioners",
+      "market_cap": 84760535040,
+      "price": 66.96,
+      "rs_rating": 79.8
     }
   ]
 }

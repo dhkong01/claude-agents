@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "rs90_count": 14,
   "stocks": [
     {
@@ -11,7 +11,7 @@
       "rs_rating": 98.3
     },
     {
-      "ticker": "REGN",
+      "ticker": "ZS",
       "rs_rating": 97.6
     },
     {
@@ -19,23 +19,23 @@
       "rs_rating": 96.9
     },
     {
-      "ticker": "ZS",
+      "ticker": "MU",
       "rs_rating": 96.2
     },
     {
-      "ticker": "GILD",
-      "rs_rating": 95.5
-    },
-    {
-      "ticker": "ADP",
-      "rs_rating": 94.8
+      "ticker": "REGN",
+      "rs_rating": 95.6
     },
     {
       "ticker": "INSM",
+      "rs_rating": 94.9
+    },
+    {
+      "ticker": "GILD",
       "rs_rating": 94.2
     },
     {
-      "ticker": "AMGN",
+      "ticker": "ADP",
       "rs_rating": 93.5
     },
     {
@@ -43,7 +43,7 @@
       "rs_rating": 92.8
     },
     {
-      "ticker": "MU",
+      "ticker": "FTNT",
       "rs_rating": 92.1
     },
     {
@@ -51,84 +51,84 @@
       "rs_rating": 91.4
     },
     {
+      "ticker": "AMGN",
+      "rs_rating": 90.8
+    },
+    {
       "ticker": "ROP",
-      "rs_rating": 90.7
+      "rs_rating": 90.1
+    },
+    {
+      "ticker": "SNDK",
+      "rs_rating": 89.4
     },
     {
       "ticker": "ABNB",
-      "rs_rating": 90.0
-    },
-    {
-      "ticker": "AAPL",
-      "rs_rating": 89.3
-    },
-    {
-      "ticker": "FTNT",
-      "rs_rating": 88.6
-    },
-    {
-      "ticker": "CTAS",
-      "rs_rating": 87.9
-    },
-    {
-      "ticker": "CCEP",
-      "rs_rating": 87.2
+      "rs_rating": 88.7
     },
     {
       "ticker": "IDXX",
-      "rs_rating": 86.5
+      "rs_rating": 88.0
     },
     {
-      "ticker": "COST",
-      "rs_rating": 85.8
-    },
-    {
-      "ticker": "WMT",
-      "rs_rating": 85.2
-    },
-    {
-      "ticker": "KDP",
-      "rs_rating": 84.5
-    },
-    {
-      "ticker": "FAST",
-      "rs_rating": 83.8
-    },
-    {
-      "ticker": "GEHC",
-      "rs_rating": 83.1
+      "ticker": "CTAS",
+      "rs_rating": 87.3
     },
     {
       "ticker": "CSX",
-      "rs_rating": 82.4
+      "rs_rating": 86.6
+    },
+    {
+      "ticker": "CCEP",
+      "rs_rating": 85.9
+    },
+    {
+      "ticker": "AAPL",
+      "rs_rating": 85.2
+    },
+    {
+      "ticker": "FAST",
+      "rs_rating": 84.6
+    },
+    {
+      "ticker": "ANET",
+      "rs_rating": 83.9
+    },
+    {
+      "ticker": "COST",
+      "rs_rating": 83.2
     },
     {
       "ticker": "PYPL",
-      "rs_rating": 81.7
+      "rs_rating": 82.5
+    },
+    {
+      "ticker": "GEHC",
+      "rs_rating": 81.8
+    },
+    {
+      "ticker": "WMT",
+      "rs_rating": 81.1
+    },
+    {
+      "ticker": "KDP",
+      "rs_rating": 80.4
     },
     {
       "ticker": "MDLZ",
-      "rs_rating": 81.0
+      "rs_rating": 79.8
     },
     {
-      "ticker": "SBUX",
-      "rs_rating": 80.3
-    },
-    {
-      "ticker": "LIN",
-      "rs_rating": 79.6
-    },
-    {
-      "ticker": "VRTX",
-      "rs_rating": 78.9
+      "ticker": "STX",
+      "rs_rating": 79.1
     }
   ],
   "portfolio_rs": {
-    "VKTX": 53.3,
-    "MRVL": 69.9,
-    "CRDO": 14.5,
-    "NBIS": 12.5,
-    "RDDT": 11.8,
-    "VRT": 22.2
+    "VKTX": 57.1,
+    "MRVL": 70.8,
+    "CRDO": 19.9,
+    "NBIS": 12.4,
+    "RDDT": 11.7,
+    "VRT": 23.4
   }
 }

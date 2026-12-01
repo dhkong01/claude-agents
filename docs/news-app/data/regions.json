@@ -1,9 +1,69 @@
 {
   "date": "2026-11-30",
   "us": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "region": "US",
     "headlines": [
+      {
+        "title": "Netflix taps seasoned WBD execs for new film label",
+        "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+        "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "My husband covers his dad s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+        "summary": "His sister, 50, still lives at home and has never paid for rent, utilities or groceries.",
+        "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
+        "source": "WSJ"
+      },
+      {
+        "title": "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVEtKOW9aRkhKVDZ2ZkJ3dGNCQ2t0NnRjMDVuMmhmTGRqaUlIRGFrbHJ5T3lPcXFUeW16czcwTks2MVNiQmhoZTJtRVNmMFVNR3FoRFVvamhyRFBNUVpReWwxc1NRVXlnVjZKYWtMWHctbEdMenpIVlhJZkp6cE1UNXRaMGYwZlhnQ1JycUZEMklSN3dQMTQyOXhlX2FIUmg0a093eTFXT2I4ckZMS0JnT1FYN2Jrdw?oc=5",
+        "source": "Bloomberg"
+      },
+      {
+        "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVBRNkVWZUxTOVhsdDN2WkV2QXZydnB2NkoyNEoxNTh0TXY1c1FDSzlPWEczQWV0dFZ3OUh3MVYyd0FjVFMtVERSTnVVMFNIeUtkbTFLc2dmbk5rOVdMLWlfaFNQS0N5Z0VqMW01cDNWcExQQzN2WjhXQng2UEx5LVFWNXJObGU2TXdR?oc=5",
+        "source": "Barron's"
+      },
+      {
+        "title": "Hunger Games feasts at lackluster Thanksgiving box office",
+        "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+        "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+        "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers it has never fallen for the month in three straight years.",
+        "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Israel, Qatar to Get Up to 500,000 U.S.-Made Chips Combined for AI Build-Out",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXgyZ2hnMHFSV25fNU5UenoyU0lwRk1YbWlQUzNGRTJVbTJqMFFNS21XTjZ0azhqRzhrdlZEaU4xQmU3TVFPZ1ZXTUtyNDN6cmdiWWwwaE9MdnZlUnlETzRzZ0JFYWdSUGlFUG9QMElUa0h4cXFLMU5KSTZDd3dtYmF4RXVzd09VMTk4bDlnb3cxRjl6c2M2djlUblVpMUMyMnZSSWpFY0ZibTNZ?oc=5",
+        "source": "WSJ"
+      },
+      {
+        "title": "Indonesia's Sovereign Wealth Fund CIO Unexpectedly Resigns",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGFhVGpjZHVxSUtvMXdsa2wwMTJLRnRUdnlDZkx4YWhnTTBEemxsTGcxbTB2eHRKX3FoNDhhYU5GVzFWR05TdHpjaURBRmlST1VUa1BJMFlRMlR2MnA3VXBUeTFLSFRPempIdEtZRnBLLUpuVHdJdk1Ua0tiQkVEQTNRa3Z5ZnBBaEV6Nl8tc0dia2JpQjJYdlFPS0cwQkZjcU5ZTXhXWEd6SDQxQWpwcUR3?oc=5",
+        "source": "Bloomberg"
+      },
+      {
+        "title": "Micron Stock Is Rebounding, but a Rival Is Coming for the U.S. Memory Market",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NU0tIMEVIcm55UFBBQ3NGSFh5OFNCQlNlYTRXOVBxYXJObUJRaFRDbXZaUWdubEk0VHRmazlRRVFnZktQUFAxcHo5R0hiX1p5VEZ3b2xZS3A4dmJjZnFhUjcxallHcW9sN0pYRFp4TjVFTm1sY0E?oc=5",
+        "source": "Barron's"
+      },
       {
         "title": "Netflix s gaming strategy is maturing. Will it pay off?",
         "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
@@ -11,27 +71,27 @@
         "source": "CNBC"
       },
       {
-        "title": "I ve been married for 58 years. It s our money, not his and hers. Why do so many couples keep their finances separate?",
-        "summary": "My wife stopped working outside the home in 1970.",
-        "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+        "title": "This biotech s stock rocketed 92% after lung-cancer drug outperforms Merck s Keytruda",
+        "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+        "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
         "source": "MarketWatch"
       },
       {
-        "title": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
+        "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzdlhETXluXzBZV0ttaHUzb0QtTk9SV3IzT1ItMGpha1hwb1c5Nl9kMjBHTmotX2otQ01GeGM0OXRaelBhNFpOakRuNEl1MndaWGlEWGJ5ZkxJNFZod3JmZ3RNaDFLdkZQRl9wUGZsMFlTS0FjQWhz?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnVuQmRZaUdMV0RCMndwVDc2R2RIQmRmeTBXVjBFWGJyem1sUVFyQXNRZDhiSDFxVTk2QUx3YTZhQ04weEE0Z213QUFfUXVWZG9GTVhyX1doeGppLVBmdnlsdUUwS0lmNTQ2S2JEVUpHODAzVFViNEE4b2VwQVhMWlZ6cmFpM1VwbktQb0d4emV3bmxnczFaQUFnY3lEeExReVB3VWp5MnhId2h0Wmpv?oc=5",
         "source": "WSJ"
       },
       {
-        "title": "Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount",
+        "title": "Global Oil Market Risks ‘Big, Big Surplus’ in 2027, Rystad Warns",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeERPaUc0d3VzYWdqd2Zvd1F0aml1STdua1RMVWUzelJiZEZEb2tHd1MxQlQ3UFFSV1k2UGpoV3p5RmFNdzdsY3gxa29vdl9aUDdiUHhma2c4RWI0SmU0WlllVXlLaGI2NjFObWtaYUQxYWVaZkx4azdNbHlid0I2cmZkcDhGbnk3ZFdxQjZPcVVsVmhqN01LWlVnTlFJbUpZQUtLQXk5TC1HcF8yYzlQenhYeFY?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMjREVmRuRG9tMGNKc2lZb3ROZDVoc1RxclREVFBFNzloeWZGZmZGVnBQMkVtdG1UenBvRnR1Y3dPX3RTTl95NmQzdHh1VzJYZ0RYNkdYVGtENzJPYmxLTnZ3c3c5SFBWYklpV1FkaWRBSlZsQ3Y1MEg3SFcteW5BcmNyZFoyVVRIczBBN2ZZeG1rTEExcVptMkpHUk1lRVcxWXZ0cjBHOWlzbkY0SFF6Uw?oc=5",
         "source": "Bloomberg"
       },
       {
-        "title": "Stock Futures Edge Higher Ahead of Jobs Report, Huang’s Capitol Hill Trip",
+        "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TaWRVZk5iU2I1TllfNGh2Y2lXeS1NZ3lVaHp4MDNJUWNEejgyRUJ5dTc2c05GdWRGclZGb3F5c0JwVG5XRVh2WnhVVHBna3ZINXpmQV82ZjdYa0d0RHZieUZTQVc5S3lWRUczYTdPNV9vY2Mta00wcmx3?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSjlTZzJZVXFWdmwwM3k0aWJkb2ZTVU8zSUhIWDRwLXFSOFhjejhOblVuQ3h3OEdfYnBMbVBwckFNUm1WUGw1OXp5MDhkZXpoZ2txVk1vUzRiaVdmMEYxeFZjVGo?oc=5",
         "source": "Barron's"
       },
       {
@@ -41,101 +101,41 @@
         "source": "CNBC"
       },
       {
-        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it s done for my 401(k). Am I a hypocrite?",
-        "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-        "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-        "source": "MarketWatch"
-      },
-      {
-        "title": "The Week That Will Show Washington’s AI Party Is Over",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFNnRHlZbVlodFg0cUx1MmY4andVdnVUSTYwbWdEQ0R3QWxJMTV0VjRZUHpndUtHcmo2SXZVaGRVaFFwMEVNWUtQMWdoM1Z2OVl6dWk1MFRCdGJjQklLc0VER3ljd21qMTVCSTVlWG1SWGplNGJTWHJaMlhIenhYQ0F0N0k2bzA1WUFpeFdlaw?oc=5",
-        "source": "WSJ"
-      },
-      {
-        "title": "South Korean Stocks Climb on Potential Doubling of Rescue Fund",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQy01Yk5rQzBNeXRNTkFlRnVFUFNrUlRENG1lclhZZDdZZU93RlpDOG5jMjMwR2R5VnljQ3pfa2NFeDh3eExySzA4NDVrampjQjJfOWlSVmczYmFpRXA0amFESkZxTkJRZDBrQjM5RjNmcENtN29ZajFiUElEanQtVWV2cGtzSHRYcHV5Q0NMaVRULUlKdUVZNTVsd05MWms4SDRJMnFpcUJLdmltUW9Ua0l0dw?oc=5",
-        "source": "Bloomberg"
-      },
-      {
-        "title": "Retiring Early vs. Working Past 65: How Staying on the Job Affects Your Mind",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUtJemxOU0N3NFByX1NZV2ZXR3VVQlFsWmlGeDBOWXYwQl9idG1HVEYwUVprSV9tQVZrYUlqaWw4ZXFQbmg4NlhpX3VpZ3NTUWhtY1RhY3BUZHExRGpFSzZmeExoMU5oRmgxSFVtYnREcDZzQ1RwMVBhQUtSLWtZWFZtaw?oc=5",
-        "source": "Barron's"
-      },
-      {
-        "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
-        "summary": "The microdrama category has exploded at a time when traditional forms of media face waning interest and YouTube claims more viewing hours.",
-        "link": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
-        "source": "CNBC"
-      },
-      {
-        "title": "I m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-        "summary": "Given my age, I never make a major new purchase without thinking about the future.",
-        "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-        "source": "MarketWatch"
-      },
-      {
-        "title": "Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjk3enl6Y0dERlh6RHpxcFRwWGJIVXI0VGxmS084ZFM5TFBETklrNzhySzlGY292WGhCNE4zYWdtYTBFd0pyazNlOTJUOHMzS2s1VVcwYUdHTUZ4elVvTTJFd21FRXRobXhON1NpWnk0Y3RXdWlSbTVyV2d0UHVxUF8wWnpWNUdiU3J0S3FGR05VbFNISTZsNUZhem9EVkw0a0RpWTVvSUIyRWlweVE?oc=5",
-        "source": "WSJ"
-      },
-      {
-        "title": "Spanish Conservatives Win and Look to Govern With Far-Right Vox",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON04xQzczNXhMSTdiaTlvdWs1RVJHT3JKRzV6ZUdKR0hybk1LVV9OVEhIVjRpXy1zM0FBU3hWQUFTQ0lmaThvUkstZEFEWi1obnFYME10ZkxEMHN5ckRsSTBkUXhoMTU5WFlIME1ibDJ1UUxfWVNTV0lWUXdYbHlCWlJ0TXVuaTIxb2hnVnhUOHU3MERTMzQzbThmTjh0aVRZaU1BWWl3NnVBUXZTclgxVU53ajk?oc=5",
-        "source": "Bloomberg"
-      },
-      {
-        "title": "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNnF4NE1xZl9zWktTckdGaTBNM1JUR1JJQkNWWkNXbnRjZFBvOXNvQ2k1LWFkUE5zWHJLRmJqcEI1X0dWMm92ZlFxZUlvaTg3a2VxOEpPYU1tOEtUUjN4TE9mb2FPZEVHdlVLeHdCenpXLVI4d3c3ZDJ3emlrTS1fRWpn?oc=5",
-        "source": "Barron's"
-      },
-      {
-        "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who s to blame?",
-        "summary": "Retirement is a financial status, not an age.",
-        "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-        "source": "MarketWatch"
-      },
-      {
-        "title": "Opinion | Jensen Huang Bails Out Zohran Mamdani",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTkxHb0dlTnB5REVrS1pHYUIwMkVNRUtraHFWdG5BQVJmX25DSnRSSkltRnNnS01KdHN2WXMteF9RdWFpc0RkRlJrYnhMdWJONU90enpId08tTXNaY251NzBDRVdqS0V3MnMwb0U5UjlsUTRxeTlaV1dJb2VKWDg?oc=5",
-        "source": "WSJ"
-      },
-      {
-        "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
-        "source": "Bloomberg"
-      },
-      {
-        "title": "Trump Account Contributions Are Coming Soon. Is Your Company on the List?",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONmFtckdKLTNfNWlPcWM5Yk9WQmlMWHo0N3hoX2NGOFhiT0lFTjZfbnh4QXpiYU5kbjVWS082NTZwbURzM1NFOE1LZkREbmRlMUZnaUhCZXFibEVaY1FORERJMDU3Rmx5cnlDQ3NYbkR3UEtrc3pDOEpOU29XTF80eTl0UkhvT3NyS21OMm5TQ3NpckhfUHpRRjd3?oc=5",
-        "source": "Barron's"
-      },
-      {
         "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
         "summary": "He explained that he wasn t trying to hide the payment, but his former wife lost her job in a medical billing company.",
         "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
         "source": "MarketWatch"
+      },
+      {
+        "title": "The Great Sugar Debate Spreading Through America’s Courts",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUTliNWM0NnJPNGNxYVNlendpbUc3U3NfRl9RZHRtY1V0MVdRWnlYN0g0NnYyQmxTN2xVVjliY2hmLUEtdTdjbWh3WERVQ0xpbUFIeVRHSlhMWnN6N2RXZklWcmVMV3J3ZzZUcjRrOXpteGNUdG9hcXVzcm1XNmlHS19VOEpEWlg2V3Nj?oc=5",
+        "source": "WSJ"
+      },
+      {
+        "title": "Europe Moves Closer to Shutting Its Border With Russia",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcWI0YmI0OGtVTE1CZUtrZFp1eFdQSDN2NHNOajJZNTJCRDM2d0dKeGUzUF9zOE51NTlZQnVVVS1qOWs1U3RBMlJ1dEdSVUo3aENmMDE4Vl8tbmNtcTJ0OGY1UE9GcTJwa3JtbS1tSmNiUVhCRHZDZUptTEpyX01FNHVzTFREa1NvWTAtdTNLMFhaMktLWUxjaUdOMVJQdVpmeFBCNXZLTkI?oc=5",
+        "source": "Bloomberg"
+      },
+      {
+        "title": "Bloom Energy Stock Soars. SpaceX Could Be Its Next Big Customer.",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2JqdGphY3ptOHVNLTdMQVZNbGZ3NGtKcXlGbi1ZSjhTaVBBbGJvWUhSVDF0SzZZOW9pSjE0UTB1VzhtOVd6clZyUnRMRUw3ZDNmU2lkcmowTS1NbnZfb2hIRzM2QlY0WWNSY3V5TWZVcXhITmxIMnhEQlA5S1VIWU05azQySzFuc0E?oc=5",
+        "source": "Barron's"
       }
     ],
-    "trend_headline": "AI 반등과 젠슨 황의 의회 행보에 쏠린 시선",
-    "summary": "엔비디아 CEO 젠슨 황의 의회 증언과 주요 고용 보고서 발표를 앞두고, 아시아 증시와 나스닥 선물은 AI 관련주 반등에 힘입어 상승세를 보이고 있습니다. 반면 일각에서는 AI 랠리의 지속 가능성에 대한 회의론과 함께 아마존의 자체 AI 칩 사업 진출 등 경쟁 구도 심화 우려도 공존하고 있습니다.",
+    "trend_headline": "앤트로픽 AI 암호화 해독설과 미 국채금리 상승",
+    "summary": "앤트로픽의 양자 암호화 관련 이슈가 소프트웨어 및 사이버보안 섹터에 큰 변동성을 유발한 가운데, 연준의 추가 금리 인상 경계감으로 미 국채 수익률이 상승하며 시장 전반에 부담으로 작용했습니다. 반면 AI 인프라 확충을 위한 반도체 수출 승인과 개별 기업의 호실적 모멘텀은 특정 기술주와 바이오주의 급등세를 이끌었습니다.",
     "key_points": [
-      "엔비디아 CEO 젠슨 황의 캐피톨힐(의회) 방문 및 증언 예정",
-      "아시아 증시와 나스닥 선물, AI 주가 반등에 힘입어 상승세 기록",
-      "아마존의 자체 AI 칩 사업 진출로 엔비디아와의 경쟁 구도 심화"
+      "미 국채 수익률 상승세와 연준의 금리 인상 기대감 지속",
+      "앤트로픽 AI의 암호화 균열 발견 이슈로 관련 기술주 및 소프트웨어 섹터 요동",
+      "서밋 테라퓨틱스의 폐암 치료제 호조로 바이오주 92% 폭등"
     ],
     "sector_hints": [
       "Technology",
-      "Semiconductors",
-      "Consumer Discretionary"
+      "Healthcare",
+      "Financials"
     ]
   },
   "asia": {
@@ -416,19 +416,19 @@
     ]
   },
   "europe": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "region": "EUROPE",
     "headlines": [
       {
-        "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-        "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-        "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+        "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+        "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+        "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "New cars to comply with European law regulating brakes, tyres and battery wear",
-        "summary": "The newly implemented Euro 7 standard doesn't tighten carbon emissions regulations from car exhaust but focuses on brakes, tyres and batteries.",
-        "link": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear",
+        "title": "Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks",
+        "summary": "Nvidia's reinstated chief executive Jensen Huang is expected on Capitol Hill on Tuesday for the first of two appearances this week as lawmakers probe the potential national security risks of his affair with a woman US officials suspect was spying for China.",
+        "link": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-to-face-questions-on-capitol-hill-over-national-security-risks",
         "source": "Euronews Business"
       },
       {
@@ -438,21 +438,45 @@
         "source": "DW Business"
       },
       {
-        "title": "Trump taunts Sánchez over Spanish election defeat",
-        "summary": "The pair have always had a fractious relationship, disagreeing vehemently on several hot-button issues.",
-        "link": "https://www.politico.eu/article/spain-election-2026-donald-trump-taunts-pedro-sanchez-over-defeat/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "Short selling rules undermine EU capital markets",
+        "summary": "Shorting is a valuable mechanic for markets. The solution to the EU rules is simple, maintains data for regulators and is already shown to work elsewhere.",
+        "link": "https://www.politico.eu/sponsored-content/short-selling-rules-undermine-eu-capital-markets/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
       },
       {
-        "title": "What's a tax code? And why you should check yours",
-        "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-        "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+        "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+        "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+        "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-        "summary": "Rating agency S&P Global is keeping France's sovereign rating at A+ but downgrading its outlook from stable to negative. The economy minister calls this 'a very clear signal that we must have a budget'.",
-        "link": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
+        "title": "What 23-hour trading of US stocks means for European investors",
+        "summary": "US stocks are set to trade 23 hours a day, five days a week, on Nasdaq, NYSE Arca and other US exchanges once a new overnight session opens on Sunday 6 December. The change follows a year in which tokenised markets, open around the clock, set prices while Wall Street was closed.",
+        "link": "https://www.euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors",
+        "source": "Euronews Business"
+      },
+      {
+        "title": "Indian workers fill Germany s labor gaps but face hurdles and risks",
+        "summary": "The number of Indians working in Germany has grown rapidly in recent years. But many continue to face challenges in the labor market. Some also fall victim to recruitment scams, leaving them vulnerable to exploitation.",
+        "link": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-bus-2091-rdf",
+        "source": "DW Business"
+      },
+      {
+        "title": "Does Burnham understand AI risks?",
+        "summary": "Presented by TikTok",
+        "link": "https://www.politico.eu/podcast/politics-at-sam-and-annes/does-burnham-understand-ai-risks/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "source": "Politico Europe"
+      },
+      {
+        "title": "Thames Water's lenders submit last ditch rescue plan",
+        "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+        "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "Outages and digital pandemics: Preventing the next digital crisis",
+        "summary": "'The next crisis is a matter of when, not if' warns Tomas Lamanauskas of the International Telecommunication Union in an opinion piece for Euronews. International cooperation should help build more resilient digital infrastructure, from submarine cables to terrestrial networks and satellite systems.",
+        "link": "https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis",
         "source": "Euronews Business"
       },
       {
@@ -462,95 +486,71 @@
         "source": "DW Business"
       },
       {
-        "title": "Sweden’s Kristersson set for second term as PM with centrist, far-right backing",
-        "summary": "After abandoning Social Democrat Magdalena Andersson, the Center Party will vote to keep conservative leader Ulf Kristersson in power on Monday.",
-        "link": "https://www.politico.eu/article/sweden-ulf-kristersson-set-for-second-term-as-pm-after-left-bloc-splits/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
+        "summary": "Discoveries made by Anthropic’s AI could foreshadow future vulnerabilities in post-quantum encryption standards, but don’t have real-world consequences today.",
+        "link": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
       },
       {
-        "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-        "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-        "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+        "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+        "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "Azerbaijani and Armenian civil societies seek 'new history' in new round of peace talks",
-        "summary": "Azerbaijan and Armenia's civil societies hold their fifth round of Peace Bridge talks to openly address differences and find a way forward together.",
-        "link": "https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks",
+        "title": "EU tells Washington not to impose its China chip restrictions on Europe",
+        "summary": "EU trade Commissioner Maroš Šefčovič defended the bloc’s “effective” export controls, insisting there was “no leakage”, as a US bill threatens restrictions that could hit Dutch semiconductor equipment giant ASML.",
+        "link": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe",
         "source": "Euronews Business"
       },
       {
-        "title": "EU-Indonesia trade deal opens new markets, but challenges remain",
-        "summary": "The agreement offers new export and investment opportunities for Jakarta and Brussels. But can Indonesia turn Europe s growing interest in its markets and critical minerals into sustainable gains at home?",
-        "link": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
-        "source": "DW Business"
-      },
-      {
-        "title": "Spain s right sweeps Sánchez out of power",
-        "summary": "Center-right leader Alberto Núñez Feijóo is set to be the next prime minister, but will need support from the far-right Vox party.",
-        "link": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "Anthropic delays release of its next models by at least 6 weeks",
+        "summary": "Anthropic CEO Dario Amodei announced the move in a blog post as researchers sound the alarm on AI’s ability to autonomously create future models.",
+        "link": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
       },
       {
-        "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-        "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+        "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+        "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+        "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "Trump tariffs brought EU and Indonesia closer on trade, minister tells Euronews",
-        "summary": "US tariffs brought the EU and Indonesia closer, Indonesia's Coordinating Minister for Economic Affairs Airlangga Hartarto said in an exclusive interview with Euronews. After a decade of talks, the two sides signed a deal last week, and the minister expects it to lift trade by 50% in three years.",
-        "link": "https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews",
+        "title": "Uzbekistan offers stakes in state-participated companies to attract investors",
+        "summary": "Uzbekistan says it sold state assets worth €2.3 billion in the first 11 months of 2026, including around €395 million to foreign buyers. Its next privatisation programme covers companies in banking, aviation and other sectors.",
+        "link": "https://www.euronews.com/2026/11/30/uzbekistan-offers-stakes-in-state-participated-companies-to-attract-investors",
         "source": "Euronews Business"
       },
       {
-        "title": "Police shoot Albanian MP with rubber bullet during anti-government protest",
-        "summary": "Opposition lawmaker Kliti Hoti is in stable condition.",
-        "link": "https://www.politico.eu/article/police-shoot-albanian-mp-kliti-hoti-with-rubber-bullet-during-anti-government-protest/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "Trump administration warns US companies that China has gotten riskier",
+        "summary": "The warning adds to a series of administration moves putting pressure on Beijing as President Donald Trump works to preserve a fragile trade truce with Xi Jinping.",
+        "link": "https://www.politico.com/news/2026/11/30/trump-administration-china-warning-01185505?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
       },
       {
-        "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-        "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-        "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+        "title": "US issues rare warning over risks of doing business in China",
+        "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+        "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "Uzbekistan and Kazakhstan reopen key border crossing for up to 100,000 travellers a day",
-        "summary": "The reopening comes as the EU seeks stronger transport and trade links with Central Asia. The upgraded checkpoint could also ease pressure on regional freight routes and support cross-border tourism.",
-        "link": "https://www.euronews.com/2026/11/27/uzbekistan-and-kazakhstan-reopen-key-border-crossing-for-up-to-100000-travellers-a-day",
-        "source": "Euronews Business"
-      },
-      {
-        "title": "Sánchez loses Spanish election — as it happened",
-        "summary": "The center-right People's Party is out to dethrone Socialist Prime Minister Pedro Sánchez, but may well need to form a coalition with the far right.",
-        "link": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
-        "source": "Politico Europe"
-      },
-      {
-        "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-        "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-        "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      },
-      {
-        "title": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say",
-        "summary": "If confirmed, the cuts could affect about 9% of the company's global workforce. SAP's shares in Frankfurt were down on Friday morning.",
-        "link": "https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say",
+        "title": "Healthcare and school support staff stage 24-hour strike across Portugal",
+        "summary": "Mário Rui, the president of the National Union of Workers in Services and Public Entities, which called the healthcare strike, said the biggest disruption had been to scheduled operations and appointments.",
+        "link": "https://www.euronews.com/2026/11/30/health-and-school-staff-24-hour-national-strike-sees-80-and-70-turnout",
         "source": "Euronews Business"
       }
     ],
-    "trend_headline": "프랑스 신용등급 전망 하향과 유로존 인플레 둔화",
-    "summary": "프랑스의 신용등급 전망이 부정적으로 하향 조정되며 재정 건전성 우려가 커진 가운데, 유로존 주요국의 인플레이션은 둔화세를 보였습니다. 이와 함께 EU의 새로운 규제 도입과 지정학적 리스크에 따른 에너지 비용 상승이 기업 활동에 복합적인 압박을 가하고 있습니다.",
+    "trend_headline": "프랑스 신용등급 전망 하향과 EU 7 규제 시행",
+    "summary": "S&P가 프랑스의 국가신용등급 전망을 부정적으로 낮추며 재정 긴축 압박을 높였고, 유럽연합은 브레이크·타이어·배터리 마모를 규제하는 유로 7 표준을 본격 시행하며 자동차 및 공공 부문 전반에 걸쳐 정책적 변화를 가속화하고 있습니다.",
     "key_points": [
-      "S&P, 프랑스의 국가신용등급 전망을 '안정적'에서 '부정적'으로 하향 조정",
-      "11월 프랑스 소비자물가 상승률 2.9%로 둔화되며 에너지 가격 하락 반영",
-      "유로 7 표준 도입으로 자동차 업계의 브레이크·타이어·배터리 마모 규제 본격화"
+      "S&P Global, 프랑스 신용등급 'A+' 유지하되 전망을 안정적에서 부정적으로 하향",
+      "유럽연합, 배출가스 외에 브레이크·타이어·배터리 마모를 규제하는 신규 'Euro 7' 표준 도입",
+      "독일 소프트웨어 거물 SAP, AI 전환에 대응해 1만 명 규모(전체의 약 9%)의 감원 검토"
     ],
     "sector_hints": [
-      "Energy",
       "Financials",
-      "Automotive"
+      "Consumer Discretionary",
+      "Technology"
     ]
   }
 }

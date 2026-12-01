@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "us": {
     "date": "2026-12-01",
     "region": "US",
@@ -139,169 +139,181 @@
     ]
   },
   "asia": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "region": "ASIA",
     "countries": {
       "KR": {
         "headlines": [
           {
-            "title": "방사성 폐기물 지키는 네바퀴 로봇…현대차 모베드 출격",
+            "title": "GM 한국사업장, 11월 4만3881대 판매…6개월 연속 증가",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202611308235g",
+            "link": "https://www.hankyung.com/article/202612012542g",
             "source": "한국경제"
           },
           {
-            "title": "임이자 “미래대응기금 토론회 하자… 날짜만 달라”",
-            "summary": "임이자 국민의힘 정책위의장이 경제·재정 분야 원로 학자들과 함께 청와대가 미래대응기금에 관한 온라인 생중계 토론회를 열자고 제안했다. 미래대응기금에 대한 학계의 우려를 공론의 장으..",
-            "link": "https://www.mk.co.kr/news/economy/12221489",
+            "title": "인카금융서비스, 심두섭 부회장 승진…각자대표 체제로",
+            "summary": "보험 판매수수료 4년 분급제 대응…현장 책임경영 강화대형 법인보험대리점(GA) 인카금융서비스가 심두섭 영업부문총괄 대표이사 사장을 부회장으로 승진시키고 각자대표이사로 선임했다. 내..",
+            "link": "https://www.mk.co.kr/news/economy/12223167",
             "source": "매일경제"
           },
           {
-            "title": "인도네시아 담배시장 4위 꿰찬 KT&G…전자담배로 영토 확장",
+            "title": "[단독] 에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202611308170i",
+            "link": "https://www.hankyung.com/article/2026120126491",
             "source": "한국경제"
           },
           {
-            "title": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
-            "summary": "",
-            "link": "https://www.mk.co.kr/news/economy/12221471",
+            "title": "30인 미만 사업장 감독권한, 지방정부로 위임... 시행령 국무회의 의결",
+            "summary": "노동감독관 직무집행법 시행령 의결 개인정보 처리 등 직무수행 사항 규정오는 8일부터 상시 근로자 30인 미만 사업장에 대한 노동감독 권한이 일부가 지방정부에 위임된다. 고용노동부는..",
+            "link": "https://www.mk.co.kr/news/economy/12223159",
             "source": "매일경제"
           },
           {
-            "title": "의료법엔 '진료 비율 제한'만 있는데…복지부, 시행규칙에 '500건 상한' 신설",
+            "title": "66~75세 노인 빈곤율 사상 첫 20%대로 하락",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202611308262i",
+            "link": "https://www.hankyung.com/article/2026120127231",
             "source": "한국경제"
           },
           {
-            "title": "신한은행, 기업 퇴직연금 수수료 낮춘다…강소기업 최대 50% 할인",
-            "summary": "DB형 수수료율 최대 0.26%포인트 인하 중소·영세기업 맞춤형 연금 자산관리 강화신한은행이 기업의 퇴직연금 운영 비용 부담을 줄이기 위해 수수료를 낮추고 할인 대상도 확대했다. ..",
-            "link": "https://www.mk.co.kr/news/economy/12221459",
+            "title": "2개월 넘게 합의점 못 찾은 사회적대화... 대통령·장관도 의견 제각각",
+            "summary": "초광역특구 사회적대화 실무협의체 “기업 간 격차 완화 위해 노력” 합의 주52시간 예외 등 쟁점은 여전히 표류 대통령은 ‘시행령’ 장관은 ‘노동특례’ 국회는 초광역특구 특위서 입법..",
+            "link": "https://www.mk.co.kr/news/economy/12223095",
             "source": "매일경제"
           },
           {
-            "title": "AI 특수 누리는 가온전선 \"데이터센터용 전력설비 주문 밀렸다\"",
+            "title": "삼성重, 美 텍사스서 '바다 위 AI센터' 띄운다",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202611307572i",
+            "link": "https://www.hankyung.com/article/2026120126431",
             "source": "한국경제"
           },
           {
-            "title": "“애들 학원 하나씩 끊어야 해”…5% 육박 주담대 금리, 추가 인상 가능성도",
-            "summary": "기준금리 3.25%…추가 긴축 가능성도 주담대 평균금리 4.98%…6개월째 상승한국은행이 기준금리를 인상하면서 주택담보대출을 받은 차주들의 이자 부담이 한층 커질 전망이다. 이미 ..",
-            "link": "https://www.mk.co.kr/news/economy/12221454",
+            "title": "'석유 최고가격제' 첫 보전액 1조 … 정유사 반발",
+            "summary": "정부가 석유 최고가격제 시행에 따른 정유업계의 1차 손실보전액을 약 1조원으로 확정했다. 최고가격제로 3조원대 손실을 입었다고 주장해온 정유업계가 향후 이의신청과 법적 대응에 나설..",
+            "link": "https://www.mk.co.kr/news/economy/12223092",
             "source": "매일경제"
           },
           {
-            "title": "이마트24, 무게·지역 관계없이 3200원… '올라잇 택배' 출시",
+            "title": "두발로 걷는 'LG 클로이드', CES서 신형 휴머노이드 공개",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202611308214i",
+            "link": "https://www.hankyung.com/article/2026120126351",
             "source": "한국경제"
           },
           {
-            "title": "KB손보, 드론보험 보장 확대…가족 조종·드론경기 사고도 보장",
-            "summary": "가족 누구나 운전 특약 신설 하루 1만원에 최대 5억 보장KB손해보험이 가족의 드론 조종은 물론 에어쇼·드론경기 중 발생한 배상책임 사고까지 보장하는 ‘KB드론배상책임보험’을 개정..",
-            "link": "https://www.mk.co.kr/news/economy/12221446",
+            "title": "유가 하락에 출구 고심하는 정부…휘발유부터 단계적 정상화 가능성",
+            "summary": "국제유가가 최근 하향 안정세를 보이면서 정부가 석유 최고가격제 출구전략을 내놓을지 주목된다. 국제 석유제품 가격이 떨어지면서 인위적인 가격 통제를 유지할 필요성이 줄어들고 있기 때..",
+            "link": "https://www.mk.co.kr/news/economy/12223080",
             "source": "매일경제"
           }
         ],
-        "summary": "기준금리 3.25% 인상에 따른 주담대 금리 5% 육박과 이자 부담 심화 속에서, 증안펀드 자금 납입이 신속 개시되며 시장 안정화 조치가 병행되고 있습니다."
+        "summary": "한국은 삼성중공업의 해양 AI센터 추진과 LG전자의 휴머노이드 공개 등 첨단 기술 융합 시도가 돋보였으며, GM의 판매량 증가와 함께 정부의 석유 최고가격제 보전 등 에너지·산업 정책 변화가 맞물렸습니다."
       },
       "JP": {
         "headlines": [
           {
-            "title": "Japanese companies aim to spur tourist spending under new tax-free system",
+            "title": "Taiwan-India direct flights resume after more than 6-year hiatus",
             "summary": "",
-            "link": "https://asia.nikkei.com/business/travel-leisure/japanese-companies-aim-to-spur-tourist-spending-under-new-tax-free-system",
+            "link": "https://asia.nikkei.com/business/travel-leisure/taiwan-india-direct-flights-resume-after-more-than-6-year-hiatus",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Approval of Japan's Takaichi slips to 60% but tops 50% for 14th month",
+            "title": "Bangkok auto show draws EV makers seeking pre-tax-hike sales boost",
             "summary": "",
-            "link": "https://asia.nikkei.com/politics/approval-of-japan-s-takaichi-slips-to-60-but-tops-50-for-14th-month",
+            "link": "https://asia.nikkei.com/business/automobiles/bangkok-auto-show-draws-ev-makers-seeking-pre-tax-hike-sales-boost",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Philippines tests Trump's 'historic' security pledges",
+            "title": "Indonesian sovereign fund's CIO resigns amid weak profit outlook",
             "summary": "",
-            "link": "https://asia.nikkei.com/politics/defense/philippines-tests-trump-s-historic-security-pledges2",
+            "link": "https://asia.nikkei.com/business/finance/indonesian-sovereign-fund-s-cio-resigns-amid-weak-profit-outlook",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Rodrigo Duterte's trial to begin at ICC over drug war killings",
+            "title": "Netflix Pakistani drama sparks row in India ahead of release",
             "summary": "",
-            "link": "https://asia.nikkei.com/politics/rodrigo-duterte-s-trial-to-begin-at-icc-over-drug-war-killings",
+            "link": "https://asia.nikkei.com/business/media-entertainment/netflix-pakistani-drama-sparks-row-in-india-ahead-of-release",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Japan's regional banks roiled by rising rates after three-decade lull",
+            "title": "VinFast buys its way into Mexico amid stalled US factory plan",
             "summary": "",
-            "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-regional-banks-roiled-by-rising-rates-after-three-decade-lull",
+            "link": "https://asia.nikkei.com/business/automobiles/vinfast-buys-its-way-into-mexico-amid-stalled-us-factory-plan",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Taiwan's party chairs are the big local election winners",
+            "title": "Indian farmers find relief with heat-resistant seeds as El Nino intensifies",
             "summary": "",
-            "link": "https://asia.nikkei.com/opinion/taiwan-s-party-chairs-are-the-big-local-election-winners",
+            "link": "https://asia.nikkei.com/business/agriculture/indian-farmers-find-relief-with-heat-resistant-seeds-as-el-nino-intensifies",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Japan's China imports to top $188bn in 2026, led by electronics and autos",
+            "title": "Hong Kong court weighs confiscation of Jimmy Lai's assets",
             "summary": "",
-            "link": "https://asia.nikkei.com/economy/trade/japan-s-china-imports-to-top-188bn-in-2026-led-by-electronics-and-autos",
+            "link": "https://asia.nikkei.com/spotlight/hong-kong-security-law/hong-kong-court-weighs-confiscation-of-jimmy-lai-s-assets",
             "source": "Nikkei Asia"
           },
           {
-            "title": "'Plan B' spreads as countries hedge against great-power deals",
+            "title": "North Korea's Kim Jong Un arrives in Beijing on state visit",
             "summary": "",
-            "link": "https://asia.nikkei.com/spotlight/comment/plan-b-spreads-as-countries-hedge-against-great-power-deals",
+            "link": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-arrives-in-beijing-on-state-visit",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
+            "title": "South Korea ready to intervene in market with major boost to $8.1bn fund",
             "summary": "",
-            "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
+            "link": "https://asia.nikkei.com/business/markets/south-korea-ready-to-intervene-in-market-with-major-boost-to-8.1bn-fund",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
+            "title": "Australia pauses Anthropic-backed data center to assess impact",
             "summary": "",
-            "link": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido",
+            "link": "https://asia.nikkei.com/business/technology/australia-pauses-anthropic-backed-data-center-to-assess-impact",
             "source": "Nikkei Asia"
           }
         ],
-        "summary": "BOJ의 정책 변화로 인한 금리 인상 기조 속에서 지방은행들이 수익성 및 리스크 관리에 직면해 있으며, 관광객 소비 확대를 위한 새로운 면세 시스템 도입을 추진 중입니다."
+        "summary": "일본 중심의 아시아 뉴스로는 방콕 모터쇼의 EV 판매 경쟁과 인도네시아·태국 등 아시아권 공급망 및 물류 인프라 재편 움직임이 두드러지게 관측되었습니다."
       },
       "TW": {
         "headlines": [
           {
-            "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
+            "title": "What Taiwan Can Teach America About Building a Chip Industry",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDR1OXBiSUtBUlRvWFBzTXlEc1NoYU9NeERlZlRQUTZpVVVOZmJ2VmtCRlVBakN6WU9BWnhxS2hYbUV1aTVydndZeUVCNWlUQS1JUEI4MEFNUW1ubHhIQ1hNN2ExbFV1Tll5SWRzT0FXQUtrVlc2OWpBR0hLaGstSXUxcGJ5dEJXS0lEUzRUTk1QMkw4MlZUbk4tYWQwSTB6b3MxVlBqWTR6Q1U?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG1zRVB4SzJkZEJJbVV4cXFiNVdCUTJiZlNDRU5Hbnh6Q2w0N19UU2Y0U1hVT3NWMGxaME5mR1BrN1puYkFpVXdmQlpKQ2ZOUk5YZmhrVVIwbGprRzRTX0FSS0U3aWpPbjNzTVF3UjlnUFFGcWQwYmwtZnpHVEc0aDZsMk55UQ?oc=5",
             "source": "Google News"
           },
           {
-            "title": "I've traveled around Asia to countries like Japan and Thailand. They were nice, but the place I loved most surprised me.",
+            "title": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcG5zNEVha2taeUFZbmNMNERnd2tZeWJYSFF3ZHlxbUJCRmtZRk92a2ZQcWowR0JPTjJTS1d6bTF3YVZRckIwYTViTXNxTVE0RmFibERoTDViQzkyak4wREs2V2NsUkRaUGV3RnBCRnZoajRFQTdyN0ZpazQ2d2JHU2RETU9EMnNjTEJMR1FMRHA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUk3aWxrRUsxMm9rZGZCV0dUeWFHaFFqOGZINmUxVWowNkluNk90a0pJSk9XSkVudDdJTVVjVGNPeWQ5RU90enF6MUJvQ0tEdmg3UUdPWV9MdmQxaFozTjAwbUV5a1FpS1VqSGJOU2NxTDNHOHdCMXQ4WWVGLUdkbGJUbjFKTFhsMWw3aG0teUZnalFnd1d5M2xpVlFxYm10SURKelhlcHZhNm13WWcwSEdudmM?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap",
+            "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027?",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakNUeHlpTm9CSkhZR1I2S00tZUl6T2NUVjFzdVhVN2lHeWE2d3VFdUF0LU1DMVVCTVdKS2lxYnJ4RHVETDA2MTBYRnRNb3MwWXpZYWJyQjRnNEJ2ME4ydURMNVlRNEhDNzJvVWtLMmowcUJpelFkaDBCUWdxSHFlQ1pPb003T0xqQlZFWXkwaTBsRG5xVzVhNk9iTGhhd0p0MTJKSjlVZ3VpOWhJeEtpdVlxbDFOZkdxMXlxOFBqQjQzNXBld3JoNUZxSGhsdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3c3Uzdselp3ZHE2dEp4eURUZHo5TDBHSXY1elFHamJaUG12NkRWQXpSZ1BrZWMxbDRrR2ZvUmYtNTR5QVktTFVCYlFLd1JzTFV0aTRxTmYxZzgya3JKcnNoeGZMaXFiaHpqVmZhZUhRUDMwczEwWFNoaTJHbThiNjNUSUdsVFhmbzVqNnNTajA1UEdyVDVub3JJMEtsWTRMbFU3NV8xZnFIUQ?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.",
+            "title": "Qualcomm grants CEO, CFO collective $65M in incentive awards",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTBJZmFiVkpRU3Y1MVlZZXVvamVQMWZsaXlOaEdmaWtLX29ndlEyc25HNG8ybFloV3Bhd0gzSGM0S1pWbnRoUmV5RVBpSWlFVkdzMW9GbnlFM1d3clVXX2dhckd6SC02RG9pMldmbXZpUjBKNlFEYkJmSWhhVjY0bVdJdnlsaE9tWnQ3S1pfTExKZHAwUmMzenJlakF6YlB2bFNYd2tueXVOUWU0MXcyU0NhdGk2VDlfdjJudW5lbDdDaDloYkZob21VTUtmNHlXMVFxMC1ZXzZObFF2UFNYbXhuYm1hOUIxV3A5MXU2X2V0WXYxYWFwR3I0MXZkRXBxQVE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHh6aVFQQTdsdUVSVEVuUmhobzZFRERJM253SThkZ3dZODMwd3pKTEdpM3FJVnUxZ3d1T29rZkxRRFc0cWdSNUxGTmJyd25BV2I2ZEMwZEZjQTJNN2ExTHk4RlQ1dVBvdU96NEdVdDhxM1pPMGdBUDA3elZlTmhjLXJQcXRmUU9NOWR4UXNsOWFsaEdzUGtxSGZzTFNqOTBBaEFHdmx3?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Taiwan Stocks Surge Past 40,000 Points on First Post-Election Trading Day; TAIEX Jumps Over 1,200 Points at Open, TSMC Rises NT$50",
+            "title": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTnk1cURFWk94UVZwc1p2cXJxRUlLVkY1dW1YWTJheTNTS25tSFRKM3lERmwza3FNVGVuY0hGNkx4N1doLU11dGNEaWRqaGtKaTgyNmxlaUtHVzRaN1pFSVpVMWgwR19iQmpVaVQ3ZDM3akgzZ1E?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRElRdzdZM1JWMUhrM2xST0ZqaGFTdzRvSkZHaUVFV3Fid1BEbkUzUlJWSVhJM0dzaTlmQXNjV3hHSHluQ2VPWmFGQ2ZDeDhPT09PYlRDbnU?oc=5",
+            "source": "Google News"
+          },
+          {
+            "title": "Taiwan Stocks Rebound 420 Points to Reclaim 41,540 as TSMC Slumps in Late Trading; Nine PCB Shares Hit Limit-Up",
+            "summary": "",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXZkdyemp2TUJRZGpxaXFoNGlhTHdRYmZqSERJQW15OVZwbFVjOGxHbnFnelN0b3ZWaEVEYUR5aVE1WHcxNWJlQ3dQNDU3SmYzQkI0aXozRElGVjFNZDZFWjFCTnVKclY2aHRKc1JPcXhVbTNUVHc?oc=5",
+            "source": "Google News"
+          },
+          {
+            "title": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain",
+            "summary": "",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVdCTldDUENUSmVxdHpOMlJiTUdaYmNDa01vVkx2SEZUOUk2V1BXeXIxaDZveTdxUTRBcDMyRkd4VGpZdjdHRVhqSll0cHBycUF2YTFnVTVBdkhnbzJRcm9IZk9Ud2hRTC16cWYwMDhlNHEzQ2NhRXZ3YUxWaVlGdlpUVWgwdFU3N21wLWpfOWNFQjRqbkJid1ktTF9GQ2RsN0o2Ny1XZWpOU3JncFZBU3FR?oc=5",
             "source": "Google News"
           },
           {
@@ -311,108 +323,98 @@
             "source": "Google News"
           },
           {
-            "title": "2026 ELECTIONS Business groups urge post-election unity, energy policy shift",
+            "title": "Taiwan Semiconductor Manufacturing (TWSE:2330) Draws New Spotlight In Taiwan Chip Policy Story",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yY3dySXR6eUxfUFVFRm16a0J3MTk5aEd2NmNpck9iOC0xZENGdlpYMzBST0QxanNoNzlpWWxwcmFqbm1WUWJBdjUzMGswbFpTTjB2UjNjMA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeUVxMkdVWnN3Rk0yMDVZc2hiUW5ha1NxdHlzckRkQUsyZXNZSGhzWEhlZkE3STBjb3BUbFVhTUZhOTNtN3l0eUdtbk81Y202cDFsY18wMTRvRDh5OGtKc0ljNjdwNy1yT0tod2FNbTFwa2Y2aDRIUGNUalVBRjVXb1k0ajFZWGZqWENQTUxFUG9ZMV9XeUo5REVpcjM2MzFfSEhueEFVa09NYzRtdUxWZVNNUzZEdERUUzI1Z0VGZGNqbHEzZy1PTnBnREZtakFjNnpQNzNyNWVNVk9qaTlwcDJSTlJqYUw1QlhBMVRJM0lMTE5zLXNZ?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Taiwan’s Fate: Off the Agenda but on the Table",
+            "title": "MediaTek seeks loan amid custom AI chip push",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMThRdlV0dVRsOEpoNHRzQW1qSHlLdUZFUmJWUmZhU3VhNm5pc05nVDBMbVZPbnYxZlh1RmozTFB0a19RYmRhR0RHVEpCd0hnVXQ3d0Y0QThGM0h4c2JLNzI2M01XRG04cS1UbHpsVGQyMkZ0SV9CZ1EycUs3el90UkJlS05KU2NLWnlvUGhSemlUb25VR2ZrZFVjMkdWM2M?oc=5",
-            "source": "Google News"
-          },
-          {
-            "title": "Trump is expected to visit TSMC's Phoenix campus, where they make Nvidia chips",
-            "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXVhel8xWU5Yci1TVVl5MFFZSFEwNmtaVFptMFA2NkkxOWppNTBxb0dzWVBESzdreHpLVEhjb1lkcmQ0NXo3Ukx2b21HcWw2UEZKd3o1YmxRYml2aGFrcWg2TEx1TEFGRDNPNmdHRTNaOUl0ejRJbmF5a2I5TGtiVUc2ZGdGb0dUd3pJUi1nMnIxcmJDX3FObkVKazQyVzVBWUNLOTRFLXR1SjE2eUhMNVZ2NA?oc=5",
-            "source": "Google News"
-          },
-          {
-            "title": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
-            "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1lkakFoSnF2VGJSOUxUR2NYTGVNaEZBYVFNU3N6RC0yOF9xODdILU9Lcm41Ujk0N1dHOXpOMW1OMGE0Q0V6UDYxR0dNalFVRWlabDZzQUZsemhRaGpnejk0UzdCRUIzOHBJamNCbVRSc050SHJLb0ZkbV84d2dlenhkeG83UjFyS1kxY25maVBZUFlfYlBfLUExLU9DMzBUaWxmOHZkbVZVZ1ZNQjlvQ0ZKWjhYTjI5OVlQWGRCb0NaSElwal9MMzktQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FTi1NbXF3aGR6ZU9FNkZmcVdsZWpLZEZsVS01MU10TE9Ecl9xejJySjMzZmJCU05BdG5HQ1A0a2E0eFZjZ3dnTDhSN2xtaFUwcFpmWHJibjNkRXpKVW52c29fX0FlMkRGYVU0alpYUW1CUDVZa0E?oc=5",
             "source": "Google News"
           }
         ],
-        "summary": "선거 이후 대만 증시가 사상 최초로 40,000선을 돌파한 가운데, TSMC의 A14 프로세스 킷 개발 등 강력한 AI 반도체 수요가 사상 최고 수준의 경제 성장 기대감을 견인하고 있습니다."
+        "summary": "대만은 TSMC가 헤지펀드 상위 종목 및 글로벌 반도체 정책의 중심에 선 가운데, 대만 증시가 하락 반전 후 반등세를 보이고 AI 하드웨어 및 PCB 관련주의 강세가 이어졌습니다."
       },
       "CN": {
         "headlines": [
           {
-            "title": "Why Macau’s gaming tycoon Lawrence Ho bets big on longevity industry",
-            "summary": "Hotel and gaming tycoon Lawrence Ho Yau-lung is doubling down in the longevity industry as an engine of growth for the group’s integrated resort business in Macau and elsewhere in Asia and Europe. Hong Kong-born Ho, who was named one of the world’s youngest billionaires in 2015 by Forbes, is also se",
-            "link": "https://www.scmp.com/business/companies/article/3376118/why-macaus-gaming-tycoon-lawrence-ho-bets-big-longevity-industry",
+            "title": "China’s WuXi AppTec opens largest US factory as geopolitical risks loom for biotech",
+            "summary": "Chinese biopharmaceutical service giant WuXi AppTec has pledged to double down on the US market as it launches its largest manufacturing site in the country, even as Washington eyes tighter scrutiny of Chinese biotech. The Shanghai-based company said it started operations at a new pharmaceutical man",
+            "link": "https://www.scmp.com/business/china-business/article/3376400/chinas-wuxi-apptec-opens-largest-us-factory-geopolitical-risks-loom-biotech",
             "source": "SCMP Business"
           },
           {
-            "title": "Northern Metropolis to boost housing supply, success relies on university towns",
-            "summary": "The success of Hong Kong’s ambitious Northern Metropolis project might ultimately rest on the development of university towns in the nearly 30,000-hectare district, which is expected to house 500,000 new residences, boosting the city’s housing supply, according to CBRE. While infrastructure such as ",
-            "link": "https://www.scmp.com/business/article/3376199/northern-metropolis-boost-housing-supply-success-relies-university-towns",
+            "title": "Cyberport launches HK$500,000-per-project digital asset scheme as pilots reach commercial use",
+            "summary": "[The content of this article has been produced by our advertising partner.] Cyberport has opened phase two of the Digital Asset Pilot Subsidy Scheme, with grants worth up to HK$500,000 per project to support the commercial adoption of blockchain and digital asset technologies, building on an earlier",
+            "link": "https://www.scmp.com/presented/business/topics/cyberports-digital-asset-grants/article/3376393/cyberport-launches-hk500000-project-digital-asset-scheme-pilots-reach-commercial-use",
             "source": "SCMP Business"
           },
           {
-            "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
-            "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the technological gap with Taiwanese market leaders. Xinde’s shares surged m",
-            "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+            "title": "Citi to hire up to 40 in Shanghai after winning approval for wholly owned securities unit",
+            "summary": "Citigroup is expanding its securities business by opening close to 40 positions in Shanghai, deepening its footprint in the country with the world’s second-largest stock market amid China’s ambitious financial opening up. The US bank posted the openings in the past two months after winning regulator",
+            "link": "https://www.scmp.com/business/banking-finance/article/3376392/citi-hire-40-shanghai-after-winning-approval-wholly-owned-securities-unit",
             "source": "SCMP Business"
           },
           {
-            "title": "China’s corporate scions are concentrated in Hong Kong and Shenzhen: report",
-            "summary": "Hong Kong and Shenzhen are the most popular bases for China’s next generation of corporate leaders, according to a new report on the vast succession wave that is about to hit the country’s private sector. The report by AXA and Hurun China, released on Sunday, lists 150 corporate scions working insid",
-            "link": "https://www.scmp.com/business/companies/article/3376188/chinas-corporate-scions-are-concentrated-hong-kong-and-shenzhen-report",
+            "title": "Dual listings power Hong Kong’s US$52 billion IPO haul in bid for global No 2 spot",
+            "summary": "Driven by a wave of A+H dual listings, total funds raised through initial public offerings (IPOs) in Hong Kong surged more than 56.6 per cent year on year to HK$407.8 billion (US$52 billion) in the first 11 months of the year, according to financial data provider Wind. New listings on the Hong Kong ",
+            "link": "https://www.scmp.com/business/markets/article/3376384/dual-listings-power-hong-kongs-us52-billion-ipo-haul-bid-global-no-2-spot",
             "source": "SCMP Business"
           },
           {
-            "title": "Hong Kong homebuyers snap up all 128 new flats at The Atlas in Yau Tong",
-            "summary": "Hong Kong homebuyers flocked to the sale of 128 flats at a new project in Yau Tong on Saturday, as the developer offered prices that were lower than many used homes in nearby areas. All the new flats in The Atlas by Yuexiu Property found buyers on the day, which marked the first release of propertie",
-            "link": "https://www.scmp.com/business/article/3376181/hong-kong-homebuyers-snap-all-128-new-flats-atlas-yau-tong",
+            "title": "Cruise boom lifts Ocean Terminal passenger numbers by 50% amid Hong Kong tourism recovery",
+            "summary": "Hong Kong’s Ocean Terminal recorded a 50 per cent surge in passenger numbers in the first three quarters of the year on the back of a booming cruise business and broader recovery in the tourism sector. From January to September, the terminal recorded 89 cruise calls over 114 berthing days and more t",
+            "link": "https://www.scmp.com/business/article/3376381/cruise-boom-lifts-ocean-terminal-passenger-numbers-50-amid-hong-kong-tourism-recovery",
             "source": "SCMP Business"
           },
           {
-            "title": "Finance executives are driving Hong Kong’s luxury homes market. Can it last?",
-            "summary": "Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter capital control measures from Beijing. Assets managed by the city’s financial sect",
-            "link": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last",
+            "title": "New Beijing gambling rules lead investors to rethink stock bets",
+            "summary": "Shares of major Macau casino operators fell on Tuesday as China’s new regulations on cross-border gambling raised investor concerns that tighter scrutiny of mainland Chinese gamblers could weigh on the world’s largest gaming market. On the Hong Kong exchange, Galaxy Entertainment Group dropped 0.8 p",
+            "link": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
             "source": "SCMP Business"
           },
           {
-            "title": "Why did the latest URA project tender come in at least 22% below market valuation?",
-            "summary": "The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still command high prices but other areas often struggle to do so, according to analysts",
-            "link": "https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation",
+            "title": "Charting new waters: why belt and road banks are anchoring in Hong Kong",
+            "summary": "[The content of this article has been produced by our advertising partner.] Hong Kong’s standing as a financial centre needs little introduction. More than 70 of the world’s top 100 banks operate in the city. It is the world’s largest offshore renminbi centre and a premier platform for initial publi",
+            "link": "https://www.scmp.com/native/business/topics/domestic-global-success/article/3376232/charting-new-waters-why-belt-and-road-banks-are-anchoring-hong-kong",
             "source": "SCMP Business"
           },
           {
-            "title": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
-            "summary": "China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggern",
-            "link": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
+            "title": "‘Global efficacy’: Akeso’s cancer therapy sends its share price, US partner’s skyrocketing",
+            "summary": "Chinese firm Akeso jumped 31 per cent after its flagship cancer therapy outperformed the world’s top-selling cancer drug in a major global clinical trial, nearly doubling its US partner’s shares overnight and boosting sentiment across China’s biotechnology sector. Akeso’s ivonescimab beat Merck’s Ke",
+            "link": "https://www.scmp.com/business/china-business/article/3376363/global-efficacy-akesos-cancer-therapy-drives-share-price-us-partners-skyrocketing",
             "source": "SCMP Business"
           },
           {
-            "title": "As convenience stores face pressure, 7-Eleven set to open largest China outlet in Kunming",
-            "summary": "Convenience store giant 7-Eleven is expected to open its biggest outlet in China in Kunming, the capital of southwestern Yunnan province, next month. About 20 times larger than one of its regular shops, the 1,800 square metre (19,375 square foot) 7-Market store near the Dianchi Convention and Exhibi",
-            "link": "https://www.scmp.com/business/companies/article/3376061/convenience-stores-face-pressure-7-eleven-set-open-largest-china-outlet-kunming",
+            "title": "Foreign carmakers seize initiative in China with blizzard of new model launches",
+            "summary": "Foreign car brands have shortened new model development cycles, embarking on Chinese electric vehicle (EV) supply chain and technology to fight back against their local rivals in a slowing market where most players are facing profit pressure. Global marques from Volkswagen and BMW to Nissan are stea",
+            "link": "https://www.scmp.com/business/china-evs/article/3376360/foreign-carmakers-seize-initiative-china-blizzard-new-model-launches",
             "source": "SCMP Business"
           },
           {
-            "title": "Sky’s the limit: Chinese woman pilot rises to airline captain decade after historic flight",
-            "summary": "Chinese pilot Wang Zheng has been promoted to captain at American Airlines, 10 years after being widely recognised as the first Asian woman to fly solo around the world. “From the solitary courage of flying solo around the world in a single-engine aircraft a decade ago, to putting on the four stripe",
-            "link": "https://www.scmp.com/economy/article/3376019/skys-limit-chinese-woman-pilot-rises-airline-captain-decade-after-historic-flight",
+            "title": "Music stops for historic Hong Kong record store as local downturn forces sale",
+            "summary": "A record store that stood for 55 years in the famous tourist destination of Temple Street recently closed down, after the owner sold the premises that the shop occupied for HK$15 million (US$1.9 million). The transaction involved a ground-floor shop located at 208 Temple Street in Yau Ma Tei. With a",
+            "link": "https://www.scmp.com/business/article/3376328/music-stops-historic-hong-kong-record-store-local-downturn-forces-sale",
             "source": "SCMP Business"
           }
         ],
-        "summary": "홍콩 및 선전 중심의 기업 승계 웨이브와 함께, 중국 반도체 패키징 업계가 미국의 대중국 규제와 AI 붐을 발판 삼아 기술 격차 좁히기에 집중하고 있습니다."
+        "summary": "중국은 우시앱텍의 미국 공장 가동과 아케소의 항암제 글로벌 임상 성공 등 바이오 섹터의 약진이 두드러졌고, 홍콩을 통한 듀얼 리스팅과 금융·디지털 자산 개방 정책이 활기를 띠었습니다."
       }
     },
-    "trend_headline": "AI 반도체 호황과 금리 인상·증시 랠리 교차",
-    "summary": "대만 증시가 AI 수요에 힘입어 4만 선을 돌파하며 역대급 호조를 보인 반면, 한국과 일본은 각각 금리 인상에 따른 가계 대출 부담과 지방은행 리스크 관리라는 긴축의 압박을 동시에 소화하고 있습니다.",
+    "trend_headline": "글로벌 공급망 재편 속 첨단 기술과 바이오의 약진",
+    "summary": "오늘 아시아 시장은 한국의 첨단 로보틱스·해양 AI 도전과 대만 반도체 생태계의 견조한 지위, 그리고 중국 바이오 기업들의 글로벌 진출 가속화가 맞물리며 기술 및 헬스케어 섹터가 주도하는 역동적인 흐름을 보였습니다.",
     "cross_country_themes": [
-      "Semiconductors & AI Demand",
-      "Interest Rates & Monetary Tightening"
+      "AI 및 첨단 하드웨어",
+      "바이오·제약 글로벌 확장",
+      "지오폴리틱스 리스크 대응"
     ],
     "sector_hints": [
       "Semiconductors",
-      "Banking & Finance",
-      "Real Estate"
+      "Biotechnology",
+      "Robotics",
+      "Automotive"
     ]
   },
   "europe": {

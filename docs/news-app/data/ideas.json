@@ -1,144 +1,142 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "horizons": {
     "1w": [
       {
-        "theme": "엔비디아 청문회 및 고용지표 대기 AI 모멘텀",
+        "theme": "미국 양자 암호화 이슈발 소프트웨어 단기 변동성",
+        "sectors": [
+          "Technology"
+        ],
+        "tickers": [
+          "QQQ"
+        ],
+        "rationale": "앤트로픽의 양자 암호화 이슈로 소프트웨어 및 사이버보안 섹터 변동성이 급증한 가운데 미 국채 금리 상승 부담이 상존함",
+        "risk": "미 연준의 추가 금리 인상 경계감에 따른 국채 수익률 추가 상승",
+        "conviction": "medium"
+      },
+      {
+        "theme": "바이오·제약 호실적 및 임상 호재 단기 모멘텀",
+        "sectors": [
+          "Healthcare"
+        ],
+        "tickers": [
+          "SMMT",
+          "9926.HK"
+        ],
+        "rationale": "미국 서밋 테라퓨틱스의 폐암 치료제 성과와 중국 바이오 기업들의 임상 호재로 급등세 형성",
+        "risk": "단기 급등에 따른 차익 실현 매물 출회 가능성",
+        "conviction": "high"
+      }
+    ],
+    "1m": [
+      {
+        "theme": "AI 인프라 확장 및 글로벌 반도체 수급 집중",
         "sectors": [
           "Semiconductors",
           "Technology"
         ],
         "tickers": [
           "NVDA",
-          "QQQ"
+          "TSM"
         ],
-        "rationale": "엔비디아 CEO 젠슨 황의 의회 증언과 미국 주요 고용 보고서 발표를 앞두고 나스닥 선물 및 AI 관련주 단기 반등세 유지.",
-        "risk": "고용 지표 발표 후 금리 경로 불확실성 확대 및 AI 랠리 회의론 재점화 가능성",
+        "rationale": "미국의 AI 인프라 반도체 수출 승인 호재와 대만 파운드리·PCB 생태계의 견조한 수요가 지속적인 자금 유입을 유도",
+        "risk": "미 국채 금리 지속 상승에 따른 고밸류에이션 기술주 멀티플 압박",
         "conviction": "high"
       },
       {
-        "theme": "아시아 긴축 및 프랑스 신용 악재에 따른 단기 금융 변동성",
+        "theme": "유로 7 규제 시행에 따른 유럽 완성차 비용 부담",
         "sectors": [
-          "Financials"
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "BNPQY",
-          "JPM"
+          "CARZ"
         ],
-        "rationale": "프랑스 신용등급 전망 하향 조정과 한국·일본 등 아시아권 금리 인상/긴축 압박이 단기 센티먼트를 압박.",
-        "risk": "유로존 인플레이션 둔화에 따른 통화정책 완화 시그널의 조기 제시",
-        "conviction": "medium"
-      }
-    ],
-    "1m": [
-      {
-        "theme": "AI 반도체 밸류체인 자금 유입 및 공정 모멘텀",
-        "sectors": [
-          "Semiconductors"
-        ],
-        "tickers": [
-          "TSM",
-          "NVDA"
-        ],
-        "rationale": "대만 증시의 4만 선 돌파 및 TSMC A14 프로세스 킷 개발 등 실질적인 AI 반도체 수요 확인에 따른 1개월 수급 우위 지속.",
-        "risk": "빅테크 자체 칩 개발 움직임 가속화로 인한 기존 반도체 대표주 밸류에이션 부여 한계",
-        "conviction": "high"
-      },
-      {
-        "theme": "고금리 누적 여파에 따른 부동산 섹터 이자 부담",
-        "sectors": [
-          "Real Estate"
-        ],
-        "tickers": [
-          "VNQ"
-        ],
-        "rationale": "한국 등 아시아 금리 인상(3.25%)으로 주담대 금리가 5%에 육박하는 등 가계 및 부동산 투자 심리 단기 경색 지속.",
-        "risk": "정부 차원의 주택시장 자금 지원 정책 및 규제 완화 발표",
+        "rationale": "EU의 유로 7 표준 본격 시행으로 브레이크·타이어·배터리 마모 규제 대응을 위한 단기 비용 부담 증대",
+        "risk": "아시아 시장의 EV 판매 회복세가 규제 비용을 일부 상쇄할 가능성",
         "conviction": "medium"
       }
     ],
     "3m": [
       {
-        "theme": "유로존 인플레이션 둔화 vs 재정 건전성 우려의 상충",
+        "theme": "아시아 바이오 기업의 글로벌 임상 및 실적 가속화",
         "sectors": [
-          "Financials",
-          "Technology"
+          "Healthcare"
         ],
         "tickers": [
-          "BNPQY",
-          "MSFT"
+          "9926.HK",
+          "SMMT"
         ],
-        "rationale": "유로존 인플레이션 둔화로 중앙은행 피벗 기대감이 고조되는 반면, 프랑스 재정 약화 및 지정학적 에너지 비용 우려가 분기 실적에 복합 작용.",
-        "risk": "지정학 리스크 장기화로 인한 에너지 비용 재급등 및 인플레이션 반등",
-        "conviction": "medium"
+        "rationale": "중국 및 아시아 바이오 기업들의 글로벌 임상 성과와 위탁생산(CMO) 확장에 힘입은 분기 실적 모멘텀 형성",
+        "risk": "미·중 지정학적 갈등에 따른 바이오 공급망 규제 변수",
+        "conviction": "high"
       },
       {
-        "theme": "아시아 금융권 리스크 관리 및 융자 위축 효과",
+        "theme": "유럽 재정 리스크와 미 금리 향방에 따른 금융 섹터 혼조",
         "sectors": [
           "Financials"
         ],
         "tickers": [
-          "JPM"
+          "EUFN",
+          "XLF"
         ],
-        "rationale": "일본 지방은행 리스크 관리 강화와 한국 가계 대출 이자 부담 증대가 분기 실적 및 대손충당금 부담으로 이전.",
-        "risk": "금리 상향에 따른 예대마진 개선 효과가 대손 비용 상승을 상쇄할 가능성",
+        "rationale": "S&P의 프랑스 신용등급 전망 하향에 따른 유럽 재정 우려와 미 국채 금리 상승 압력이 매크로 불확실성을 가중",
+        "risk": "홍콩 및 중국의 디지털 자산/금융 시장 개방 가속화에 따른 수급 분산",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "차세대 반도체 초미세 공정 사이클 본격화",
+        "theme": "해양 AI 및 첨단 로보틱스 공급망 재편",
+        "sectors": [
+          "Industrials",
+          "Technology"
+        ],
+        "tickers": [
+          "010140.KS",
+          "066570.KS"
+        ],
+        "rationale": "한국 주도의 해양 AI 도전 및 휴머노이드 로보틱스 기술 융합과 아시아 물류·산업 인프라 재편의 구조적 수혜",
+        "risk": "기술 상용화 지연 및 글로벌 경기 둔화에 따른 산업재 설비투자 축소",
+        "conviction": "medium"
+      },
+      {
+        "theme": "글로벌 AI 하드웨어 생태계 구조적 확장",
         "sectors": [
           "Semiconductors"
         ],
         "tickers": [
+          "NVDA",
           "TSM"
         ],
-        "rationale": "TSMC A14 공정 킷 개발 등 글로벌 반도체 기술 경쟁과 강력한 AI 하드웨어 수요가 6개월 단위 산업 공급망 재편을 주도.",
-        "risk": "초미세 공정 수율 확보 지연 및 대만 해협 지정학적 긴장감 조성",
+        "rationale": "빅테크 기업들의 AI 인프라 투자 정착과 지정학적 리스크 대응을 위한 글로벌 반도체 공급망 재편 완료 단계 진입",
+        "risk": "빅테크 기업들의 CAPEX 집행 속도 조절",
         "conviction": "high"
-      },
-      {
-        "theme": "유럽 완성차 규제 비용 부담 및 내수 소비 디커플링",
-        "sectors": [
-          "Consumer Discretionary"
-        ],
-        "tickers": [
-          "AMZN"
-        ],
-        "rationale": "유럽의 Euro 7 규제 도입에 따른 자동차 업계 비용 부담과 일본 면세 시스템 기반 관광 소비 확대 등 지역별 모빌리티/소비 섹터 분화 심화.",
-        "risk": "유럽 환경 규제 적용 유예 또는 규제 완화 합의 도출",
-        "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "빅테크 자체 AI 칩 내재화 및 하드웨어 생태계 패러다임 전환",
+        "theme": "양자 암호화 및 차세대 보안 패러다임 전환",
         "sectors": [
-          "Technology",
-          "Semiconductors"
+          "Technology"
         ],
         "tickers": [
-          "AMZN",
-          "NVDA",
-          "MSFT"
+          "QQQ"
         ],
-        "rationale": "아마존의 자체 AI 칩 진출을 필두로 빅테크 기업들의 AI 칩 자체 개발(내재화) 기조가 강화되며 1년 단위 기술 및 공급망 패러다임 재편.",
-        "risk": "자체 칩 개발 대비 기존 GPU 대비 성능 미진으로 엔비디아 의존도 지속",
-        "conviction": "high"
+        "rationale": "양자 컴퓨터 발전에 대응하기 위한 글로벌 소프트웨어/사이버보안 구조의 근본적 재편 및 암호화 체계 전환",
+        "risk": "양자 암호화 표준화 지연 및 기업들의 보안 예산 전환 속도 불확실성",
+        "conviction": "medium"
       },
       {
-        "theme": "글로벌 통화정책 디커플링과 국가 재정 레짐 변화",
+        "theme": "유로 7 친환경 모빌리티 패러다임 안착",
         "sectors": [
-          "Financials",
-          "Real Estate"
+          "Consumer Discretionary",
+          "Industrials"
         ],
         "tickers": [
-          "BNPQY",
-          "VNQ"
+          "CARZ"
         ],
-        "rationale": "아시아의 금리 인상 기조와 유럽의 국가 신용등급 하향 등 지역별 거시 레짐 차별화가 장기 자산 배분 구조 개편을 유도.",
-        "risk": "글로벌 경기 둔화 시 중앙은행들의 동시 다발적 전격 금리 인하 전환",
+        "rationale": "유로 7 규제 정착에 따른 저마모·고효율 자동차 부품 및 배터리 기술을 보유한 기업 중심으로의 장기 산업 구조 재편",
+        "risk": "글로벌 완성차 제조사들의 규제 대응 실패 및 비용 전가 난항",
         "conviction": "medium"
       }
     ]

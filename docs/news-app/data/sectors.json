@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "sectors": [
     {
       "name": "Semiconductors",
       "direction": "positive",
-      "score": 8.0,
-      "rationale": "엔비디아 CEO 증언을 앞둔 미국 AI 관련주의 반등과 대만 TSMC의 A14 프로세스 킷 개발 및 증시 4만 선 돌파 등 강력한 AI 반도체 수요가 아시아와 미국 시장 전반의 호조를 견인하고 있습니다.",
+      "score": 8.5,
+      "rationale": "미국의 AI 인프라 수출 승인 호재와 대만 TSMC를 필두로 한 아시아 AI 하드웨어 및 PCB 생태계의 견조한 수요가 결합되어 강한 상승 모멘텀을 형성함.",
       "related_tickers": [
         "NVDA",
         "TSM"
@@ -16,39 +16,27 @@
       ]
     },
     {
-      "name": "Technology",
+      "name": "Healthcare",
       "direction": "positive",
-      "score": 6.5,
-      "rationale": "아마존의 자체 AI 칩 진출 등 빅테크 간 경쟁 심화 우려가 존재하나, 나스닥 선물 상승과 전반적인 AI 테마 반등세가 긍정적 모멘텀을 유지시키고 있습니다.",
+      "score": 8.0,
+      "rationale": "미국 서밋 테라퓨틱스의 폐암 치료제 성과에 따른 바이오주 폭등과 중국 우시앱텍, 아케소 등 글로벌 임상 및 생산 확장 호재가 주가를 강력히 견인함.",
       "related_tickers": [
-        "AMZN",
-        "MSFT"
+        "SMMT",
+        "9926.HK"
       ],
       "source_regions": [
-        "US"
+        "US",
+        "ASIA"
       ]
     },
     {
-      "name": "Financials",
-      "direction": "negative",
-      "score": -5.5,
-      "rationale": "프랑스의 국가신용등급 전망 하향 조정에 따른 재정 건전성 우려와 아시아(한국·일본)의 금리 인상 기조로 인한 가계 대출 이자 부담 및 지방은행 리스크 관리 압박이 악재로 작용하고 있습니다.",
+      "name": "Industrials",
+      "direction": "positive",
+      "score": 6.0,
+      "rationale": "한국 중심의 해양 AI 및 휴머노이드 로보틱스 기술 융합과 아시아 전반의 물류·공급망 인프라 재편 움직임이 긍정적 요소로 작용함.",
       "related_tickers": [
-        "BNPQY",
-        "JPM"
-      ],
-      "source_regions": [
-        "ASIA",
-        "EUROPE"
-      ]
-    },
-    {
-      "name": "Real Estate",
-      "direction": "negative",
-      "score": -6.0,
-      "rationale": "한국의 기준금리 인상(3.25%) 영향으로 주택담보대출 금리가 5%에 육박하면서 가계의 이자 부담이 심화되어 부동산 투자 심리 및 경기에 부정적 영향이 우려됩니다.",
-      "related_tickers": [
-        "VNQ"
+        "010140.KS",
+        "066570.KS"
       ],
       "source_regions": [
         "ASIA"
@@ -57,12 +45,16 @@
   ],
   "conflicting_signals": [
     {
-      "sector": "Consumer Discretionary",
-      "note": "유럽은 유로 7 표준 도입에 따른 완성차 업계의 규제 준수 비용 부담이 부정적인 반면, 아시아(일본)는 신규 면세 시스템 도입을 통한 관광객 소비 확대 기대감이 긍정적으로 작용하여 지역 간 신호가 상충합니다."
+      "sector": "Financials",
+      "note": "미국의 금리 인상 경계감에 따른 국채 수익률 상승과 홍콩·중국의 금융/디지털 자산 개방은 긍정적이나, 프랑스의 S&P 신용등급 전망 하향에 따른 유럽 재정 리스크가 상충함."
     },
     {
-      "sector": "Energy",
-      "note": "유럽 지표상 프랑스 물가 둔화에 따른 에너지 가격 하락세(에너지 기업 수익성 둔화)와 지정학적 리스크에 따른 에너지 비용 상승 압력이 동시에 언급되어 신호가 상충합니다."
+      "sector": "Consumer Discretionary",
+      "note": "아시아 시장의 EV 판매 경쟁 및 완성차 수요 증가는 긍정적인 반면, 유럽연합의 유로 7 표준 도입(브레이크·타이어·배터리 마모 규제)으로 인한 자동차 제조업체의 비용 부담 및 규제 리스크가 상충함."
+    },
+    {
+      "sector": "Technology",
+      "note": "AI 하드웨어 및 인프라 확충 모멘텀은 긍정적이나, 미국 앤트로픽 관련 양자 암호화 파장에 따른 소프트웨어/사이버보안 변동성과 독일 SAP의 1만 명 감원 등 구조조정 여파가 엇갈림."
     }
   ]
 }

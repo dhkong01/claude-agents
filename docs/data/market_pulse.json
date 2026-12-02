@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "indices": {
     "nasdaq": {
-      "price": 24479.21,
-      "change": 349.71,
-      "change_pct": 1.45,
+      "price": 24723.72,
+      "change": -76.33,
+      "change_pct": -0.31,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 50823.73,
-      "change": 48.79,
-      "change_pct": 0.1,
+      "price": 51341.18,
+      "change": 405.85,
+      "change_pct": 0.8,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7344.73,
-      "change": 47.24,
-      "change_pct": 0.65,
+      "price": 7417.59,
+      "change": 13.39,
+      "change_pct": 0.18,
       "label": "S&P500",
       "region": "US"
     },
@@ -59,33 +59,64 @@
     }
   },
   "breadth": {
-    "total": 515,
-    "advancers": 196,
-    "decliners": 318,
-    "unchanged": 1,
-    "adv_pct": 38.1,
-    "coverage": 99.6,
-    "as_of": "2026-11-30",
+    "total": 513,
+    "advancers": 374,
+    "decliners": 139,
+    "unchanged": 0,
+    "adv_pct": 72.9,
+    "coverage": 99.2,
+    "as_of": "2026-12-02",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
   },
   "macro": {
-    "phase": "RISK_OFF",
-    "m_score": 2,
-    "vix": 20.73,
+    "phase": "TRANSITIONAL",
+    "m_score": 6,
+    "vix": 18.5,
     "volatility": "NORMAL",
-    "fear_greed": 28.8,
+    "fear_greed": 32.5,
     "fear_greed_rating": "fear",
-    "yield2y": 4.69,
-    "yield10y": 4.92,
-    "yield30y": 5.3,
+    "yield2y": 4.74,
+    "yield10y": 5.07,
+    "yield30y": 5.42,
     "rate_env": "HIGH",
     "dollar_trend": "STRENGTHENING",
-    "market_trend": "BEAR",
-    "mfi": 25.4,
+    "market_trend": "SIDEWAYS",
+    "mfi": 28.0,
     "mfi_signal": "중립"
   },
-  "guru_insights": [],
-  "guru_date": "2026-12-01"
+  "guru_insights": [
+    {
+      "name": "Warren Buffett",
+      "insight": "유럽 자문가에 따르면 워런 버핏은 과거 엔론 투자를 피했다고 전해진다.",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpOLXpQQzMxbVE4M2J2UnNua1ZfaUxhYkR6XzZrQ1BxWmJET05jNjNTMm84YzlqTFVYaXJVTjZ0ZUNxS1M2ZU82XzV4SUhOTmx6ZG95ZWJWNml0b0NwY3EyLVkzZ3ZBSVhlblFYN0k3Yk5jSDBsd01JdmhHRnlUTjlyVTEwcml2WWdhWDRndEN3SDRzMXQySXNidlctQVdNRHlXcThWRU94MURFeTBQQg?oc=5"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "세계적인 투자자 워런 버핏이 96세를 일기로 별세했다.",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3JHcjZmTUgxRWtEVmx3dlBSSlk0eXZ1WngxbF9GSFpwSHgzYkhrTDlkN3RvM2hFdXh3cHo5Ny1nalUyYWF2Z3oxN2tHcXRpX1FmeU91LUVJWGU3NDhqdWdvdEJJYUJhSGFUbGNHSmIyYkhDek14VXV6bDJydld1dF80Zy16NG8?oc=5"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "워런 버핏의 사망 이후 버크셔 해서웨이의 향후 배당, 자사주 매입, 실적 발표 등의 행보에 관심이 모아지고 있다.",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVURod19kNnNPaG02ZC1Wdl9PM1YyUTF5bENHazFJWWxxUVBuQVp4Wmo2cGNfSVFaN01tVTZnTHRYX25sYUc1QXVHeC0yM1lrS1V4V2tHdGRNd1U0U2I1VUNXVDdXSDJCdEUzblk3NDcxRmJ2eTFodUxxZnFNaHd1c25PaDl2MWV4?oc=5"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "버핏은 자신이 사망한 후 투자자들이 회사의 잠재적 분할을 예상하여 주가가 오히려 상승할 것이라고 생각했다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "주요 투자자들은 주식 시장이 도박과 인공지능 사이의 불확실성에 직면한 결정적 시기에 타계한 워런 버핏을 추모했다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories"
+    }
+  ],
+  "guru_date": "2026-12-03"
 }

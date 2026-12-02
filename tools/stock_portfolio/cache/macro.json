@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-01",
-  "phase": "RISK_OFF",
-  "m_score": 2,
+  "date": "2026-12-02",
+  "phase": "TRANSITIONAL",
+  "m_score": 6,
   "signals": {
-    "market_trend": "BEAR",
-    "market_ret3m": -0.0376,
-    "vix_level": 20.73,
+    "market_trend": "SIDEWAYS",
+    "market_ret3m": -0.0424,
+    "vix_level": 18.5,
     "volatility": "NORMAL",
-    "yield10y": 4.92,
+    "yield10y": 5.07,
     "rate_env": "HIGH",
-    "yield30y": 5.3,
-    "yield2y": 4.69,
-    "fear_greed_score": 28.8,
+    "yield30y": 5.42,
+    "yield2y": 4.74,
+    "fear_greed_score": 32.5,
     "fear_greed_rating": "fear",
     "dollar_trend": "STRENGTHENING"
   },
   "recommended_sectors": [
-    "Utilities",
-    "Consumer Staples",
     "Healthcare",
-    "Energy"
+    "Financials",
+    "Energy",
+    "Real Estate"
   ]
 }

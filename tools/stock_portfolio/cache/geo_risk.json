@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-01",
-  "risk_score": 1.5,
-  "risk_level": "LOW",
-  "market_bias": "RISK_ON",
-  "high_risk_signals": 1,
-  "medium_risk_signals": 0,
+  "date": "2026-12-02",
+  "risk_score": 10.0,
+  "risk_level": "HIGH",
+  "market_bias": "RISK_OFF",
+  "high_risk_signals": 3,
+  "medium_risk_signals": 3,
   "sector_impacts": {
     "Energy": "ELEVATED",
     "Semiconductors": "WATCH",
-    "Defense": "ELEVATED"
+    "Defense": "WATCH",
+    "Consumer": "WATCH",
+    "Financials": "WATCH"
   },
   "top_risk_events": [
-    "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-    "Are We Closer Than We Think To World War Iii?",
-    "Another Step Toward A Changed Europe?"
+    "Israel Likely Committed War Crimes In Lebanon During War With Hezbollah, U.N. Investigation Says",
+    "Trump Removes Longtime Sanctions On Azerbaijan",
+    "Global Warming Has Crossed An Ominous Line. For A Few Days, At Least."
   ],
-  "recommendation": "\uc800\uc704\ud5d8 \uad6d\uba74 \u2014 \ucd94\uc138 \ucd94\uc885 \ucd5c\uc801 \ud658\uacbd. \uacf5\uaca9\uc801 \ud3ec\uc9c0\uc158 \uac00\ub2a5.",
+  "recommendation": "\uace0\uc704\ud5d8 \uad6d\uba74 (Energy \ube44\uc911 \ucd95\uc18c). \ud3ec\uc9c0\uc158 \ucd95\uc18c \ubc0f \ud604\uae08 \ube44\uc911 \ud655\ub300 \uad8c\uc7a5.",
   "hedge": {
-    "long_pct": 100,
-    "sqqq_pct": 0,
-    "cash_pct": 0,
-    "per_stock_pct": 20.0,
-    "action": "FULL_LONG",
-    "sqqq_active": false,
+    "long_pct": 20,
+    "sqqq_pct": 20,
+    "cash_pct": 60,
+    "per_stock_pct": 4.0,
+    "action": "MAX_DEFENSIVE",
+    "sqqq_active": true,
     "elevated_sectors": [
-      "Energy",
-      "Defense"
+      "Energy"
     ],
-    "reasoning": "Risk 1.5 \u2014 \ucd94\uc138 \ucd94\uc885 100% \ub871 \uc720\uc9c0. SQQQ \ubd88\ud544\uc694. [Energy, Defense ELEVATED]"
+    "reasoning": "Risk 10.0 \u2014 \uadf9\ub2e8 \ubc29\uc5b4. SQQQ 20% + \ud604\uae08 60%. \ub871 \ucd5c\uc18c\ud654. [Energy ELEVATED]"
   }
 }

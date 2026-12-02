@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "rs90_count": 14,
   "stocks": [
     {
@@ -7,11 +7,11 @@
       "rs_rating": 99.0
     },
     {
-      "ticker": "CRWD",
+      "ticker": "ZS",
       "rs_rating": 98.3
     },
     {
-      "ticker": "ZS",
+      "ticker": "CRWD",
       "rs_rating": 97.6
     },
     {
@@ -27,7 +27,7 @@
       "rs_rating": 95.6
     },
     {
-      "ticker": "INSM",
+      "ticker": "AMGN",
       "rs_rating": 94.9
     },
     {
@@ -39,19 +39,19 @@
       "rs_rating": 93.5
     },
     {
-      "ticker": "MAR",
+      "ticker": "INSM",
       "rs_rating": 92.8
     },
     {
-      "ticker": "FTNT",
+      "ticker": "TXN",
       "rs_rating": 92.1
     },
     {
-      "ticker": "TXN",
+      "ticker": "MAR",
       "rs_rating": 91.4
     },
     {
-      "ticker": "AMGN",
+      "ticker": "FTNT",
       "rs_rating": 90.8
     },
     {
@@ -67,39 +67,39 @@
       "rs_rating": 88.7
     },
     {
-      "ticker": "IDXX",
+      "ticker": "ANET",
       "rs_rating": 88.0
     },
     {
-      "ticker": "CTAS",
+      "ticker": "IDXX",
       "rs_rating": 87.3
     },
     {
-      "ticker": "CSX",
+      "ticker": "STX",
       "rs_rating": 86.6
     },
     {
-      "ticker": "CCEP",
+      "ticker": "CSX",
       "rs_rating": 85.9
     },
     {
-      "ticker": "AAPL",
+      "ticker": "CCEP",
       "rs_rating": 85.2
     },
     {
-      "ticker": "FAST",
+      "ticker": "COST",
       "rs_rating": 84.6
     },
     {
-      "ticker": "ANET",
+      "ticker": "KDP",
       "rs_rating": 83.9
     },
     {
-      "ticker": "COST",
+      "ticker": "MPWR",
       "rs_rating": 83.2
     },
     {
-      "ticker": "PYPL",
+      "ticker": "CTAS",
       "rs_rating": 82.5
     },
     {
@@ -107,28 +107,28 @@
       "rs_rating": 81.8
     },
     {
-      "ticker": "WMT",
+      "ticker": "AAPL",
       "rs_rating": 81.1
     },
     {
-      "ticker": "KDP",
+      "ticker": "TLN",
       "rs_rating": 80.4
     },
     {
-      "ticker": "MDLZ",
+      "ticker": "PYPL",
       "rs_rating": 79.8
     },
     {
-      "ticker": "STX",
+      "ticker": "FAST",
       "rs_rating": 79.1
     }
   ],
   "portfolio_rs": {
-    "VKTX": 57.1,
-    "MRVL": 70.8,
-    "CRDO": 19.9,
-    "NBIS": 12.4,
-    "RDDT": 11.7,
-    "VRT": 23.4
+    "VKTX": 56.4,
+    "MRVL": 72.9,
+    "CRDO": 13.8,
+    "NBIS": 15.1,
+    "RDDT": 11.0,
+    "VRT": 30.3
   }
 }

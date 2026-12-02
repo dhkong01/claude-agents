@@ -1,4 +1,35 @@
 {
-  "date": "2026-12-01",
-  "insights": []
+  "date": "2026-12-03",
+  "insights": [
+    {
+      "name": "Warren Buffett",
+      "insight": "유럽 자문가에 따르면 워런 버핏은 과거 엔론 투자를 피했다고 전해진다.",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpOLXpQQzMxbVE4M2J2UnNua1ZfaUxhYkR6XzZrQ1BxWmJET05jNjNTMm84YzlqTFVYaXJVTjZ0ZUNxS1M2ZU82XzV4SUhOTmx6ZG95ZWJWNml0b0NwY3EyLVkzZ3ZBSVhlblFYN0k3Yk5jSDBsd01JdmhHRnlUTjlyVTEwcml2WWdhWDRndEN3SDRzMXQySXNidlctQVdNRHlXcThWRU94MURFeTBQQg?oc=5"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "세계적인 투자자 워런 버핏이 96세를 일기로 별세했다.",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3JHcjZmTUgxRWtEVmx3dlBSSlk0eXZ1WngxbF9GSFpwSHgzYkhrTDlkN3RvM2hFdXh3cHo5Ny1nalUyYWF2Z3oxN2tHcXRpX1FmeU91LUVJWGU3NDhqdWdvdEJJYUJhSGFUbGNHSmIyYkhDek14VXV6bDJydld1dF80Zy16NG8?oc=5"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "워런 버핏의 사망 이후 버크셔 해서웨이의 향후 배당, 자사주 매입, 실적 발표 등의 행보에 관심이 모아지고 있다.",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVURod19kNnNPaG02ZC1Wdl9PM1YyUTF5bENHazFJWWxxUVBuQVp4Wmo2cGNfSVFaN01tVTZnTHRYX25sYUc1QXVHeC0yM1lrS1V4V2tHdGRNd1U0U2I1VUNXVDdXSDJCdEUzblk3NDcxRmJ2eTFodUxxZnFNaHd1c25PaDl2MWV4?oc=5"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "버핏은 자신이 사망한 후 투자자들이 회사의 잠재적 분할을 예상하여 주가가 오히려 상승할 것이라고 생각했다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "주요 투자자들은 주식 시장이 도박과 인공지능 사이의 불확실성에 직면한 결정적 시기에 타계한 워런 버핏을 추모했다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories"
+    }
+  ]
 }

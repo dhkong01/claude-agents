@@ -1,142 +1,150 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "horizons": {
     "1w": [
       {
-        "theme": "미국 양자 암호화 이슈발 소프트웨어 단기 변동성",
+        "theme": "버크셔 해서웨이 지배구조 불확실성 증대",
+        "sectors": [
+          "Financials"
+        ],
+        "tickers": [
+          "BRK.B"
+        ],
+        "rationale": "워런 버핏 별세 소식에 따른 지배구조 개편 불확실성 및 단기 투자심리 악화로 인한 매물 출회 가능성.",
+        "risk": "후계 이사회 중심의 빠른 경영 안정화 및 자사주 매입 발표",
+        "conviction": "high"
+      },
+      {
+        "theme": "엔비디아 미국 의회 청문회 및 규제 노이즈",
         "sectors": [
           "Technology"
         ],
         "tickers": [
-          "QQQ"
+          "NVDA"
         ],
-        "rationale": "앤트로픽의 양자 암호화 이슈로 소프트웨어 및 사이버보안 섹터 변동성이 급증한 가운데 미 국채 금리 상승 부담이 상존함",
-        "risk": "미 연준의 추가 금리 인상 경계감에 따른 국채 수익률 추가 상승",
+        "rationale": "엔비디아 최고법률책임자의 미국 의회 청문회 출석 및 독점·수출 규제 압박 관련 단기 모멘텀 둔화.",
+        "risk": "의회 청문회 결과가 시장 우려보다 온건하게 마무리될 가능성",
         "conviction": "medium"
       },
       {
-        "theme": "바이오·제약 호실적 및 임상 호재 단기 모멘텀",
+        "theme": "유럽 완성차 생산 중단 및 리콜 악재",
         "sectors": [
-          "Healthcare"
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "SMMT",
-          "9926.HK"
+          "F"
         ],
-        "rationale": "미국 서밋 테라퓨틱스의 폐암 치료제 성과와 중국 바이오 기업들의 임상 호재로 급등세 형성",
-        "risk": "단기 급등에 따른 차익 실현 매물 출회 가능성",
+        "rationale": "포드의 독일 쾰른 공장 생산 중단과 22억 달러 비용 반영, 대규모 리콜 발표에 따른 단기 충격.",
+        "risk": "단기 악재 재료 소진에 따른 기술적 반등",
         "conviction": "high"
       }
     ],
     "1m": [
       {
-        "theme": "AI 인프라 확장 및 글로벌 반도체 수급 집중",
+        "theme": "EU 가스 저장 의무 폐지와 에너지 수급 약화",
         "sectors": [
-          "Semiconductors",
-          "Technology"
+          "Energy"
         ],
         "tickers": [
-          "NVDA",
-          "TSM"
+          "TTE",
+          "SHEL"
         ],
-        "rationale": "미국의 AI 인프라 반도체 수출 승인 호재와 대만 파운드리·PCB 생태계의 견조한 수요가 지속적인 자금 유입을 유도",
-        "risk": "미 국채 금리 지속 상승에 따른 고밸류에이션 기술주 멀티플 압박",
-        "conviction": "high"
+        "rationale": "유럽연합의 가스 저장 의무 전격 폐지 및 가스 수요 감소 발표로 단기 에너지 섹터 내 자금 유출 우려.",
+        "risk": "겨울철 기습 한파 발생 시 에너지 가격 및 관련 주가 급반등",
+        "conviction": "medium"
       },
       {
-        "theme": "유로 7 규제 시행에 따른 유럽 완성차 비용 부담",
+        "theme": "아시아 중심 글로벌 헬스케어 R&D 모멘텀",
         "sectors": [
-          "Consumer Discretionary"
+          "Healthcare"
         ],
         "tickers": [
-          "CARZ"
+          "AZN",
+          "PFE"
         ],
-        "rationale": "EU의 유로 7 표준 본격 시행으로 브레이크·타이어·배터리 마모 규제 대응을 위한 단기 비용 부담 증대",
-        "risk": "아시아 시장의 EV 판매 회복세가 규제 비용을 일부 상쇄할 가능성",
+        "rationale": "중국 등 아시아 지역을 중심으로 한 글로벌 제약사들의 임상시험 확대 및 R&D 지형 확장 수혜.",
+        "risk": "주요 임상 파이프라인의 결과 발표 지연 또는 규제 승인 차질",
         "conviction": "medium"
       }
     ],
     "3m": [
       {
-        "theme": "아시아 바이오 기업의 글로벌 임상 및 실적 가속화",
+        "theme": "유럽 제조업 구조조정 및 자동차 수익성 악화",
         "sectors": [
-          "Healthcare"
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "9926.HK",
-          "SMMT"
+          "F"
         ],
-        "rationale": "중국 및 아시아 바이오 기업들의 글로벌 임상 성과와 위탁생산(CMO) 확장에 힘입은 분기 실적 모멘텀 형성",
-        "risk": "미·중 지정학적 갈등에 따른 바이오 공급망 규제 변수",
+        "rationale": "독일 공장 중단 및 대규모 비용 발생이 3분기 분기 실적 수치로 가시화되며 섹터 전반의 밸류에이션 하락 압력 가중.",
+        "risk": "비용 절감 조치의 조기 성과 및 신규 전기차 모델 판매 호조",
         "conviction": "high"
       },
       {
-        "theme": "유럽 재정 리스크와 미 금리 향방에 따른 금융 섹터 혼조",
+        "theme": "미·중 AI 칩 제재 심화와 칩 국산화 전환",
         "sectors": [
-          "Financials"
-        ],
-        "tickers": [
-          "EUFN",
-          "XLF"
-        ],
-        "rationale": "S&P의 프랑스 신용등급 전망 하향에 따른 유럽 재정 우려와 미 국채 금리 상승 압력이 매크로 불확실성을 가중",
-        "risk": "홍콩 및 중국의 디지털 자산/금융 시장 개방 가속화에 따른 수급 분산",
-        "conviction": "medium"
-      }
-    ],
-    "6m": [
-      {
-        "theme": "해양 AI 및 첨단 로보틱스 공급망 재편",
-        "sectors": [
-          "Industrials",
           "Technology"
-        ],
-        "tickers": [
-          "010140.KS",
-          "066570.KS"
-        ],
-        "rationale": "한국 주도의 해양 AI 도전 및 휴머노이드 로보틱스 기술 융합과 아시아 물류·산업 인프라 재편의 구조적 수혜",
-        "risk": "기술 상용화 지연 및 글로벌 경기 둔화에 따른 산업재 설비투자 축소",
-        "conviction": "medium"
-      },
-      {
-        "theme": "글로벌 AI 하드웨어 생태계 구조적 확장",
-        "sectors": [
-          "Semiconductors"
         ],
         "tickers": [
           "NVDA",
           "TSM"
         ],
-        "rationale": "빅테크 기업들의 AI 인프라 투자 정착과 지정학적 리스크 대응을 위한 글로벌 반도체 공급망 재편 완료 단계 진입",
-        "risk": "빅테크 기업들의 CAPEX 집행 속도 조절",
+        "rationale": "미국의 대중국 반도체 규제 강화와 이에 대응하는 중국 빅테크의 칩 자체 수급 전환으로 분기 실적 불확실성 확대.",
+        "risk": "규제 회피용 대체 칩 출시 및 빅테크와의 신규 파트너십 체결",
         "conviction": "high"
       }
     ],
-    "1y": [
+    "6m": [
       {
-        "theme": "양자 암호화 및 차세대 보안 패러다임 전환",
+        "theme": "TSMC 중심 대만 반도체 생태계의 글로벌 공급망 재편",
         "sectors": [
           "Technology"
         ],
         "tickers": [
-          "QQQ"
+          "TSM"
         ],
-        "rationale": "양자 컴퓨터 발전에 대응하기 위한 글로벌 소프트웨어/사이버보안 구조의 근본적 재편 및 암호화 체계 전환",
-        "risk": "양자 암호화 표준화 지연 및 기업들의 보안 예산 전환 속도 불확실성",
-        "conviction": "medium"
+        "rationale": "대만 반도체 공급망의 글로벌 확장과 차세대 공정 팹 가동으로 구조적 수급 주도권 강화.",
+        "risk": "해외 팹 건설 지연, 수율 확보 난항 및 양안 지정학적 긴장 고조",
+        "conviction": "high"
       },
       {
-        "theme": "유로 7 친환경 모빌리티 패러다임 안착",
+        "theme": "유럽 에너지 안보 체질 개선 및 LNG 도입 구조화",
         "sectors": [
-          "Consumer Discretionary",
-          "Industrials"
+          "Energy"
         ],
         "tickers": [
-          "CARZ"
+          "SHEL",
+          "TTE"
         ],
-        "rationale": "유로 7 규제 정착에 따른 저마모·고효율 자동차 부품 및 배터리 기술을 보유한 기업 중심으로의 장기 산업 구조 재편",
-        "risk": "글로벌 완성차 제조사들의 규제 대응 실패 및 비용 전가 난항",
+        "rationale": "유럽의 겨울철 가스 규제 탈피와 LNG 도입 구조 정착으로 에너지 인프라 및 유통 기업의 수급 구조 재편.",
+        "risk": "글로벌 LNG 공급 과잉 전환 및 신재생에너지 대체 속도 가속화",
+        "conviction": "medium"
+      }
+    ],
+    "1y": [
+      {
+        "theme": "미·중 기술 패권 전쟁 가속화와 글로벌 반도체 공급망 분절",
+        "sectors": [
+          "Technology"
+        ],
+        "tickers": [
+          "TSM",
+          "NVDA"
+        ],
+        "rationale": "미·중 간 AI 기술 통제 및 국산화 노력이 구조화되면서 글로벌 반도체 공급망의 완전한 블록화 및 패러다임 전환.",
+        "risk": "미·중 양국 간 극적인 기술 협정 체결 및 수출 통제 완화",
+        "conviction": "high"
+      },
+      {
+        "theme": "포스트 버핏 시대 금융 거목의 부재와 금융권 자산 재배분",
+        "sectors": [
+          "Financials"
+        ],
+        "tickers": [
+          "BRK.B"
+        ],
+        "rationale": "가치투자의 상징적 인물 타계 이후 버크셔 해서웨이의 자산 배분 전략 변화와 글로벌 자산운용 지형의 장기적 재편.",
+        "risk": "차기 경영진의 뛰어난 리더십 입증으로 기존 포트폴리오 가치 유지",
         "conviction": "medium"
       }
     ]

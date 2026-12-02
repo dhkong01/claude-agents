@@ -1,42 +1,54 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "sectors": [
     {
-      "name": "Semiconductors",
-      "direction": "positive",
-      "score": 8.5,
-      "rationale": "미국의 AI 인프라 수출 승인 호재와 대만 TSMC를 필두로 한 아시아 AI 하드웨어 및 PCB 생태계의 견조한 수요가 결합되어 강한 상승 모멘텀을 형성함.",
+      "name": "Consumer Discretionary",
+      "direction": "negative",
+      "score": -8.0,
+      "rationale": "포드의 독일 쾰른 공장 자동차 생산 중단, 최대 22억 달러 비용 반영 및 70만 대 이상 대규모 리콜 발표로 자동차 제조업 전반의 수익성 악화 우려가 심화되었습니다.",
       "related_tickers": [
-        "NVDA",
-        "TSM"
+        "F"
       ],
       "source_regions": [
         "US",
-        "ASIA"
+        "EUROPE"
+      ]
+    },
+    {
+      "name": "Financials",
+      "direction": "negative",
+      "score": -6.0,
+      "rationale": "워런 버핏 별세에 따른 버크셔 해서웨이의 지배구조 변화 및 수급 불확실성과 함께 유럽 금융권 인수합병(인테사 산파올로의 MPS 인수)에 대한 엄격한 규제 조건 부과가 금융 섹터 부담으로 작용하고 있습니다.",
+      "related_tickers": [
+        "BRK.B",
+        "ISP"
+      ],
+      "source_regions": [
+        "US",
+        "EUROPE"
+      ]
+    },
+    {
+      "name": "Energy",
+      "direction": "negative",
+      "score": -5.0,
+      "rationale": "유럽연합(EU)의 가스 수요 감소 및 LNG 도입 확대로 인한 겨울철 가스 저장 의무 규제 전격 폐지로 에너지 시장 수급 약화 가능성이 반영되었습니다.",
+      "related_tickers": [
+        "TTE",
+        "SHEL"
+      ],
+      "source_regions": [
+        "EUROPE"
       ]
     },
     {
       "name": "Healthcare",
       "direction": "positive",
-      "score": 8.0,
-      "rationale": "미국 서밋 테라퓨틱스의 폐암 치료제 성과에 따른 바이오주 폭등과 중국 우시앱텍, 아케소 등 글로벌 임상 및 생산 확장 호재가 주가를 강력히 견인함.",
+      "score": 5.0,
+      "rationale": "중국 시장을 중심으로 글로벌 임상시험 비중 확대 등 헬스케어 R&D 지형 확장 모멘텀이 관측되었습니다.",
       "related_tickers": [
-        "SMMT",
-        "9926.HK"
-      ],
-      "source_regions": [
-        "US",
-        "ASIA"
-      ]
-    },
-    {
-      "name": "Industrials",
-      "direction": "positive",
-      "score": 6.0,
-      "rationale": "한국 중심의 해양 AI 및 휴머노이드 로보틱스 기술 융합과 아시아 전반의 물류·공급망 인프라 재편 움직임이 긍정적 요소로 작용함.",
-      "related_tickers": [
-        "010140.KS",
-        "066570.KS"
+        "AZN",
+        "PFE"
       ],
       "source_regions": [
         "ASIA"
@@ -45,16 +57,8 @@
   ],
   "conflicting_signals": [
     {
-      "sector": "Financials",
-      "note": "미국의 금리 인상 경계감에 따른 국채 수익률 상승과 홍콩·중국의 금융/디지털 자산 개방은 긍정적이나, 프랑스의 S&P 신용등급 전망 하향에 따른 유럽 재정 리스크가 상충함."
-    },
-    {
-      "sector": "Consumer Discretionary",
-      "note": "아시아 시장의 EV 판매 경쟁 및 완성차 수요 증가는 긍정적인 반면, 유럽연합의 유로 7 표준 도입(브레이크·타이어·배터리 마모 규제)으로 인한 자동차 제조업체의 비용 부담 및 규제 리스크가 상충함."
-    },
-    {
-      "sector": "Technology",
-      "note": "AI 하드웨어 및 인프라 확충 모멘텀은 긍정적이나, 미국 앤트로픽 관련 양자 암호화 파장에 따른 소프트웨어/사이버보안 변동성과 독일 SAP의 1만 명 감원 등 구조조정 여파가 엇갈림."
+      "sector": "Semiconductors",
+      "note": "대만(TSMC)을 중심으로 한 신공장 가동 및 차세대 공정 개발, 엔비디아 파트너십 강화 등 공급망 확장 모멘텀은 긍정적이나, 미국 의회의 엔비디아 규제 청문회 출석, 대중 AI 칩 제재 심화 및 한국 내 밀반출 이슈 등 정책·규제 리스크가 공존합니다."
     }
   ]
 }

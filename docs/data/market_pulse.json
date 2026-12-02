@@ -2,23 +2,23 @@
   "date": "2026-12-02",
   "indices": {
     "nasdaq": {
-      "price": 24723.72,
-      "change": -76.33,
-      "change_pct": -0.31,
+      "price": 24737.68,
+      "change": -62.38,
+      "change_pct": -0.25,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 51341.18,
-      "change": 405.85,
-      "change_pct": 0.8,
+      "price": 51347.87,
+      "change": 412.54,
+      "change_pct": 0.81,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7417.59,
-      "change": 13.39,
-      "change_pct": 0.18,
+      "price": 7420.14,
+      "change": 15.94,
+      "change_pct": 0.22,
       "label": "S&P500",
       "region": "US"
     },
@@ -59,12 +59,12 @@
     }
   },
   "breadth": {
-    "total": 513,
-    "advancers": 374,
-    "decliners": 139,
+    "total": 512,
+    "advancers": 384,
+    "decliners": 128,
     "unchanged": 0,
-    "adv_pct": 72.9,
-    "coverage": 99.2,
+    "adv_pct": 75.0,
+    "coverage": 99.0,
     "as_of": "2026-12-02",
     "attempts": 1,
     "status": "ok",
@@ -73,9 +73,9 @@
   "macro": {
     "phase": "TRANSITIONAL",
     "m_score": 6,
-    "vix": 18.5,
+    "vix": 18.39,
     "volatility": "NORMAL",
-    "fear_greed": 32.5,
+    "fear_greed": 32.7,
     "fear_greed_rating": "fear",
     "yield2y": 4.74,
     "yield10y": 5.07,
@@ -83,7 +83,7 @@
     "rate_env": "HIGH",
     "dollar_trend": "STRENGTHENING",
     "market_trend": "SIDEWAYS",
-    "mfi": 28.0,
+    "mfi": 28.1,
     "mfi_signal": "중립"
   },
   "guru_insights": [

@@ -1,61 +1,121 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "us": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "region": "US",
     "headlines": [
       {
-        "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-        "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
-        "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+        "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+        "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+        "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
         "source": "CNBC"
       },
       {
-        "title": "He wants to play golf : My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-        "summary": "He said I m treating a conversation we had 10 years ago as a contract.",
-        "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+        "title": "How Warren Buffett s stock-selection strategy can live forever",
+        "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway s long-term return",
+        "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
         "source": "MarketWatch"
       },
       {
-        "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+        "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHZ2amNPOVF3RS1jWUIwU01ndFgwVVFpNWdjMDdTeTNKM2p6ZzZZd1lIZWYxMkFQZDNSWjVTUF8zSWNLR0d4cHdORmI4ZDEtaHhNQUJyeURFOWpXdE4tbUs4eXJ4VFJqbnNkdTRkbE1HaGNXN0RMeS1jdEY4NXc2M09tNzVQc0RX?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
         "source": "WSJ"
       },
       {
-        "title": "Nvidia’s Top Lawyer Heads Into Lawmakers’ Grilling on Compliance",
+        "title": "AI Coding Startup Cognition Valued at $78 Billion in New Round",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzVQVUUwb2gxSzU0dzJWMk5ma2JqYWtrVzV0dnVYOU5DaFB3RHZQUnhLQ3ZhMVI3X055Q1ZPR2Q2aTFvSV9nUDdCYXVKLVhJQVdpcWo5NUh0dkxpcGN5X0ZvdkJ1Y0l6R0o5ZkpVS2JOdTFDU2lNMEJWWUJaVHZCT2RaQy05MzZJWm8xc3FMdjRheVQ0d3hnZFpMT05iWi1HM2VNQ1J1NHphZ1dBNU5maGlIR2c?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUppVVJ2M29LWnFhQlVOYmc4eDZOZERVVWdYeXJIcmhrOUxJTVF1SWZsMm1hTEt3QmF2aDJzSlh2a3lnb2I0SkNwY1N4dzVlX25MWGhkdkhLcFlibkd5Yy1qbnRuTnlvWE1FUVdqSXBvNzVmZERmT3g2allVb09vWkNOcEtNY1R1MlJlcEtGM3J6Z1JCY3hlb0JSMXBITzlwUlhRLU1GMmVvUmNQaXlsUFJB?oc=5",
         "source": "Bloomberg"
       },
       {
-        "title": "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+        "title": "Why Encryption Panic Is Lighting a Fire Under Quantum Stocks",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTRW4xVjBvZU5SV0ZqYTBjZHZMWmN0aDlYRjB2RFdNOFlKdFZZV0xrcUVMQzVvS3FQMUYzempuZzdYMURSUUVLTTlrcUxfeWVLQ3l2YnotVXlzbDk0dFl5enhfS193RmJMWHBfczhKSHBkOER6OXpjS09ZWjVGZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYb2hDS3ZLZzNoSGFXVTg4VG1yYTZDOEdYUE1rMUFiam9WWk5YNkZhdmpnZ01PRElPUExnM2hKUHU5UjlLY1c1dkRBZ0lfTUp5VUltMzZubzhtLTByQVlvb180OWdQZkFIUFd1VGJsWXRhMVhuWDZHa1lKNTYyV0k?oc=5",
         "source": "Barron's"
       },
       {
-        "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-        "summary": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
-        "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+        "title": "Victoria’s Secret to wind down operations of Adore Me brand",
+        "summary": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+        "link": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
         "source": "CNBC"
       },
       {
-        "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
-        "summary": "Buying a home is a key event for many couples as they consider engagement, Signet s CEO says.",
-        "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
+        "title": "Should you worry about AI cracking the encryption on your bank account? Here s what to know.",
+        "summary": "Tech giants are sounding the alarm on cybersecurity. Here s what consumers should do and not do.",
+        "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
         "source": "MarketWatch"
       },
       {
-        "title": "Bipartisan Energy Bill Has Many Winners",
+        "title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejhpUW5yVnpBWjd0UUlBRXhhcEdNSnVWLWhXMWZFZGF2aFNCbV9MU0pHbXA3WnB4c3MydndmdGNMX3BkNlFLZHFYejVXclhoWWdKVFlRWlBKcTVfWVItM2xvNDhSWFlHZ3hvYzJlbFVjMXFHQ0RScFVLR0RYbGUteXFPLUxMWHlXbTNMZDUySQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHZ0c3lPaUhGQ2NNR1FleWE5Nmo5RXFtekdyVzRBVDFKTXlpbDFzNGREcjlXdXkxaTQ2XzNXSmdWeDAzS3BERHRKUWx6LWhUR2FBM1NhNU1uUk1yV250VC1oa0FpOTNkOWhxVXJva3BrNFhORzJxNzVxSUx2d1dlUWdUa0JWYVZGQUIwdlVGZUllSGR0aVg3YUhITlJ6WXA0a1BFRk12UEZoQQ?oc=5",
         "source": "WSJ"
       },
       {
-        "title": "Warren Buffett Dodged Enron Investment, European Adviser Says",
+        "title": "CoreWeave Cuts $4.3 Billion Loan Cost as Orders Top $10 Billion",
         "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpOLXpQQzMxbVE4M2J2UnNua1ZfaUxhYkR6XzZrQ1BxWmJET05jNjNTMm84YzlqTFVYaXJVTjZ0ZUNxS1M2ZU82XzV4SUhOTmx6ZG95ZWJWNml0b0NwY3EyLVkzZ3ZBSVhlblFYN0k3Yk5jSDBsd01JdmhHRnlUTjlyVTEwcml2WWdhWDRndEN3SDRzMXQySXNidlctQVdNRHlXcThWRU94MURFeTBQQg?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGdqbFFaa0JKd181aTdicWVqUHlNNFFhRWswUmZ3QktPVDdHRHhoQ0tVWVhQeXByclVVQ2o1REYyZk5KcFR5RmUyT2ZpTDBUbUlLVHZBMnJnalREazhtNXNXOVh4dkVtcDgxX0pUdmFsdFhRZldDV05lWDd1MmNqR1FtR2tHcWZNcE16NlByWEt3aW5lUU93U0xHeGJTcGl0S3ZlUTg2cmR0T2NFd29zWDln?oc=5",
+        "source": "Bloomberg"
+      },
+      {
+        "title": "Why SpaceX Stockholders Won’t Like a Tesla Merger",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSkpzQ3Zrd0ZkT05BdHU0aWl4TWYtRXRTeDRDNF8tWV9OcmZobVFQX3Zfbk1XdkVYMjhLeUtld0t5R09EVTNMT1k3TUVnR3BoNWt0Ri1Hc1NqNWozNXF1S0h2eXhiVWtpc2FzaXNkYWplQ092N2FsRWJpQy1ZUQ?oc=5",
+        "source": "Barron's"
+      },
+      {
+        "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+        "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+        "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Big Tech s encryption warning is rattling crypto markets. Here s what needs to happen before bitcoin gets back to $60,000.",
+        "summary": "The world s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
+        "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Exclusive | A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDBOckE2a1FYc1VReTEtX1ZNN0NNVHA3WW9jck5QMVVVQXBRYjJkeE10SnFDRHhiZVBDa2IzS1NKSEoxdFlLNmx3TlhNT2FQYUFOYVZ1R3RMdFA1U3pLamhnc0lSQjM0SWIyOFJnVjNlTU81MmRMMkpmd3B5czFJRllwemQ2STI1a3RQam1BWVA3YWVqOE1qQlFQRy1VMmlGZktua05vRVFEMFpuUzhXN0F3?oc=5",
+        "source": "WSJ"
+      },
+      {
+        "title": "Waymo in Talks for About $140 Billion Value in Tender Offer",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHg2Q1NhNllTbDBBbVpuRGdBcEozSkJmSE5lVjlaNmNqclUtS2RHMzVzNEJXVE50RVpTOGN0QTZsVndYeWF1N1BkWmVtazVHbXNVcDVmcXIxcXhnLTJUYkxoTnFtVlA0aThKZ2loY1lFd2Z2TlU1ckphNWtPQlRPeVRxaEdjSTctOWc3amFnSk9uZmxfMlFhTzhOR1RxT0pzT3dnckd2MEhSRkY5eGc?oc=5",
+        "source": "Bloomberg"
+      },
+      {
+        "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPUzJnU0RvMVhTSi1EeGZ4WE5aVmdfQy1XX2U1Q3Z6M2FDSGozUlc4NVctVWVNc3pGcVlhQlFXcWVuM252RTNqUDBUSXJEN3VGRlZhdUF4ZDhBb2FFTC1GeEVBeE5VRl9FOTBQR1pHUXI3ZUk0ZmxZ?oc=5",
+        "source": "Barron's"
+      },
+      {
+        "title": "Macy s stock drops 15% as guidance underwhelms Wall Street",
+        "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+        "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Nvidia s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here s how exposed the S&P 500 really is.",
+        "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+        "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Paris Hilton’s Next Act: Building Her Own Hotel Empire",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcU95S281enVNSnhDMDZpYzlkdW5zZFhzWmRPS3NrNWtDTXhaX1RPNGw3bUZpamxkMGxGQUk1QkJhZVVycW5SdHQyUEY1SE1LajY5Qk5uM012amVmTmhqMmlGd0VVUGplNVZ2MWh1UjVhd3Y0aC1jaE9VN1JBWlNKT2QzWkR5Q09mMjJR?oc=5",
+        "source": "WSJ"
+      },
+      {
+        "title": "The AI Encryption Threats Are Getting Seriously Out of Hand",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUlDNlpSSURiR3BWZDFSb0dwME5XdVZrejd1OW9HZk1wMHJaYjY2Zk5rU2p4bEc5T3pUNGM3azJTSExRV1ZZVW5yWjZ2NkVhSzl4b05BVnVRdXhnQTMtUWpvMWhOaDlHekozOWZYLTZpY1BEbXpLc3JWMGhiRFRqVFk0RWdUSGNBMGtrOGVzOVgyWFY2QjhpSGZJNllTV1JB?oc=5",
         "source": "Bloomberg"
       },
       {
@@ -63,221 +123,172 @@
         "summary": "",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3JHcjZmTUgxRWtEVmx3dlBSSlk0eXZ1WngxbF9GSFpwSHgzYkhrTDlkN3RvM2hFdXh3cHo5Ny1nalUyYWF2Z3oxN2tHcXRpX1FmeU91LUVJWGU3NDhqdWdvdEJJYUJhSGFUbGNHSmIyYkhDek14VXV6bDJydld1dF80Zy16NG8?oc=5",
         "source": "Barron's"
-      },
-      {
-        "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-        "summary": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
-        "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
-        "source": "CNBC"
-      },
-      {
-        "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang s evasiveness. Now they re grilling Nvidia s top lawyer.",
-        "summary": "In his testimony, the Nvidia CEO often said, I don t know, I do not recall, according to one House committee chair.",
-        "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
-        "source": "MarketWatch"
-      },
-      {
-        "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmtXUzZUdU1seFhJYnQtYkxlQ3pHUFdUMXlvRHlPZjlrYWlXczlxWlZfbTVNcEZ0VFlLbXh1RHVLU3UxaC1IdE5Sb2poS2J5bldodE1EQTZaMTVrM3BWRVZJWWZweEwwTFBWTUxnNDVHdXpsSUZkVEEyYUZraDZDU21nMmtXSktRZk9DbVJ5TWItWGxjOG9CM21lWWJRZ2J0WlNoMVBMLWV1blhoN1gzSg?oc=5",
-        "source": "WSJ"
-      },
-      {
-        "title": "Stock Market’s Rally Above Support Looks Fragile to Technicians",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZGMwYVh5cW5pNnVhckxKMVJQd0taX1V3b2xYeXFsbjFZdThURERUSkxhWlVLU3dDX0E5YTJ0amxGLWJkN0hTNnZJR0VNc3E3Y3ZmR1ltbHE2X0Y4OXJLTEc1Wk5fQ0REMGNERUxMS0FpSnZuR0V0dkhMdDdXNl83OERHMTNwa0hhZEl5WTF6R0JDbXRGalIySndycUk5QTY4RUFuTDZpdFZvQ2JkcjVRMk83dzg?oc=5",
-        "source": "Bloomberg"
-      },
-      {
-        "title": "What’s Ahead for Berkshire After Buffett’s Death: Dividends, More Buybacks, Earnings Calls?",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVURod19kNnNPaG02ZC1Wdl9PM1YyUTF5bENHazFJWWxxUVBuQVp4Wmo2cGNfSVFaN01tVTZnTHRYX25sYUc1QXVHeC0yM1lrS1V4V2tHdGRNd1U0U2I1VUNXVDdXSDJCdEUzblk3NDcxRmJ2eTFodUxxZnFNaHd1c25PaDl2MWV4?oc=5",
-        "source": "Barron's"
-      },
-      {
-        "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-        "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
-        "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-        "source": "CNBC"
-      },
-      {
-        "title": "Is it rude to ask people to give me cash and only cash this Christmas?",
-        "summary": "No one knows what I want more than me, and what I want depends on so many variables.",
-        "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-        "source": "MarketWatch"
-      },
-      {
-        "title": "Macy’s Lifts Outlook Again Ahead of Holiday Season",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSVNfQUM0X0g3NzFhS1lRalE0dFhlZmxNUFpKRDZGem5KUW9wem00SExNVlBlT0JESFNUQ29iaGd2S3FyMHJkeUpfM18zS2FJTzlXVFpKN0R5Y2ZVUnp0MUliZFliX2Q1ckxZUXJlbFhWZFAxSHJjMDl1U3JEeHdGcDluNmo4WHlwSlpiSXU3N0NaeVctRm01bG4yUDJVVWxWV2tvcjNrbk5VanVCQ1djeWpyUUxLNUFrc3dv?oc=5",
-        "source": "WSJ"
-      },
-      {
-        "title": "Ford Recalls 704,000 SUVs Over Exhaust Leaks After Two Deaths",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2NCWTNjTXRVWDlLOEt4SkJpYkl6YXVQYTRMNlJXZ1k3LUNZTDdUdnd4aW4zMWtIeVh4N1R1cmtPR25HVG1jMm93eXU2MEtpWFFDenJJaHdKWHZweDV4bDNKSVpuWEFhYXZ5MkxvMUNQeWItNmlpQXlWU3pOM3g2YUIzWTRaRUx1M1JDNTZTUUVHWDVHekVxaFp6ZjZJcjBkUVozUnQtZ19teDd3ZE4tbG9B?oc=5",
-        "source": "Bloomberg"
-      },
-      {
-        "title": "Credo Beats Expectations But a Shrinking Margin Weighs on the Stock",
-        "summary": "",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZklsdmhiNTl5UG1vbEl3b1FKLTQtZFZOd1V4X21YSXZHVVBXaVlCeHl6SDdQTHdSWXdGNktCVGlON0NfckExM29qWV8yYjZJUzRlbDlsYlRDc25heHJoWFdnbGtiR0N4ZnYyR2VFWjFIblVEZi1GOXNjWWdEMDV6Y3BONC16Zw?oc=5",
-        "source": "Barron's"
       }
     ],
-    "trend_headline": "투자의 거성 워런 버핏 별세와 빅테크 규제 직면",
-    "summary": "가치투자의 전설 워런 버핏의 타계 소식이 전해진 가운데, 버크셔 해서웨이의 향후 행보와 증시에 미칠 파장이 주목받고 있습니다. 동시에 엔비디아 최고법률책임자가 워싱턴 의회 청문회에 출석해 규제 압박을 받는 등 시장 전반에 거대한 변화의 바람이 불고 있습니다.",
+    "trend_headline": "AI 암호화 해킹 우려와 암호화폐 급락",
+    "summary": "AI의 급격한 발전이 비트코인을 비롯한 암호화폐 보안을 위협할 수 있다는 기술 거물들의 경고가 나오면서 시장에 암호화 보안 패닉이 확산되었습니다. 이로 인해 비트코인이 타격을 입고 관련 양자 주식과 암호화폐 시장 전반이 크게 흔들리는 모습을 보였습니다.",
     "key_points": [
-      "워런 버핏, 96세를 일기로 별세하며 버크셔 해서웨이의 향후 지배구조와 주가 흐름에 관심 집중",
-      "엔비디아 최고법률책임자, 워싱턴 의회 청문회에서 규제 및 컴플라이언스 관련 질의 응답",
-      "포드, 독일 쾰른 공장 차량 생산 중단 및 최대 22억 달러 규모 비용 반영과 70만 대 이상 대규모 리콜 발표"
+      "AI의 급격한 발전으로 인한 암호화 해킹 우려가 비트코인 등 크립토 시장에 충격을 줌",
+      "빅테크의 보안 경고 속에서 암호화폐 대장주 비트코인이 60,000달러 선 방어를 위해 고군분투",
+      "보안 위협 대두로 양자 컴퓨팅 및 보안 관련 주식들이 큰 주목을 받음"
     ],
     "sector_hints": [
-      "Financials",
       "Technology",
-      "Consumer Discretionary"
+      "Financials"
     ]
   },
   "asia": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "region": "ASIA",
     "countries": {
       "KR": {
         "headlines": [
           {
-            "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
+            "title": "\"메모리 공급난 2028년까지 간다\"…사스포칼립소 비껴간 스노우플레이크[박신영의 개장전 요것만]",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202612025894i",
+            "link": "https://www.hankyung.com/article/202612048544i",
             "source": "한국경제"
           },
           {
-            "title": "일자리 21만개 더 만들고 … 영유아 보육료 6%↑",
-            "summary": "국회가 민생 안정과 미래 세대 지원에 초점을 맞춰 내년도 국가 지출 규모를 정부 제출안보다 대폭 확대했다. 감액분을 제외한 순증만 4조1000억원으로 역대 최대다. 2일 기획예산처..",
-            "link": "https://www.mk.co.kr/news/economy/12224529",
+            "title": "금융위 신임 사무처장에 전요섭 금융정책국장",
+            "summary": "금융위원회가 신임 사무처장에 전요섭 금융정책국장(사진)을 임명했다고 3일 밝혔다. 지난 10월 신진창 전 사무처장이 금융위 부위원장으로 승진하면서 공석이 된 지 한 달 반여 만이다..",
+            "link": "https://www.mk.co.kr/news/economy/12225558",
             "source": "매일경제"
           },
           {
-            "title": "해고도 채용도 줄어든 美…11월 민간일자리 7.6만명 증가",
+            "title": "FTA 맺은 한국·일본 배제…EU '유럽산' 규정 놓고 충돌",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202612025804i",
+            "link": "https://www.hankyung.com/article/202612038532i",
             "source": "한국경제"
           },
           {
-            "title": "[속보] ‘사상 최대’ 825조 규모 내년도 예산안, 국회 본회의 통과",
-            "summary": "올해 예산보다 13.3% 늘어정부 원안에서 4조1000억원이 순증한 825조원 사상 최대 규모의 내년도 예산안이 국회 본회의에서 가결됐다. 국회는 2일 밤 본회의를 열고 내년도 예..",
-            "link": "https://www.mk.co.kr/news/economy/12224521",
+            "title": "한수원, 월성 1호기 해체 연기 추진",
+            "summary": "한국수력원자력이 국내 최초 가압중수로인 월성 원전 1호기 해체 시점을 2034년에서 2050년으로 16년 늦추는 방안을 추진한다. 3일 원전업계에 따르면 한수원은 내년 해체 승인을..",
+            "link": "https://www.mk.co.kr/news/economy/12225552",
             "source": "매일경제"
           },
           {
-            "title": "채소·과일값 떨어지자…지난달 소비자물가 2.7%",
+            "title": "\"이것을 무시하지 말라\"…美 기술 대기업 심야 경고, 무슨 일이?",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202612023648i",
+            "link": "https://www.hankyung.com/article/202612038525i",
             "source": "한국경제"
           },
           {
-            "title": "신임 하나은행장에 강성묵…은행·증권 두루거친 영업통",
-            "summary": "하나은행의 새 사령탑에 강성묵 하나금융지주 부회장 겸 하나증권 대표이사 사장(사진)이 내정됐다. 강 후보자는 하나은행에서 영업 현장을 두루 경험한 '영업통'으로, 증권사 대표를 맡..",
-            "link": "https://www.mk.co.kr/news/economy/12224495",
+            "title": "노동부 예산 39조4901억원... AI 부정행위 방지 예산 213억원으로 급증",
+            "summary": "고용노동부 내년도 예산안 역대 최대규모.. 올해보다 3.9%↑ 시험 AI 부정행위 방지 213억원 청년·중장년층 일자리 예산 확대내년도 고용노동부 예산이 역대 최대 규모인 39조..",
+            "link": "https://www.mk.co.kr/news/economy/12225531",
             "source": "매일경제"
           },
           {
-            "title": "\"증거없다\"던 젠슨 황, 결국 중국 AI칩 밀반출 인정",
+            "title": "비트코인, 하루새 10%대 급락…美 NSA \"암호체계 보안 위협\"",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202612025777i",
+            "link": "https://www.hankyung.com/article/2026120385261",
             "source": "한국경제"
           },
           {
-            "title": "시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]",
-            "summary": "태어나기 전, 수십억 개 유전자서 로또 당첨식 운 좋은 선택 장담 못해 불운한 선택도 살 수 있는 사회 만들어야버핏은 당신과 나에게 다양한 얼굴로 다가온다. 욕망과 관점의 거울..",
-            "link": "https://www.mk.co.kr/news/economy/12224469",
+            "title": "18억 5561만원 vs 3871만원… 상하위 20% 자산격차 '최대'",
+            "summary": "우리나라 가구 평균 자산이 6억원에 육박했다. 집값과 주가 상승 등에 힘입어 가구 평균 자산은 1년 새 4.9% 늘어났지만, 순자산 상위 10% 가구가 전체 순자산의 47%를 보유..",
+            "link": "https://www.mk.co.kr/news/economy/12225493",
             "source": "매일경제"
           },
           {
-            "title": "\"맛은 진화하는 것\"…미쉐린 2스타 만난 닷사이 사케 [현장+]",
+            "title": "금융위원회 신임 사무처장에 전요섭 금융정책국장",
             "summary": "",
-            "link": "https://www.hankyung.com/article/202612023601g",
+            "link": "https://www.hankyung.com/article/202612038479i",
             "source": "한국경제"
           },
           {
-            "title": "BNK금융 이사회, 부산·경남은행 통합 검토 만장일치 지지",
-            "summary": "이사 8명 전원 찬성, 통합 필요성에 공감대 글로벌 컨설팅사에 타당성 검토 의뢰 경쟁력 강화·비효율 해소 등 시너지 기대BNK금융지주 이사회가 부산은행과 경남은행의 통합 검토를 만..",
-            "link": "https://www.mk.co.kr/news/economy/12224456",
+            "title": "실손보험 가입자 4%가 비급여 보험금 절반 받아",
+            "summary": "실손의료보험에서 500만원을 초과하는 고액 보험금을 받은 가입자는 전체의 1~4%에 불과하지만 이들이 받은 보험금은 비급여 보험금의 최대 49%를 차지하는 것으로 나타났다. 일부 ..",
+            "link": "https://www.mk.co.kr/news/economy/12225489",
             "source": "매일경제"
           }
         ],
-        "summary": "역대 최대 규모의 825조 원 예산안이 국회 본회의를 통과하며 민생 경제와 재정 지출 확대 기조가 확인된 가운데, 젠슨 황의 중국 AI칩 밀반출 인정과 국채금리 변동성이 국내 AI 및 반도체 관련주의 리스크 요인으로 부각되고 있습니다."
+        "summary": "메모리 공급난 장기화 전망과 노동부의 AI 부정행위 방지 예산 확대 등 기술 혁신 대응이 교차하는 가운데, 가구 자산 양극화 심화와 비급여 실손보험 쏠림 등 구조적 민생 과제가 부각되고 있습니다."
       },
       "JP": {
         "headlines": [
           {
-            "title": "Pakistan plans to send first cargo train to Russia in January",
+            "title": "Nvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing",
             "summary": "",
-            "link": "https://asia.nikkei.com/politics/international-relations/pakistan-plans-to-send-first-cargo-train-to-russia-in-january",
+            "link": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chips-are-being-smuggled-jensen-huang-tells-senate-hearing",
             "source": "Nikkei Asia"
           },
           {
-            "title": "VinFast reports $1bn loss amid expansion with Mexico, Philippine EV plants",
+            "title": "Trump may have to go through Xi or Putin to reach Kim",
             "summary": "",
-            "link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vinfast-reports-1bn-loss-amid-expansion-with-mexico-philippine-ev-plants",
+            "link": "https://asia.nikkei.com/opinion/trump-may-have-to-go-through-xi-or-putin-to-reach-kim",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Nvidia's Huang leaves US lawmakers with questions after 12-hour grilling",
+            "title": "China to invite gig workers to Communist Party congress as delegates",
             "summary": "",
-            "link": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling",
+            "link": "https://asia.nikkei.com/politics/china-to-invite-gig-workers-to-communist-party-congress-as-delegates",
             "source": "Nikkei Asia"
           },
           {
-            "title": "How Warren Buffett became an oracle of Asian investment",
+            "title": "Japan pushes AI in state-backed construction to ease labor crunch",
             "summary": "",
-            "link": "https://asia.nikkei.com/life-arts/obituaries/how-warren-buffett-became-an-oracle-of-asian-investment",
+            "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-pushes-ai-in-state-backed-construction-to-ease-labor-crunch",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Singapore Airlines, Tata back Air India with fresh $3.2bn funding",
+            "title": "Japan seeks to double corporate bonds to $1.9tn in move beyond bank lending",
             "summary": "",
-            "link": "https://asia.nikkei.com/business/transportation/singapore-airlines-tata-back-air-india-with-fresh-3.2bn-funding",
+            "link": "https://asia.nikkei.com/business/markets/bonds/japan-seeks-to-double-corporate-bonds-to-1.9tn-in-move-beyond-bank-lending",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Warren Buffett's US-built investing culture leaves Japan legacy",
+            "title": "Japan to support Fiji naval port design, expanding security aid's scope",
             "summary": "",
-            "link": "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-s-us-built-investing-culture-leaves-japan-legacy",
+            "link": "https://asia.nikkei.com/politics/international-relations/japan-to-support-fiji-naval-port-design-expanding-security-aid-s-scope",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Papua New Guinea rejects Bougainville's push for independence",
+            "title": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
             "summary": "",
-            "link": "https://asia.nikkei.com/politics/papua-new-guinea-rejects-bougainville-s-push-for-independence",
+            "link": "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens",
             "source": "Nikkei Asia"
           },
           {
-            "title": "SpaceX challenger Rocket Lab expands beyond launches into satellites",
+            "title": "Cool Japan Fund should be shuttered after heavy losses, panel says",
             "summary": "",
-            "link": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites",
+            "link": "https://asia.nikkei.com/politics/cool-japan-fund-should-be-shuttered-after-heavy-losses-panel-says",
             "source": "Nikkei Asia"
           },
           {
-            "title": "Japan is 'positively changing' for drugmakers, industry chief says",
+            "title": "Indonesia-led new forum explores energy, agri ties with Africa, Middle East",
             "summary": "",
-            "link": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says",
+            "link": "https://asia.nikkei.com/economy/trade/indonesia-led-new-forum-explores-energy-agri-ties-with-africa-middle-east",
             "source": "Nikkei Asia"
           },
           {
-            "title": "El Nino highlights India's lagging battery storage as hydropower takes hit",
+            "title": "Australia's AirTrunk looks beyond Tokyo and Osaka in $20bn Japan expansion",
             "summary": "",
-            "link": "https://asia.nikkei.com/business/energy/el-nino-highlights-india-s-lagging-battery-storage-as-hydropower-takes-hit",
+            "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/australia-s-airtrunk-looks-beyond-tokyo-and-osaka-in-20bn-japan-expansion",
             "source": "Nikkei Asia"
           }
         ],
-        "summary": "달러 대비 엔화가 160엔 선을 넘어 약세를 지속하고 있는 가운데, 미국 FOMC 대기 등으로 당국의 즉각적 개입 가능성은 제한되면서 환율 변동성이 수급의 주요 변수로 작용하고 있습니다."
+        "summary": "엔화 약세 방어를 위한 미·일 재무 당국의 통화 경계감과 함께, 노동력 부족 타개를 위한 정부 주도 AI 건설 도입 및 기업채 시장 확대 움직임이 두드러지고 있습니다."
       },
       "TW": {
         "headlines": [
           {
-            "title": "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
+            "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnZ2UEp2TkFKVnVuYzNSRXcyMFJ4SU5KazlsQU10RDVZNmJhYmtXTnBRYmJ4bUxjWk5JLS1yNEg1dVlhNjFjcXptRmxFRzZHVGNtU0Q1bWQ1cGRfOUZQc19GMUhQam9xRmNSUGVuSlZJNngySndpdm0ybkpMR0c0aWYzUWtlYW9HVE5lM3JZU1ZvTVZwWXdTWmRoQQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkM3SFktelJqSlJzNFlJU240eVFvdU1pTUprRmczbUhQMmVHYVNwSW5td053X2lYNnhITE5QSUE0a0x1TmduVi1xeElWVG13TzhxaXdIN1MwdlRZa3IxRTdPVWZMbG9LREJUTUR5elRjZ0R5blo1ZUJ1TnNxVXJibS1zczNfVVJxUFNxQ2NUSFA1dXNFVjc1MU9uRFc0Sk0?oc=5",
+            "source": "Google News"
+          },
+          {
+            "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028?",
+            "summary": "",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
+            "source": "Google News"
+          },
+          {
+            "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
+            "summary": "",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2N2VlNmYUZkQmlvX19sMElRWElCTjdCTUZwZzFXc0JyaHBrV3dBVEhnOTN1QlV6ZXcwb3NtekxJV1BlYUdhdUpxLWc0YTkyb1kxYVV3UEwxcjNhRXA0RzV1UERJM19xd0ZQSmhkR3pSaUwxcFpYNDh4dDlXZHFXejUtRnpNSi1nN0NCa2VGakUzMHozeXlKWEFkQ19zTzJOUS1SdjJaQ0ZNdUFnMUh3Rk03MEo0a29RYlJkcA?oc=5",
             "source": "Google News"
           },
           {
@@ -287,148 +298,137 @@
             "source": "Google News"
           },
           {
-            "title": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
+            "title": "Trump Heads to Arizona this Week for a High-Stakes Expansion of TSMC's Computer Chip Factories",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEZqcTU5T1FXR2VSTE1kMG41bVI5dkVZNk1GTHR6c3NDdVdVdjUwR2NJcUZlY25fLVRkUXd2MGpBSWNJdkUtdlp1QW82ejl3Rm1xMEFBdzVyMXNDN05EZFB1QW5uMzFZd1V0VUl4TEhQb3RHZFBpZE9XZnFjbE9YSUpvZHpqdjE2RTVrNVhrZ3NQUVg2eWhCODhsVWRyY1JPT3dNQWRiWC1KaTVOUVNYWmNCQlU2R1RwWS1yc2dOdks?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSVdmNG0yT0lXcWlQcFhxNGp6QUZGMG1Pd1JUZks0QW9vaUpiU05NRVU0VUJucmg4N3ZhdWZveFhHdlQyaFFIM2x5ZFJvRDY3RUZuX1RXaVJHS3JQY1NzRFJBaHdCTk45MV8yMEZJSzlwS3YtRnNmbDhTQnRJeG9heHFvX3hvdC1jOVRaZE92TTdDR2trWldrVXc3TVZab3lqRGsxeFc1NXhndWd5d3ZyaVFDYldIb01XT3pYSjNzT1Z2dk0?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Taiwan Semiconductor Bull Chang Hsi Sets NT$3,750 Target for Next Year, NT$5,000 the Year After; Sees Taiwan Weighted Index at 60,000 in 2027",
+            "title": "What to know about Trump's complicated relationship with TSMC",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPOC1EaF9YcGtybm5VaVJHUmVHc0R0R3RraURSZkZ4TGxJc0lpQzdiblE2YjJaTjFlSWNJcDRaRVdmRXJqdkpyTGNzWVpZRjVKRVM0UG1CX25Fa2dMRjZ2N2Nmd2dBTTYycVA3a2ZTREJBUXJFVHc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DTmFuZjd1VGNLT2FLMnhnQ2V3a2QteTBsaXRSQUt1dlZ3T1d3NWh2d1ltbnBqT3B5WDJ2MVYwTVktQWxqRnBmNFB4VDcyUXU4c0hpbHpEZHZYYkdQTHJmMlNhRTNPZWYxb2s3am5qRHBSajd3RXlyaWpDU0g2YlU?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Nvidia to expand U.S. manufacturing with TSMC, Hon Hai, Wistron",
+            "title": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xNXRGV3B1S2hCOVNNTDVVaUtaQjB0NFl6ejlTNnVZNkl2LWJ1ak5kTjZNN1lweHBrdG1WbGFzTWRFb1Jva1lZQjBYcl8zV1FRQWFLY01oSQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmI4SzRyclJVclpGREFWdTAtWG0zRXh1QlRmaDM2bzdQQmljS1lha2RWcGxYeEczT0tWMGgzZUFJR09pVkUwNUVPSUxlSG1KYlJmMENVSWxaeEMzR0JWc3hsSkRueEsycVJxZkNpRVdhS094ZDhac0V4VHJpU25EQmNxZWRKNU9yQjREZzVVd9IBowFBVV95cUxQTndTZDB6VkpwOVRhZ1hpNGtkY1J4aWQ0NnluZGlXVzhJSmczeWZGaFlJWGUyc3QwQ0M0VkVpbVpMOUNJSGhORmNfVm8yV054VjByTzcyX0x4eFE0aE52Vm1uQTZKT1NfSmFxVE5RUmk5ZG4wRkI3WGwzZDQ1SWIzVG5zRnI0ZXFoczFFeFd1cWd1U1pMXy1Ld1JpSVV0eTVNMi1v?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Fujifilm Completes New Semiconductor Materials Plant in Taiwan",
+            "title": "Fujifilm Doubles Taiwan Semiconductor Materials Capacity With New Hsinchu Plant",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84eVJJX2gwQzhSUzB3R1h5UE13enRFajlqcmxlWk02eENUMUlwM1B1TjFBdkxMX1VsZ000d052el9TenlpUFpsWHhtSjVGWGRXdGE5REVtcWVoR1JHakVMcVNIdVZfM1U?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjZQdFlXWkdDdmN5RFN2YWhYbU5uYWNaRm9saHYweVhGUlBYakc5ekRmdW85TTA4OHFGQmdDY0J5VU5tSUdnNmRLalNuaTNqN0VDcVNkY2Uwc1U4R2h2eWNhSzV5VlFWMDByZnFyX0Y0WHRWWTU3RXNsSkJMQXBhcTQ2cW51ek94U25wS2RyWnBNSmh3d05uSTZEdDNmZ256dGM5MEY2QjJabnB6bXVhZHJHYTNudw?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Congressman Hamadeh Welcomes President Trump to Arizona for TSMC’s Historic Groundbreaking",
+            "title": "Taiwan Stock Market Opens Slightly Lower, Down 40 Points; TSMC Opens at NT$2,300, Turns Positive in 400-Point Swing",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56UkpZRUM0azNFeWJxTjlqZlJCa0wxQjExNGpVckhHWUYzcnhCR1BodEVHQTFLNlBDOGRlUWFGNDZicHhwc2gwQkh0RjZ4RmVDN0RPd3g4OFI3UVgtcmFIeDRHTFc0VlZadXd3U0NKUW9sUEhx?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aeTJ6Tmota29NLTFrUFY4MWMtUUZfOFF2TWNXaFFZWU42UUptZUpqaG5jX1hJZHF5QTNYMHFvUUZ0cW9pdk9BYUppZFEwNDFSTEZNYUtJbE5wWU5ZOHdfbWJHa3pDTGZJNUEwekNyOE1zcHVrT0E?oc=5",
             "source": "Google News"
           },
           {
-            "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
+            "title": "Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up",
             "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDR1OXBiSUtBUlRvWFBzTXlEc1NoYU9NeERlZlRQUTZpVVVOZmJ2VmtCRlVBakN6WU9BWnhxS2hYbUV1aTVydndZeUVCNWlUQS1JUEI4MEFNUW1ubHhIQ1hNN2ExbFV1Tll5SWRzT0FXQUtrVlc2OWpBR0hLaGstSXUxcGJ5dEJXS0lEUzRUTk1QMkw4MlZUbk4tYWQwSTB6b3MxVlBqWTR6Q1U?oc=5",
-            "source": "Google News"
-          },
-          {
-            "title": "Taiwan Semiconductor's Selloff Looks Familiar. Here's What Happened Last Time We Said Buy the Fear.",
-            "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUGlEV0VpcG1lYVljMUxxWnRESFF2a1IybE5VejhtVGdzQkhmN2Z2WFRuNURGR3MtLXZETXFITXZDU185eF80b3B2N1hPWVBXSXpRd3hWRkY3X2c3QjdHMkNaQU9oQjJsQXJDcHctcndJU3lvUXo1Q3Mzd2IxSkVsc2J2bFRvZ3kydVRveFd2VHU1Rkw1QVZ4MU9iZFI0Q3FaYUkxbVpQNHBUd1pXSVRyenZ0S19KSWVMenBLUXZjYnp3eDl4Rzc4Rk5wdWxvOVBZUjNFM19B?oc=5",
-            "source": "Google News"
-          },
-          {
-            "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027?",
-            "summary": "",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3c3Uzdselp3ZHE2dEp4eURUZHo5TDBHSXY1elFHamJaUG12NkRWQXpSZ1BrZWMxbDRrR2ZvUmYtNTR5QVktTFVCYlFLd1JzTFV0aTRxTmYxZzgya3JKcnNoeGZMaXFiaHpqVmZhZUhRUDMwczEwWFNoaTJHbThiNjNUSUdsVFhmbzVqNnNTajA1UEdyVDVub3JJMEtsWTRMbFU3NV8xZnFIUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemVvb091UkJVYmlBV3FRbi1DcTNYSTh5eWZiZGFJcDl2elp5SUV6eXdleWFNdHJYWVdFM0p1dGxkazIyTWpKNHpMdnZneXFfdG1EN2hMV3RibGxxQTZ3eXlTRmRxb05EWWVPSzR4TFB1SHNndDIyTU13a2xzVXNNS093UHJPQVZWdWZmajRzSDEtT0UwZlBYWmd3LWpjOGhDWG9r?oc=5",
             "source": "Google News"
           }
         ],
-        "summary": "TSMC를 중심으로 애리조나 신공장 가동 및 차세대 A14 공정 키트 개발 등 글로벌 공급망 확장 가속화와 함께, 월가의 낙관적 전망과 엔비디아와의 파트너십 강화가 대만 반도체 섹터의 핵심 모멘텀으로 작용하고 있습니다."
+        "summary": "TSMC의 미국 애리조나 공장 확장 행보와 트럼프 대통령의 연쇄 방문 이슈가 맞물리며 글로벌 반도체 공급망 중심지로서의 지정학적·산업적 무게감이 커지고 있습니다."
       },
       "CN": {
         "headlines": [
           {
-            "title": "Defying headwinds: Embraer sees room to grow in China despite rise of C909 jet",
-            "summary": "Brazil-based Embraer, the world’s largest regional jet maker, sees room to add 720 planes to its China fleet even as Beijing prioritises a small home-grown aircraft, the C909, and the country’s expanding high-speed rail network draws passengers away from short-haul flights. Fernando Grau, director o",
-            "link": "https://www.scmp.com/economy/china-economy/article/3376579/defying-headwinds-embraer-sees-room-grow-china-despite-rise-c909-jet",
+            "title": "Young Hongkongers need to save HK$1 million for ‘sense of security’, study finds",
+            "summary": "Hong Kong’s young working adults need about HK$1 million (US$127,500) in savings on average to feel a sufficient “sense of security”, a target that forces them to save far more intensively than other age groups, a survey by the Hong Kong Deposit Protection Board (HKDPB) has found. Some 93 per cent o",
+            "link": "https://www.scmp.com/business/money/wealth/article/3376743/young-hongkongers-need-save-hk1-million-feel-secure-study-finds",
             "source": "SCMP Business"
           },
           {
-            "title": "Hong Kong urges public to adopt ‘zero-trust’ mindset after huge personal data leak",
-            "summary": "Hong Kong’s major financial regulators have issued a joint statement urging the public to beware of potential scams, after at least seven major insurance firms in the city suffered data leaks amid a wave of cyberattacks. “The public and the banks need to adopt a ‘zero-trust’ attitude to handle their",
-            "link": "https://www.scmp.com/business/banking-finance/article/3376605/hong-kong-urges-public-adopt-zero-trust-mindset-after-huge-personal-data-leak",
+            "title": "HKEX weighs 15½-hour trading day amid turf war over Nasdaq’s nearly round-the-clock plan",
+            "summary": "Hong Kong is a step closer to extending stock market trading hours after bourse operator Hong Kong Exchanges and Clearing (HKEX) issued a discussion paper on Thursday seeking market feedback on adding two trading sessions that could expand the trading day to 15½ hours. Confirming a report by the Sou",
+            "link": "https://www.scmp.com/business/markets/article/3376740/hkex-weighs-15-1/2-hour-trading-day-amid-turf-war-over-nasdaqs-nearly-round-clock-plan",
             "source": "SCMP Business"
           },
           {
-            "title": "Despite slowing market, number of estate agents in Hong Kong grows for fourth month in a row",
-            "summary": "Even though Hong Kong’s property market has slowed in the second half of the year, the number of licensed real estate agents remains high. Analysts said the sluggish performance in other sectors of the economy had prompted many people to switch to real estate, a field with a low barrier to entry and",
-            "link": "https://www.scmp.com/business/article/3376528/despite-slowing-market-number-estate-agents-hong-kong-grows-4th-month-row",
+            "title": "HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub",
+            "summary": "HSBC, the biggest lender in Hong Kong, has expanded its senior management in artificial intelligence in the city, appointing data analytics veteran Laura Cao in the newly created role of chief AI officer for Asia and the Middle East. Cao, who has served as head of customer value management at HSBC s",
+            "link": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub",
             "source": "SCMP Business"
           },
           {
-            "title": "New look for Prada as company changes name amid shift in global strategy",
-            "summary": "Italian luxury giant Prada Group has renamed itself after its founding year, shifting focus to global multi-brand expansion amid ongoing downsizing in China. The new name, 1913 Group, “reflects the evolution and expansion of its global portfolio”, the company said in an exchange filing in Milan on T",
-            "link": "https://www.scmp.com/business/companies/article/3376577/new-look-prada-company-changes-name-amid-shift-global-strategy",
+            "title": "Riches revived: AI links power sharpest Hong Kong billionaire wealth surge in 7 years",
+            "summary": "The combined wealth of Hong Kong billionaires surged at the fastest pace in seven years, driven by the city’s close links to the Greater Bay Area’s artificial intelligence supply chain and the return of global fund managers, according to a UBS report. Hong Kong counted 82 US dollar billionaires this",
+            "link": "https://www.scmp.com/business/money/wealth/article/3376673/riches-revived-ai-links-power-sharpest-hong-kong-billionaire-wealth-surge-7-years",
             "source": "SCMP Business"
           },
           {
-            "title": "Two-horse race? US and China lead global drug development while Europe lags",
-            "summary": "China has nearly tripled its share of global clinical trials since 2018, marking a “monumental geographical shift” in healthcare research and development, according to a new study by European and American researchers. The country accounted for about 22.5 per cent of commercial clinical trials worldw",
-            "link": "https://www.scmp.com/business/china-business/article/3376541/two-horse-race-us-and-china-lead-global-drug-development-while-europe-lags",
+            "title": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
+            "summary": "Buying a new smartphone is set to get a lot pricier over the next two years, with a deepening memory chip squeeze potentially driving global shipments below 1 billion units next year for the first time since 2012, according to research firm IDC. Global shipments were projected to drop 12.6 per cent ",
+            "link": "https://www.scmp.com/tech/tech-trends/article/3376695/ais-hunger-memory-chips-making-smartphones-even-pricier-2027",
             "source": "SCMP Business"
           },
           {
-            "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
-            "summary": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their artificial intelligence ambitions, according to four people familiar with the matter. ",
-            "link": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+            "title": "Charting new waters: why belt and road banks are anchoring in Hong Kong",
+            "summary": "[The content of this article has been produced by our advertising partner.] Hong Kong’s standing as a financial centre needs little introduction. More than 70 of the world’s top 100 banks operate in the city. It is the world’s largest offshore renminbi centre and a premier platform for initial publi",
+            "link": "https://www.scmp.com/native/business/topics/domestic-global-success/article/3376232/charting-new-waters-why-belt-and-road-banks-are-anchoring-hong-kong",
             "source": "SCMP Business"
           },
           {
-            "title": "When artificial intelligence meets programmable finance",
-            "summary": "[The content of this article has been produced by our advertising partner.] For years, artificial intelligence and digital assets have largely developed on separate tracks, but that is starting to change. AI introduces intelligence and agency. Tokenisation, where real-world assets such as cash, bond",
-            "link": "https://www.scmp.com/presented/business/banking-finance/topics/tapping-cross-border-opportunities/article/3376057/when-artificial-intelligence-meets-programmable-finance",
+            "title": "China’s ‘national team’ buying limits stock losses but won’t reverse weak earnings: Fidelity",
+            "summary": "Beijing’s stepped-up support for China’s stock market can limit losses but that cannot offset weak corporate earnings, according to a global asset manager who is staying cautious until profits improve. “The national team buying is welcome news, but that is about downside management rather than upsid",
+            "link": "https://www.scmp.com/business/banking-finance/article/3376687/chinas-national-team-buying-limits-stock-losses-wont-reverse-weak-earnings-fidelity",
             "source": "SCMP Business"
           },
           {
-            "title": "Why Japan may wait before stepping in as yen weakens beyond key level",
-            "summary": "As the Japanese yen weakened beyond the closely watched level of 160 per US dollar – its lowest since late July – analysts say Tokyo is unlikely to intervene immediately, unlike in previous episodes, and may wait until after next week’s Federal Open Market Committee (FOMC) meeting. The yen touched a",
-            "link": "https://www.scmp.com/economy/global-economy/article/3376550/why-japan-may-wait-stepping-yen-weakens-beyond-key-level",
+            "title": "Hong Kong rises to No 2 destination globally for mainland Chinese investment: report",
+            "summary": "Hong Kong has become the second-most attractive market globally for mainland Chinese investment, climbing from fourth place last year, while Singapore claimed top spot for the second consecutive year, according to a ranking released on Thursday. The Economist Intelligence Unit (EIU), which published",
+            "link": "https://www.scmp.com/business/china-business/article/3376686/hong-kong-rises-no-2-destination-globally-mainland-chinese-investment-report",
             "source": "SCMP Business"
           },
           {
-            "title": "‘Near-total retreat’: international private equity has little interest in China-only funds",
-            "summary": "International investors’ abandonment of China-focused private equity funds in recent years has led fund managers to adopt a so-called China+1 strategy by investing across Asian markets, according to a report by the law firm Dechert. “Asia-Pacific fundraising has been hit hard, driven largely by the ",
-            "link": "https://www.scmp.com/business/banking-finance/article/3376519/near-total-retreat-international-private-equity-has-little-interest-china-only-funds",
+            "title": "Mainland Chinese investors shield Hong Kong stocks from AI rout with US$1.5b of dip buying",
+            "summary": "Chinese mainland investors turned into dip-buyers of Hong Kong stocks in November, cushioning a sell-off spurred by a collapse of the artificial-intelligence trade in the US. Onshore traders bought HK$11.7 billion (US$1.5 billion) of the city’s stocks last month through the cross-border Stock Connec",
+            "link": "https://www.scmp.com/business/china-business/article/3376655/mainland-chinese-investors-shield-hong-kong-stocks-ai-rout-us15b-dip-buying",
             "source": "SCMP Business"
           },
           {
-            "title": "As customers become rivals, Hong Kong-listed Insilico pivots to bigger AI drug deals",
-            "summary": "Insilico Medicine is ending subscriptions to its artificial intelligence-based drug-discovery platform and shifting its focus to licensing and collaboration deals, betting the move will drive “dramatic” growth amid intensifying competition. “We’re going to stop selling software. No more software to ",
-            "link": "https://www.scmp.com/business/companies/article/3376524/customers-become-rivals-hong-kong-listed-insilico-pivots-bigger-ai-drug-deals",
+            "title": "Fund reaps 22.5% gain after holding shop in Hong Kong’s Sham Shui Po for just 2 months",
+            "summary": "Bridgeway Prime Shop Fund Management, which invests in Hong Kong commercial property, recently sold a shop on a street in Sham Shui Po for HK$4.9 million, booking a 22.5 per cent gain after holding it for just two months. “Many investors are still hunting for bargains, as long as a property offers a",
+            "link": "https://www.scmp.com/business/article/3376644/fund-reaps-225-gain-after-holding-shop-hong-kongs-sham-shui-po-just-2-months",
             "source": "SCMP Business"
           }
         ],
-        "summary": "미국의 고강도 제재 여파로 텐센트, 알리바바, 바이트댄스 등 빅테크 기업들이 엔비디아 예산을 국산 AI 칩으로 전환하는 추세가 뚜렷해지며, 글로벌 임상시험 비중 확대 등 헬스케어 R&D의 지형 변화와 대조를 이루고 있습니다."
+        "summary": "홍콩 증권거래소(HKEX)의 15.5시간 거래 시간 연장 검토와 본토 자금의 저가 매수 유입이 이어지는 한편, 메모리 칩 품귀 현상이 스마트폰 등 실물 경제의 비용 압박으로 작용하고 있습니다."
       }
     },
-    "trend_headline": "미·중 AI 규제와 공급망 재편 속 교차하는 아시아 반도체 명암",
-    "summary": "오늘 아시아 시장은 미국의 대중국 AI 칩 제재 심화와 이에 대응한 빅테크들의 국산화 전환, 그리고 TSMC를 축으로 한 대만 반도체 생태계의 글로벌 확장이라는 공급망 재편 소용돌이가 지배했습니다. 한국은 젠슨 황의 발언과 재정 확대가 맞물렸고, 일본은 엔화 약세 흐름 속에서 대외 변수를 주시하는 모습입니다.",
+    "trend_headline": "AI 메모리 공급난과 인프라 확장 속 아시아 각국의 공급망 재편",
+    "summary": "아시아 시장은 AI 발 메모리 칩 품귀 현상과 이에 따른 공급망 압박 속에서, 국가별로 반도체 동맹 강화, 자본시장 체질 개선, 거래 시간 연장 등 생존을 위한 구조적 변화를 모색하고 있습니다.",
     "cross_country_themes": [
-      "AI 칩 및 반도체 공급망 재편",
-      "미·중 기술 패권 경쟁과 규제 영향"
+      "AI 인프라 및 메모리 공급망 압박",
+      "미국과의 공급망 및 지정학적 연계",
+      "노동력 부족 대응 및 기술 투자"
     ],
     "sector_hints": [
       "Semiconductors",
-      "Artificial Intelligence",
-      "Foreign Exchange"
+      "Financial Services",
+      "AI & Technology"
     ]
   },
   "europe": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "region": "EUROPE",
     "headlines": [
       {
-        "title": "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
-        "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-        "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+        "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+        "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+        "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "Public sector strike in Portugal shuts schools, delays surgeries and consultations",
-        "summary": "Public administration employees in Portugal are today on a 24-hour strike. Schools, healthcare facilities and courts have been affected.",
-        "link": "https://www.euronews.com/2026/12/02/public-sector-strike-in-portugal-shuts-schools-delays-surgeries-and-consultations",
+        "title": "AI helps African exporters navigate trade rules [Business Africa]",
+        "summary": "Can AI support businesses with faster, verifiable monitoring of regulatory changes? The International Trade Center is counting on it. And women in Somalia can now use their jewellery as collateral to secure much-needed business loans.",
+        "link": "https://www.euronews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa",
         "source": "Euronews Business"
       },
       {
@@ -438,119 +438,119 @@
         "source": "DW Business"
       },
       {
-        "title": "From innovation to impact: Europe’s HIV access challenge",
-        "summary": "Europe has the science and the tools to change the trajectory of HIV. Achieving its 2030 ambition will depend on whether health systems can translate innovation into timely, person-centered care.",
-        "link": "https://www.politico.eu/sponsored-content/from-innovation-to-impact-europes-hiv-access-challenge/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "Watchdog will pass judgment on UK grid in January after energy boss quits",
+        "summary": "Regulator says a report early next year will determine \"whether the rules were followed\" at the energy system operator and other bodies.",
+        "link": "https://www.politico.eu/article/watchdog-will-pass-judgment-on-uk-grid-in-january-after-energy-boss-quits/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
       },
       {
-        "title": "Open second bank account in case of cyber shutdown, Britons told",
-        "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-        "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+        "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+        "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+        "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "Italian antitrust clears Intesa Sanpaolo's takeover of Monte dei Paschi with strict conditions",
-        "summary": "Intesa Sanpaolo will have to sell numerous MPS bank branches to third parties and adopt detailed measures to preserve Generali's competitive autonomy and prevent the flow of commercially sensitive information between the two groups.",
-        "link": "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi",
+        "title": "Azerbaijan and US sign major energy and AI deals in Washington",
+        "summary": "Senior Azerbaijani and US officials have finalised $10.2 billion (€9.41 billion) in bilateral investment and technology agreements in Washington, spanning upstream oil and gas ventures with ExxonMobil and Comstock Resources alongside sovereign cloud and AI infrastructure with Apollo and Oracle.",
+        "link": "https://www.euronews.com/2026/12/03/azerbaijan-and-us-sign-major-energy-and-ai-deals-in-washington",
         "source": "Euronews Business"
       },
       {
-        "title": "Warren Buffett: Oracle of Omaha dies",
-        "summary": "US business magnate Warren Buffett was one of the world s most successful investors. His fans loved him for his inspiring quotes and fondly called him the Oracle of Omaha. Buffett died at the age of 96.",
-        "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-bus-2091-rdf",
+        "title": "African leaders push to end reliance on outside money",
+        "summary": "Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that s less reliant on foreign capital.",
+        "link": "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-bus-2091-rdf",
         "source": "DW Business"
       },
       {
-        "title": "First migrant deportations to Rwanda could take place in April, Greece says",
-        "summary": "Greece is part of a group of five EU countries aiming to set up an offshore facility in Rwanda for failed asylum seekers.",
-        "link": "https://www.politico.eu/article/first-migrant-transfer-rwanda-april-eu-greece-minister/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "EU conservatives to formalize break with center left on migration",
+        "summary": "The gains the far right recorded in 2024 elections have allowed the European People's Party to form an alternative majority on migration.",
+        "link": "https://www.politico.eu/article/eu-conservatives-break-socialists-epp-sd/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
       },
       {
-        "title": "Where will Warren Buffett's billions go?",
-        "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-        "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+        "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "Warren Buffett beat the US stock market for decades: Five things to remember",
-        "summary": "Even as markets moved faster, Warren Buffett made patience both profitable and cool. The ‘Oracle of Omaha’, who died aged 96, drew crowds with his candour and offered advice that went well beyond investing.",
-        "link": "https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember",
+        "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
+        "summary": "Jensen Huang is set to face the Senate Banking Committee on Thursday in his first public testimony since returning as Nvidia CEO. Nvidia's shares fell 3% on Wednesday amid concerns that the hearing could build support for tighter US chip export controls.",
+        "link": "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens",
         "source": "Euronews Business"
       },
       {
-        "title": "Poland s amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-        "summary": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
-        "link": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
+        "title": "Bitcoin, crypto shares tumble after AI giants encryption warning",
+        "summary": "Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies.",
+        "link": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-bus-2091-rdf",
         "source": "DW Business"
       },
       {
-        "title": "Europe’s ‘nudifier’ ban tests limits of policing AI-powered internet",
-        "summary": "The move threatens to expose gaps in Brussels and with national regulators in how EU AI rules are enforced.",
-        "link": "https://www.politico.eu/article/europes-ban-on-nudifier-apps-tests-limits-of-policing-ai-powered-internet/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "Vers une trumpisation de la campagne ?",
+        "summary": "Marine Le Pen qui conseille à des journalistes de porter un “costard en kevlar” (la matière des gilets pare-balles), Jean-Luc Mélenchon qui rédige plus de 20 tweets ciblant des médias en un mois : les attaques contre la presse se multiplient dans la campagne présidentielle dans un contexte de défian",
+        "link": "https://www.politico.eu/podcast/playbook-paris-podcast/vers-une-trumpisation-de-la-campagne/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
       },
       {
-        "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-        "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-        "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+        "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+        "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+        "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "Nvidia's Jensen Huang accused of 'willful blindness' after 12-hour US Congress hearing",
-        "summary": "During the hearing, Huang insisted his company has complied with all US export control laws and did not knowingly divert Nvidia's high-powered computer chips to China",
-        "link": "https://www.euronews.com/2026/12/02/nvidias-jensen-huang-accused-of-willful-blindness-after-12-hour-us-congress-hearing",
+        "title": "Which jobs will grow or shrink by 2032? World Economic Forum projects 89 million more roles",
+        "summary": "Large employers worldwide expect 89 million more jobs to be created than lost by 2032, according to a new report from the World Economic Forum. AI is expected to create and displace more jobs than any other trend, but its net effect on job numbers is actually estimated to be close to zero.",
+        "link": "https://www.euronews.com/2026/12/03/world-economic-forum-projects-89-million-more-jobs-by-2032-despite-ai-disruption",
         "source": "Euronews Business"
       },
       {
-        "title": "The view from below",
-        "summary": "",
-        "link": "https://www.politico.eu/sponsored-content/view-from-below/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
+        "summary": "A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.",
+        "link": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-bus-2091-rdf",
+        "source": "DW Business"
+      },
+      {
+        "title": "Présidentielle : comment les autorités se préparent face à la désinformation et aux cyberattaques",
+        "summary": "Experts et responsables politiques mettent en garde contre le risque d'ingérences pendant la campagne.",
+        "link": "https://www.politico.eu/article/presidentielle-le-gouvernement-se-prepare-a-faire-face-a-la-desinformation-et-aux-ingerences-dans-la-campagne/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
       },
       {
-        "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-        "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
-        "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+        "title": "'It used to be against my morals': The young defence entrepreneurs",
+        "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       },
       {
-        "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
-        "summary": "Known as the Oracle of Omaha, Buffett spent more than six decades building Berkshire Hathaway into a sprawling conglomerate worth about $1 trillion. Forbes estimated his personal fortune at $157.5 billion as of Tuesday.",
-        "link": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96",
+        "title": "Public sector strike in Portugal shuts schools, delays surgeries and consultations",
+        "summary": "Public administration employees in Portugal are today on a 24-hour strike. Schools, healthcare facilities and courts have been affected.",
+        "link": "https://www.euronews.com/2026/12/02/public-sector-strike-in-portugal-shuts-schools-delays-surgeries-and-consultations",
         "source": "Euronews Business"
       },
       {
-        "title": "Andy Burnham says he won t be breaking bread with Europe s far right",
-        "summary": "The British prime minister said today's Europe is a “very different picture” to 2016.",
-        "link": "https://www.politico.eu/article/uk-andy-burnham-says-he-wont-be-breaking-bread-with-europe-far-right/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
+        "title": "Ford s long history of car production in Germany comes to an end",
+        "summary": "US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that will end and Ford will no longer build any cars in Germany. It marks the end of an era and serves as a wake-up call.",
+        "link": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
+        "source": "DW Business"
+      },
+      {
+        "title": "EU Parliament’s centrists turn to Commission to prevent coalition rifts, draft deal shows",
+        "summary": "The draft midterm pact would have commissioners consult center-right, socialist and centrist lawmakers on sensitive proposals before publication.",
+        "link": "https://www.politico.eu/article/eu-parliament-centrists-coalition-rift-epp-commission-draft-deal/?utm_source=RSS_Feed utm_medium=RSS utm_campaign=RSS_Syndication",
         "source": "Politico Europe"
-      },
-      {
-        "title": "Could hackers take control of your car?",
-        "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-        "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      },
-      {
-        "title": "Trump and Aliyev sign Strategic Charter as US ends 34-year restrictions on Azerbaijan",
-        "summary": "The US makes its strategic move towards the Caucasus and Central Asia as US President Donald Trump and Azerbaijani President Ilham Aliyev sign a Strategic Partnership Charter and major bilateral cooperation deals. Trump ends decades-old restrictions on Azerbaijan over its long conflict with Armenia.",
-        "link": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
-        "source": "Euronews Business"
       }
     ],
-    "trend_headline": "EU, 가스 저장 의무 폐지 및 포드 쾰른 공장 폐쇄 발표",
-    "summary": "유럽연합 집행위원회가 수요 감소와 LNG 도입 확대를 이유로 겨울철 가스 저장 의무 규제를 전격 폐기하며 에너지 안보 체제를 손질했습니다. 이와 함께 포드가 쾰른 공장의 자동차 생산 중단을 발표하는 등 제조업 구조조정 압박이 가중되고 있습니다.",
+    "trend_headline": "미국발 빅테크 청문회와 보안 리스크가 유럽 IT·금융 시장으로 전이",
+    "summary": "엔비디아 젠슨 황의 미 의회 청문회와 AI 보안 경고 여파로 글로벌 기술주 전반의 변동성이 확대된 가운데, 유럽 내에서는 이탈리아 경쟁당국의 인테사 상파울루 M&A 조건부 승인 등 섹터별 M&A 및 규제 이슈가 맞물리고 있습니다. 또한 지정학적 긴장과 우크라이나 관련 안보 우려가 에너지 및 방산 섹터의 리스크 프리미엄을 자극하고 있습니다.",
     "key_points": [
-      "유럽연합, 가스 수요 감소 및 LNG 수입 확대에 따라 겨울철 가스 저장 규칙 폐지",
-      "미국 포드, 수익성 악화를 이유로 독일 쾰른 공장의 100년 넘은 자동차 생산 전격 중단",
-      "이탈리아 반독점 당국, 인테사 산파올로의 몬테 데이 파스키(MPS) 인수에 엄격한 조건 부과 승인"
+      "엔비디아 젠슨 황 CEO의 미 의회 공개 청문회와 반도체 수출 통제 우려로 관련 기술주 투자 심리 위축",
+      "이탈리아 반독점 당국(AGCM), 인테사의 몬테 데이 파스키(MPS) 인수 승인 시 엄격한 조건 부과",
+      "우크라이나 전쟁 장기화 및 폴란드 미사일 요격 관련 러시아의 경고로 지정학적 리스크 고조"
     ],
     "sector_hints": [
+      "Financials",
       "Energy",
-      "Consumer Discretionary",
-      "Financials"
+      "Defense"
     ]
   }
 }

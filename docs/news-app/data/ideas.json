@@ -1,151 +1,117 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "horizons": {
     "1w": [
       {
-        "theme": "버크셔 해서웨이 지배구조 불확실성 증대",
-        "sectors": [
-          "Financials"
-        ],
-        "tickers": [
-          "BRK.B"
-        ],
-        "rationale": "워런 버핏 별세 소식에 따른 지배구조 개편 불확실성 및 단기 투자심리 악화로 인한 매물 출회 가능성.",
-        "risk": "후계 이사회 중심의 빠른 경영 안정화 및 자사주 매입 발표",
-        "conviction": "high"
-      },
-      {
-        "theme": "엔비디아 미국 의회 청문회 및 규제 노이즈",
-        "sectors": [
-          "Technology"
-        ],
-        "tickers": [
-          "NVDA"
-        ],
-        "rationale": "엔비디아 최고법률책임자의 미국 의회 청문회 출석 및 독점·수출 규제 압박 관련 단기 모멘텀 둔화.",
-        "risk": "의회 청문회 결과가 시장 우려보다 온건하게 마무리될 가능성",
-        "conviction": "medium"
-      },
-      {
-        "theme": "유럽 완성차 생산 중단 및 리콜 악재",
-        "sectors": [
-          "Consumer Discretionary"
-        ],
-        "tickers": [
-          "F"
-        ],
-        "rationale": "포드의 독일 쾰른 공장 생산 중단과 22억 달러 비용 반영, 대규모 리콜 발표에 따른 단기 충격.",
-        "risk": "단기 악재 재료 소진에 따른 기술적 반등",
-        "conviction": "high"
-      }
-    ],
-    "1m": [
-      {
-        "theme": "EU 가스 저장 의무 폐지와 에너지 수급 약화",
-        "sectors": [
-          "Energy"
-        ],
-        "tickers": [
-          "TTE",
-          "SHEL"
-        ],
-        "rationale": "유럽연합의 가스 저장 의무 전격 폐지 및 가스 수요 감소 발표로 단기 에너지 섹터 내 자금 유출 우려.",
-        "risk": "겨울철 기습 한파 발생 시 에너지 가격 및 관련 주가 급반등",
-        "conviction": "medium"
-      },
-      {
-        "theme": "아시아 중심 글로벌 헬스케어 R&D 모멘텀",
-        "sectors": [
-          "Healthcare"
-        ],
-        "tickers": [
-          "AZN",
-          "PFE"
-        ],
-        "rationale": "중국 등 아시아 지역을 중심으로 한 글로벌 제약사들의 임상시험 확대 및 R&D 지형 확장 수혜.",
-        "risk": "주요 임상 파이프라인의 결과 발표 지연 또는 규제 승인 차질",
-        "conviction": "medium"
-      }
-    ],
-    "3m": [
-      {
-        "theme": "유럽 제조업 구조조정 및 자동차 수익성 악화",
-        "sectors": [
-          "Consumer Discretionary"
-        ],
-        "tickers": [
-          "F"
-        ],
-        "rationale": "독일 공장 중단 및 대규모 비용 발생이 3분기 분기 실적 수치로 가시화되며 섹터 전반의 밸류에이션 하락 압력 가중.",
-        "risk": "비용 절감 조치의 조기 성과 및 신규 전기차 모델 판매 호조",
-        "conviction": "high"
-      },
-      {
-        "theme": "미·중 AI 칩 제재 심화와 칩 국산화 전환",
+        "theme": "AI 암호화 보안 우려에 따른 기술주 단기 변동성 확대",
         "sectors": [
           "Technology"
         ],
         "tickers": [
           "NVDA",
-          "TSM"
+          "MSFT"
         ],
-        "rationale": "미국의 대중국 반도체 규제 강화와 이에 대응하는 중국 빅테크의 칩 자체 수급 전환으로 분기 실적 불확실성 확대.",
-        "risk": "규제 회피용 대체 칩 출시 및 빅테크와의 신규 파트너십 체결",
-        "conviction": "high"
-      }
-    ],
-    "6m": [
-      {
-        "theme": "TSMC 중심 대만 반도체 생태계의 글로벌 공급망 재편",
-        "sectors": [
-          "Technology"
-        ],
-        "tickers": [
-          "TSM"
-        ],
-        "rationale": "대만 반도체 공급망의 글로벌 확장과 차세대 공정 팹 가동으로 구조적 수급 주도권 강화.",
-        "risk": "해외 팹 건설 지연, 수율 확보 난항 및 양안 지정학적 긴장 고조",
-        "conviction": "high"
+        "rationale": "엔비디아 CEO 청문회 및 AI의 암호화 보안 위협 경고로 인한 단기 기술주 투자심리 악화와 암호화폐 시장 불안에 대응하는 헤징 전략.",
+        "risk": "기술주 단기 과매도에 따른 급반등 및 저가 매수세 유입 가능성",
+        "conviction": "medium"
       },
       {
-        "theme": "유럽 에너지 안보 체질 개선 및 LNG 도입 구조화",
+        "theme": "유럽 지정학적 긴장 고조에 따른 에너지 단기 프리미엄",
         "sectors": [
           "Energy"
         ],
         "tickers": [
-          "SHEL",
-          "TTE"
+          "XOM",
+          "SHEL"
         ],
-        "rationale": "유럽의 겨울철 가스 규제 탈피와 LNG 도입 구조 정착으로 에너지 인프라 및 유통 기업의 수급 구조 재편.",
-        "risk": "글로벌 LNG 공급 과잉 전환 및 신재생에너지 대체 속도 가속화",
+        "rationale": "우크라이나 전쟁 장기화 및 폴란드 미사일 이슈 등 지정학적 리스크 자극으로 인한 유가 및 에너지 주가의 단기 모멘텀 발생.",
+        "risk": "지정학적 긴장 완화 헤드라인 출력 시 단기 매물 출회",
+        "conviction": "high"
+      }
+    ],
+    "1m": [
+      {
+        "theme": "유럽 방산 섹터로의 자금 유입 및 수주 모멘텀",
+        "sectors": [
+          "Industrials"
+        ],
+        "tickers": [
+          "RHM",
+          "LMT"
+        ],
+        "rationale": "유럽 내 안보 우려 지속으로 방산 섹터에 대한 누적 자금 유입과 정부 국방 예산 집행 기대감 반영.",
+        "risk": "유럽 안보 협상 진전 및 방산 수주 일정 지연",
+        "conviction": "high"
+      },
+      {
+        "theme": "메모리 칩 품귀에 따른 내구소비재 제조원가 압박",
+        "sectors": [
+          "Consumer Discretionary"
+        ],
+        "tickers": [
+          "AAPL",
+          "1810"
+        ],
+        "rationale": "아시아발 AI 메모리 반도체 공급 부족이 스마트폰 등 세트업체 제조 비용 압박으로 이어져 단기 마진 훼손 우려 중첩.",
+        "risk": "메모리 반도체 가격 상승세 둔화 또는 소비자 가격 전가 성공",
+        "conviction": "medium"
+      }
+    ],
+    "3m": [
+      {
+        "theme": "양자 암호화 대응 및 기술 보안 패러다임 전환 준비",
+        "sectors": [
+          "Technology"
+        ],
+        "tickers": [
+          "IBM",
+          "MSFT"
+        ],
+        "rationale": "AI발 암호화 보안 위협 공론화 이후 분기 실적 발표 및 기업들의 차세대 양자 보안 솔루션 도입 capex 증가 기대.",
+        "risk": "양자 보안 기술 상용화 지연 및 기업 보안 투자 유예",
+        "conviction": "medium"
+      }
+    ],
+    "6m": [
+      {
+        "theme": "노동력 부족 극복을 위한 AI·인프라 자동화 구조적 수급",
+        "sectors": [
+          "Industrials"
+        ],
+        "tickers": [
+          "6301"
+        ],
+        "rationale": "아시아 지역의 노동력 부족 극복을 위해 정부 주도로 추진되는 AI 건설 및 인프라 투자 확대에 따른 중기 수급 수혜.",
+        "risk": "각국 정부의 인프라 재정 지출 축소 및 건설 경기 침체",
+        "conviction": "high"
+      },
+      {
+        "theme": "AI 메모리 공급망 재편 및 미-아시아 반도체 동맹 강화",
+        "sectors": [
+          "Technology"
+        ],
+        "tickers": [
+          "NVDA"
+        ],
+        "rationale": "AI 메모리 칩 공급망 압박 속 TSMC 미국 공장 확장 등 공급망 재편이 본격화되며 주요 반도체 벨류체인 수급 재편.",
+        "risk": "미국 수출 통제 강도 심화 및 규제 리스크",
         "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "미·중 기술 패권 전쟁 가속화와 글로벌 반도체 공급망 분절",
+        "theme": "지정학적 레짐 변화와 구조적 에너지·방산 안보 확충",
         "sectors": [
-          "Technology"
+          "Industrials",
+          "Energy"
         ],
         "tickers": [
-          "TSM",
-          "NVDA"
+          "RHM",
+          "TTE"
         ],
-        "rationale": "미·중 간 AI 기술 통제 및 국산화 노력이 구조화되면서 글로벌 반도체 공급망의 완전한 블록화 및 패러다임 전환.",
-        "risk": "미·중 양국 간 극적인 기술 협정 체결 및 수출 통제 완화",
+        "rationale": "지정학적 구조 변화와 블록화 심화로 각국 정부의 방산 및 에너지 안보 관련 자립화 구조적 투자 장기화.",
+        "risk": "글로벌 군비 축소 협정 타결 및 대체 에너지 전환 속도 상쇄",
         "conviction": "high"
-      },
-      {
-        "theme": "포스트 버핏 시대 금융 거목의 부재와 금융권 자산 재배분",
-        "sectors": [
-          "Financials"
-        ],
-        "tickers": [
-          "BRK.B"
-        ],
-        "rationale": "가치투자의 상징적 인물 타계 이후 버크셔 해서웨이의 자산 배분 전략 변화와 글로벌 자산운용 지형의 장기적 재편.",
-        "risk": "차기 경영진의 뛰어난 리더십 입증으로 기존 포트폴리오 가치 유지",
-        "conviction": "medium"
       }
     ]
   }

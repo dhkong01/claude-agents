@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "indices": {
     "nasdaq": {
-      "price": 24737.68,
-      "change": -62.38,
-      "change_pct": -0.25,
+      "price": 24773.02,
+      "change": 84.01,
+      "change_pct": 0.34,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 51347.87,
-      "change": 412.54,
-      "change_pct": 0.81,
+      "price": 51156.87,
+      "change": -100.45,
+      "change_pct": -0.2,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7420.14,
-      "change": 15.94,
-      "change_pct": 0.22,
+      "price": 7405.98,
+      "change": 4.72,
+      "change_pct": 0.06,
       "label": "S&P500",
       "region": "US"
     },
     "kospi": {
-      "price": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21,
+      "price": 5348.86,
+      "change": 64.28,
+      "change_pct": 1.22,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 731.72,
-      "change": -4.83,
-      "change_pct": -0.66,
+      "price": 732.2,
+      "change": 0.48,
+      "change_pct": 0.07,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60355.85,
-      "change": 285.1,
-      "change_pct": 0.47,
+      "price": 60632.73,
+      "change": 276.88,
+      "change_pct": 0.46,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3653.22,
-      "change": -21.27,
-      "change_pct": -0.58,
+      "price": 3667.75,
+      "change": 14.53,
+      "change_pct": 0.4,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 11001.46,
-      "change": -152.28,
-      "change_pct": -1.37,
+      "price": 11062.43,
+      "change": 60.97,
+      "change_pct": 0.55,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
-    "total": 512,
-    "advancers": 384,
-    "decliners": 128,
-    "unchanged": 0,
-    "adv_pct": 75.0,
-    "coverage": 99.0,
-    "as_of": "2026-12-02",
+    "total": 513,
+    "advancers": 263,
+    "decliners": 246,
+    "unchanged": 4,
+    "adv_pct": 51.3,
+    "coverage": 99.2,
+    "as_of": "2026-12-03",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,50 +73,44 @@
   "macro": {
     "phase": "TRANSITIONAL",
     "m_score": 6,
-    "vix": 18.39,
+    "vix": 18.46,
     "volatility": "NORMAL",
-    "fear_greed": 32.7,
-    "fear_greed_rating": "fear",
-    "yield2y": 4.74,
-    "yield10y": 5.07,
+    "fear_greed": 47.2,
+    "fear_greed_rating": "neutral",
+    "yield2y": 4.86,
+    "yield10y": 5.08,
     "yield30y": 5.42,
     "rate_env": "HIGH",
     "dollar_trend": "STRENGTHENING",
     "market_trend": "SIDEWAYS",
-    "mfi": 28.1,
+    "mfi": 29.8,
     "mfi_signal": "중립"
   },
   "guru_insights": [
     {
       "name": "Warren Buffett",
-      "insight": "유럽 자문가에 따르면 워런 버핏은 과거 엔론 투자를 피했다고 전해진다.",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnpOLXpQQzMxbVE4M2J2UnNua1ZfaUxhYkR6XzZrQ1BxWmJET05jNjNTMm84YzlqTFVYaXJVTjZ0ZUNxS1M2ZU82XzV4SUhOTmx6ZG95ZWJWNml0b0NwY3EyLVkzZ3ZBSVhlblFYN0k3Yk5jSDBsd01JdmhHRnlUTjlyVTEwcml2WWdhWDRndEN3SDRzMXQySXNidlctQVdNRHlXcThWRU94MURFeTBQQg?oc=5"
+      "insight": "버크셔 해서웨이의 장기 수익률과 일치하는 워런 버핏의 주식 선정 전략 및 투자 공식을 다룬 연구 결과가 조명되었다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories"
     },
     {
       "name": "Warren Buffett",
-      "insight": "세계적인 투자자 워런 버핏이 96세를 일기로 별세했다.",
+      "insight": "세계적인 투자자 워런 버핏이 96세를 일기로 별세했다는 소식이 보도되었다.",
       "source": "Barron's",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3JHcjZmTUgxRWtEVmx3dlBSSlk0eXZ1WngxbF9GSFpwSHgzYkhrTDlkN3RvM2hFdXh3cHo5Ny1nalUyYWF2Z3oxN2tHcXRpX1FmeU91LUVJWGU3NDhqdWdvdEJJYUJhSGFUbGNHSmIyYkhDek14VXV6bDJydld1dF80Zy16NG8?oc=5"
     },
     {
       "name": "Warren Buffett",
-      "insight": "워런 버핏의 사망 이후 버크셔 해서웨이의 향후 배당, 자사주 매입, 실적 발표 등의 행보에 관심이 모아지고 있다.",
+      "insight": "오마하의 현인으로 불리는 워런 버핏의 재산 증식 철학과 느긋한 투자 접근 방식에 대한 분석이 다뤄졌다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "25년 이상 워런 버핏과 버크셔 해서웨이를 취재해 온 전문 기자가 버핏을 담당하며 겪었던 보람과 도전의 과정들을 공유했다.",
       "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVURod19kNnNPaG02ZC1Wdl9PM1YyUTF5bENHazFJWWxxUVBuQVp4Wmo2cGNfSVFaN01tVTZnTHRYX25sYUc1QXVHeC0yM1lrS1V4V2tHdGRNd1U0U2I1VUNXVDdXSDJCdEUzblk3NDcxRmJ2eTFodUxxZnFNaHd1c25PaDl2MWV4?oc=5"
-    },
-    {
-      "name": "Warren Buffett",
-      "insight": "버핏은 자신이 사망한 후 투자자들이 회사의 잠재적 분할을 예상하여 주가가 오히려 상승할 것이라고 생각했다.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories"
-    },
-    {
-      "name": "Warren Buffett",
-      "insight": "주요 투자자들은 주식 시장이 도박과 인공지능 사이의 불확실성에 직면한 결정적 시기에 타계한 워런 버핏을 추모했다.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories"
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaks0R2t3QmdDUHp5aEpOTDZIQjluQWJiWGpGM1RHN1hOeGdFLUZxV09rbXo1UkM4cVVCMV8zeGRqbEhDWmRmZ1RKWUlSMkNGVGdud2ZCREdIVlpOX1A2WXIzaDJyUG53S3J5T1Y1WWQ2SnJTUzAtVTd0QW5Bd3ZrZ2hrMmx0SXZaM29GenBaRHNqY3pVbmoxZ281WXRkSHhUNGdYYVRB?oc=5"
     }
   ],
-  "guru_date": "2026-12-03"
+  "guru_date": "2026-12-04"
 }

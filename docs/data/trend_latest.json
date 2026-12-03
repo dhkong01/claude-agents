@@ -46,16 +46,15 @@
   "rs90_count": 14,
   "geo_risk": {
     "date": "2026-12-03",
-    "risk_score": 9.5,
+    "risk_score": 8.0,
     "risk_level": "HIGH",
     "market_bias": "RISK_OFF",
     "high_risk_signals": 2,
-    "medium_risk_signals": 3,
+    "medium_risk_signals": 2,
     "sector_impacts": {
       "Energy": "ELEVATED",
       "Semiconductors": "ELEVATED",
-      "Defense": "ELEVATED",
-      "Consumer": "WATCH"
+      "Defense": "ELEVATED"
     },
     "top_risk_events": [
       "Catholic Religious Order Members Vulnerable To Abuse, Vatican Report Warns",
@@ -64,18 +63,18 @@
     ],
     "recommendation": "고위험 국면 (Energy, Semiconductors, Defense 비중 축소). 포지션 축소 및 현금 비중 확대 권장.",
     "hedge": {
-      "long_pct": 15,
-      "sqqq_pct": 25,
-      "cash_pct": 60,
-      "per_stock_pct": 3.0,
-      "action": "MAX_DEFENSIVE",
+      "long_pct": 35,
+      "sqqq_pct": 20,
+      "cash_pct": 45,
+      "per_stock_pct": 7.0,
+      "action": "DEFENSIVE",
       "sqqq_active": true,
       "elevated_sectors": [
         "Energy",
         "Semiconductors",
         "Defense"
       ],
-      "reasoning": "Risk 9.5 — 극단 방어. SQQQ 25% + 현금 60%. 롱 최소화. [Energy, Semiconductors, Defense ELEVATED]"
+      "reasoning": "Risk 8.0 — SQQQ 20% 방어 포지션, 현금 45% 유지. [Energy, Semiconductors, Defense ELEVATED]"
     }
   },
   "vcp_top20": [
@@ -1494,7 +1493,7 @@
       "pivot": 963.23,
       "sector": "Healthcare",
       "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 7.0
     },
     {
       "ticker": "PANW",
@@ -1511,7 +1510,7 @@
       "pivot": null,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 7.0
     },
     {
       "ticker": "CRWD",
@@ -1528,7 +1527,7 @@
       "pivot": 244.68,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 7.0
     },
     {
       "ticker": "FTNT",
@@ -1545,7 +1544,7 @@
       "pivot": null,
       "sector": "Technology",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 7.0
     },
     {
       "ticker": "CSX",
@@ -1562,7 +1561,7 @@
       "pivot": 52.52,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 3.0
+      "allocation_pct": 7.0
     }
   ],
   "sqqq_channel": {
@@ -1578,7 +1577,7 @@
   "price_freshness": {
     "status": "FRESH",
     "latest_date": "2026-12-03",
-    "checked_at": "2026-12-03 21:48",
+    "checked_at": "2026-12-03 22:10",
     "sample": {
       "SPY": 739.18,
       "QQQ": 672.16,

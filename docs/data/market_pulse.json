@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "indices": {
     "nasdaq": {
       "price": 24773.02,
@@ -23,47 +23,47 @@
       "region": "US"
     },
     "kospi": {
-      "price": 5348.86,
-      "change": 64.28,
-      "change_pct": 1.22,
+      "price": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 732.2,
-      "change": 0.48,
-      "change_pct": 0.07,
+      "price": 711.39,
+      "change": -44.74,
+      "change_pct": -5.92,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60632.73,
-      "change": 276.88,
-      "change_pct": 0.46,
+      "price": 59944.73,
+      "change": -1665.17,
+      "change_pct": -2.7,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3667.75,
-      "change": 14.53,
-      "change_pct": 0.4,
+      "price": 3618.69,
+      "change": -45.33,
+      "change_pct": -1.24,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 11062.43,
-      "change": 60.97,
-      "change_pct": 0.55,
+      "price": 10701.06,
+      "change": -334.14,
+      "change_pct": -3.03,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
     "total": 513,
-    "advancers": 263,
-    "decliners": 246,
+    "advancers": 265,
+    "decliners": 244,
     "unchanged": 4,
-    "adv_pct": 51.3,
+    "adv_pct": 51.7,
     "coverage": 99.2,
     "as_of": "2026-12-03",
     "attempts": 1,
@@ -73,9 +73,9 @@
   "macro": {
     "phase": "TRANSITIONAL",
     "m_score": 6,
-    "vix": 18.46,
+    "vix": 20.52,
     "volatility": "NORMAL",
-    "fear_greed": 47.2,
+    "fear_greed": 47.1,
     "fear_greed_rating": "neutral",
     "yield2y": 4.86,
     "yield10y": 5.08,
@@ -83,7 +83,7 @@
     "rate_env": "HIGH",
     "dollar_trend": "STRENGTHENING",
     "market_trend": "SIDEWAYS",
-    "mfi": 29.8,
+    "mfi": 29.7,
     "mfi_signal": "중립"
   },
   "guru_insights": [

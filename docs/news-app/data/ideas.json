@@ -1,116 +1,133 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "horizons": {
     "1w": [
       {
-        "theme": "AI 암호화 보안 우려에 따른 기술주 단기 변동성 확대",
+        "theme": "엔비디아 보고서 연기발 AI/반도체 단기 변동성",
         "sectors": [
+          "Semiconductors",
           "Technology"
         ],
         "tickers": [
           "NVDA",
-          "MSFT"
+          "TSM"
         ],
-        "rationale": "엔비디아 CEO 청문회 및 AI의 암호화 보안 위협 경고로 인한 단기 기술주 투자심리 악화와 암호화폐 시장 불안에 대응하는 헤징 전략.",
-        "risk": "기술주 단기 과매도에 따른 급반등 및 저가 매수세 유입 가능성",
-        "conviction": "medium"
+        "rationale": "엔비디아의 10-Q 보고서 제출 연기 및 내부 통제 우려로 인한 단기 투자심리 악화와 헤드라인 리스크가 전반적인 AI 생태계 하방 압력으로 작용 중입니다.",
+        "risk": "엔비디아의 내부 통제 이슈 해명 및 조기 보고서 제출 완료 가능성",
+        "conviction": "high"
       },
       {
-        "theme": "유럽 지정학적 긴장 고조에 따른 에너지 단기 프리미엄",
+        "theme": "이탈리아 은행권 M&A 승인 모멘텀",
         "sectors": [
-          "Energy"
+          "Financials"
         ],
         "tickers": [
-          "XOM",
-          "SHEL"
+          "UCG",
+          "ISP"
         ],
-        "rationale": "우크라이나 전쟁 장기화 및 폴란드 미사일 이슈 등 지정학적 리스크 자극으로 인한 유가 및 에너지 주가의 단기 모멘텀 발생.",
-        "risk": "지정학적 긴장 완화 헤드라인 출력 시 단기 매물 출회",
-        "conviction": "high"
+        "rationale": "이탈리아 금융당국의 M&A 승인 호재로 유럽 금융 섹터 내 단기 구조재편 및 재무 모멘텀 자금 유입이 기대됩니다.",
+        "risk": "M&A 최종 인수 승인 조건 이행 차질 또는 이익 실현 매물 출회",
+        "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "유럽 방산 섹터로의 자금 유입 및 수주 모멘텀",
+        "theme": "대중 규제(MATCH Act) 여파에 따른 유럽 반도체 장비 약세",
         "sectors": [
-          "Industrials"
+          "Semiconductors"
         ],
         "tickers": [
-          "RHM",
-          "LMT"
+          "ASML"
         ],
-        "rationale": "유럽 내 안보 우려 지속으로 방산 섹터에 대한 누적 자금 유입과 정부 국방 예산 집행 기대감 반영.",
-        "risk": "유럽 안보 협상 진전 및 방산 수주 일정 지연",
-        "conviction": "high"
+        "rationale": "미국의 대중국 반도체 규제 강화(MATCH Act)와 EU의 대중 의존도 낮추기 정책으로 ASML 등 핵심 장비주의 자금 유출 및 수주 불확실성이 지속되고 있습니다.",
+        "risk": "규제 적용 유예 조치 또는 대안 수주처 확보",
+        "conviction": "medium"
       },
       {
-        "theme": "메모리 칩 품귀에 따른 내구소비재 제조원가 압박",
+        "theme": "석유화학 업황 부진 및 국내 구조조정 하방 압력",
         "sectors": [
-          "Consumer Discretionary"
+          "Materials"
         ],
         "tickers": [
-          "AAPL",
-          "1810"
+          "051910.KS",
+          "011170.KS"
         ],
-        "rationale": "아시아발 AI 메모리 반도체 공급 부족이 스마트폰 등 세트업체 제조 비용 압박으로 이어져 단기 마진 훼손 우려 중첩.",
-        "risk": "메모리 반도체 가격 상승세 둔화 또는 소비자 가격 전가 성공",
+        "rationale": "한국 석유화학 산업의 위기 대응 지역 지정 추진 등 최근 누적된 업황 악화 악재로 섹터 전반의 투심 약세가 지속되고 있습니다.",
+        "risk": "정부의 파격적 세제 지원 정책 발표 또는 중국 경기 부양책 효과",
         "conviction": "medium"
       }
     ],
     "3m": [
       {
-        "theme": "양자 암호화 대응 및 기술 보안 패러다임 전환 준비",
+        "theme": "AI 수익성 검증 및 빅테크 분기 실적 재평가",
         "sectors": [
           "Technology"
         ],
         "tickers": [
-          "IBM",
-          "MSFT"
+          "MSFT",
+          "AAPL",
+          "NVDA"
         ],
-        "rationale": "AI발 암호화 보안 위협 공론화 이후 분기 실적 발표 및 기업들의 차세대 양자 보안 솔루션 도입 capex 증가 기대.",
-        "risk": "양자 보안 기술 상용화 지연 및 기업 보안 투자 유예",
+        "rationale": "OpenAI 실적 우려와 연동되어 AI 투자의 실제 수익화 속도 및 분기 실적 사이클에 대한 시장의 엄격한 검증 단계에 진입했습니다.",
+        "risk": "주요 빅테크의 AI 서비스 매출 상향 발표",
+        "conviction": "medium"
+      },
+      {
+        "theme": "EU 핵심광물/스크랩 수출 제한 법안의 제조업 영향",
+        "sectors": [
+          "Materials",
+          "Technology"
+        ],
+        "tickers": [
+          "ASML"
+        ],
+        "rationale": "EU의 핵심광물 수출 제한 입법 추진에 따라 향후 1개 분기 동안 역내외 공급망 차질 및 제조 원가 상승 압력이 가중될 전망입니다.",
+        "risk": "EU 내부 입법 추진 지연 및 원자재 공급망 다변화 성공",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "노동력 부족 극복을 위한 AI·인프라 자동화 구조적 수급",
+        "theme": "파운드리 미국 내 투자 확대 및 설비 리쇼어링",
         "sectors": [
-          "Industrials"
+          "Semiconductors"
         ],
         "tickers": [
-          "6301"
+          "TSM",
+          "NVDA"
         ],
-        "rationale": "아시아 지역의 노동력 부족 극복을 위해 정부 주도로 추진되는 AI 건설 및 인프라 투자 확대에 따른 중기 수급 수혜.",
-        "risk": "각국 정부의 인프라 재정 지출 축소 및 건설 경기 침체",
+        "rationale": "트럼프 행정부의 미국 내 투자 압박에 대응해 TSMC의 대규모 미국 투자 증설이 집행되며 반도체 공급망 구조 재편이 가시화되고 있습니다.",
+        "risk": "미국 내 공장 건설 지연 및 설비 투자 확대에 따른 수율/마진 압박",
         "conviction": "high"
       },
       {
-        "theme": "AI 메모리 공급망 재편 및 미-아시아 반도체 동맹 강화",
+        "theme": "석유화학 산업의 구조적 공급과잉 및 자산 재편",
         "sectors": [
-          "Technology"
+          "Materials"
         ],
         "tickers": [
-          "NVDA"
+          "051910.KS",
+          "011170.KS"
         ],
-        "rationale": "AI 메모리 칩 공급망 압박 속 TSMC 미국 공장 확장 등 공급망 재편이 본격화되며 주요 반도체 벨류체인 수급 재편.",
-        "risk": "미국 수출 통제 강도 심화 및 규제 리스크",
+        "rationale": "국내 석유화학 업체들의 자산 매각 및 사업 구조조정이 본격화되면서 중기적 공급망 조정과 체질 개선 단계가 진행되고 있습니다.",
+        "risk": "글로벌 유가 급락으로 인한 정제마진/스프레드 단기 회복",
         "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "지정학적 레짐 변화와 구조적 에너지·방산 안보 확충",
+        "theme": "미·중 기술 패권 분열 및 반도체 공급망 블록화 레짐",
         "sectors": [
-          "Industrials",
-          "Energy"
+          "Semiconductors",
+          "Technology"
         ],
         "tickers": [
-          "RHM",
-          "TTE"
+          "NVDA",
+          "TSM",
+          "ASML"
         ],
-        "rationale": "지정학적 구조 변화와 블록화 심화로 각국 정부의 방산 및 에너지 안보 관련 자립화 구조적 투자 장기화.",
-        "risk": "글로벌 군비 축소 협정 타결 및 대체 에너지 전환 속도 상쇄",
+        "rationale": "미국의 대중 기술 규제, EU의 자국 제조업 보호 조치, 데이터 주권 분쟁이 장기화되며 글로벌 기술 공급망의 이중화 및 블록화 레짐 전환이 가속화되고 있습니다.",
+        "risk": "미·중 지정학적 갈등 완화 및 글로벌 무역 규제 전면 해제",
         "conviction": "high"
       }
     ]

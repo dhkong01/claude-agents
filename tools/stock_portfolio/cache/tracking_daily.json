@@ -3,102 +3,102 @@
   "data": [
     {
       "ticker": "REGN",
-      "current": 1001.37,
-      "donchian_upper": 998.61,
+      "current": 1018.84,
+      "donchian_upper": 1001.37,
       "donchian_lower": 920.69,
       "signal": "BREAKOUT",
-      "dist_to_upper_pct": -0.3,
-      "dist_to_lower_pct": 8.1,
-      "channel_width_pct": 8.5
+      "dist_to_upper_pct": -1.7,
+      "dist_to_lower_pct": 9.6,
+      "channel_width_pct": 8.8
+    },
+    {
+      "ticker": "AMGN",
+      "current": 485.35,
+      "donchian_upper": 482.4,
+      "donchian_lower": 435.64,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -0.6,
+      "dist_to_lower_pct": 10.2,
+      "channel_width_pct": 10.7
     },
     {
       "ticker": "PANW",
-      "current": 461.91,
-      "donchian_upper": 404.58,
-      "donchian_lower": 339.92,
+      "current": 466.61,
+      "donchian_upper": 461.91,
+      "donchian_lower": 343.32,
       "signal": "BREAKOUT",
-      "dist_to_upper_pct": -12.4,
+      "dist_to_upper_pct": -1.0,
       "dist_to_lower_pct": 26.4,
-      "channel_width_pct": 19.0
+      "channel_width_pct": 34.5
     },
     {
-      "ticker": "CRWD",
-      "current": 271.62,
-      "donchian_upper": 243.46,
-      "donchian_lower": 208.97,
+      "ticker": "ROP",
+      "current": 492.57,
+      "donchian_upper": 490.96,
+      "donchian_lower": 458.13,
       "signal": "BREAKOUT",
-      "dist_to_upper_pct": -10.4,
-      "dist_to_lower_pct": 23.1,
-      "channel_width_pct": 16.5
+      "dist_to_upper_pct": -0.3,
+      "dist_to_lower_pct": 7.0,
+      "channel_width_pct": 7.2
     },
     {
       "ticker": "FTNT",
-      "current": 164.58,
-      "donchian_upper": 147.84,
+      "current": 178.25,
+      "donchian_upper": 164.58,
       "donchian_lower": 124.56,
       "signal": "BREAKOUT",
-      "dist_to_upper_pct": -10.2,
-      "dist_to_lower_pct": 24.3,
-      "channel_width_pct": 18.7
-    },
-    {
-      "ticker": "CSX",
-      "current": 52.68,
-      "donchian_upper": 52.58,
-      "donchian_lower": 48.97,
-      "signal": "BREAKOUT",
-      "dist_to_upper_pct": -0.2,
-      "dist_to_lower_pct": 7.0,
-      "channel_width_pct": 7.4
+      "dist_to_upper_pct": -7.7,
+      "dist_to_lower_pct": 30.1,
+      "channel_width_pct": 32.1
     },
     {
       "ticker": "ZS",
-      "current": 302.75,
-      "donchian_upper": 264.94,
+      "current": 296.94,
+      "donchian_upper": 302.75,
       "donchian_lower": 194.82,
-      "signal": "BREAKOUT",
-      "dist_to_upper_pct": -12.5,
-      "dist_to_lower_pct": 35.6,
-      "channel_width_pct": 36.0
+      "signal": "HOLD",
+      "dist_to_upper_pct": 2.0,
+      "dist_to_lower_pct": 34.4,
+      "channel_width_pct": 55.4
+    },
+    {
+      "ticker": "CRWD",
+      "current": 267.31,
+      "donchian_upper": 271.62,
+      "donchian_lower": 208.97,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 1.6,
+      "dist_to_lower_pct": 21.8,
+      "channel_width_pct": 30.0
     },
     {
       "ticker": "AMD",
-      "current": 490.43,
+      "current": 451.14,
       "donchian_upper": 585.3,
       "donchian_lower": 406.03,
       "signal": "HOLD",
-      "dist_to_upper_pct": 19.3,
-      "dist_to_lower_pct": 17.2,
+      "dist_to_upper_pct": 29.7,
+      "dist_to_lower_pct": 10.0,
       "channel_width_pct": 44.2
     },
     {
       "ticker": "MU",
-      "current": 761.1,
+      "current": 727.08,
       "donchian_upper": 811.3,
       "donchian_lower": 594.51,
       "signal": "HOLD",
-      "dist_to_upper_pct": 6.6,
-      "dist_to_lower_pct": 21.9,
+      "dist_to_upper_pct": 11.6,
+      "dist_to_lower_pct": 18.2,
       "channel_width_pct": 36.5
     },
     {
       "ticker": "INSM",
       "current": 170.5,
       "donchian_upper": 170.89,
-      "donchian_lower": 119.8,
+      "donchian_lower": 141.33,
       "signal": "HOLD",
       "dist_to_upper_pct": 0.2,
-      "dist_to_lower_pct": 29.7,
-      "channel_width_pct": 42.6
-    },
-    {
-      "ticker": "TXN",
-      "current": 294.63,
-      "donchian_upper": 312.48,
-      "donchian_lower": 258.44,
-      "signal": "HOLD",
-      "dist_to_upper_pct": 6.1,
-      "dist_to_lower_pct": 12.3,
+      "dist_to_lower_pct": 17.1,
       "channel_width_pct": 20.9
     }
   ]

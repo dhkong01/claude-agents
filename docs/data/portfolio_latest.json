@@ -7,48 +7,48 @@
       "ticker": "VKTX",
       "shares": 350,
       "avg_cost": 33.48,
-      "price": 34.49,
-      "value": 12071.5,
+      "price": 34.42,
+      "value": 12047.0,
       "cost": 11718.0
     },
     {
       "ticker": "MRVL",
       "shares": 120,
       "avg_cost": 236.6,
-      "price": 161.45,
-      "value": 19374.0,
+      "price": 151.91,
+      "value": 18229.2,
       "cost": 28392.0
     },
     {
       "ticker": "CRDO",
       "shares": 100,
       "avg_cost": 250,
-      "price": 113.55,
-      "value": 11355.0,
+      "price": 102.25,
+      "value": 10225.0,
       "cost": 25000
     },
     {
       "ticker": "NBIS",
       "shares": 100,
       "avg_cost": 225.85,
-      "price": 114.85,
-      "value": 11485.0,
+      "price": 101.65,
+      "value": 10165.0,
       "cost": 22585.0
     },
     {
       "ticker": "RDDT",
       "shares": 50,
       "avg_cost": 200,
-      "price": 97.57,
-      "value": 4878.5,
+      "price": 97.39,
+      "value": 4869.5,
       "cost": 10000
     },
     {
       "ticker": "VRT",
       "shares": 50,
       "avg_cost": 300,
-      "price": 205.54,
-      "value": 10277.0,
+      "price": 191.54,
+      "value": 9577.0,
       "cost": 15000
     }
   ]

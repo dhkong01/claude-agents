@@ -1,74 +1,122 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "region": "ASIA",
   "countries": {
     "KR": {
       "headlines": [
         {
-          "title": "\"단돈 3000원에 이런 걸\"…연말에 인기 폭발하는 다이소 제품",
+          "title": "'10억 부자' 54.5만 명…사상 첫 50만·인구 1% 돌파",
           "summary": "",
-          "link": "https://www.hankyung.com/article/2026120511707",
+          "link": "https://www.hankyung.com/article/202612061869i",
           "source": "한국경제"
         },
         {
-          "title": "“꼬박꼬박 떼갔는데 연금 한 푼도 못 받나”…국민연금 가입자들 ‘날벼락’ 왜?",
-          "summary": "사업주 체납에 13만명 국민연금 수급권 위협 맞벌이 부부도 배우자 사망하면 연금액 깎여 초고령사회 진입…연금 수급권 보호 목소리매달 월급에서 국민연금 보험료를 꼬박꼬박 떼고도 회사..",
-          "link": "https://www.mk.co.kr/news/society/12226771",
+          "title": "“주식으로 돈 좀 벌었어요”…금융자산 10억 넘는 부자, 작년 7만명 늘어",
+          "summary": "지난해 증시 상승에 힘입어 국내에서 금융자산을 10억원 이상 보유한 부자가 1년 새 약 7만명 늘어 처음으로 50만명을 넘어선 것으로 추정됐다. 이들이 보유한 금융자산은 전체 가계..",
+          "link": "https://www.mk.co.kr/news/stock/12227014",
           "source": "매일경제"
         },
         {
-          "title": "\"골프장 갈 때마다 15만원씩 냈는데\"…캐디피 시장 '술렁' [프라이스&]",
+          "title": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612023066i",
+          "link": "https://www.hankyung.com/article/202612061794i",
           "source": "한국경제"
         },
         {
-          "title": "[속보] OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
-          "summary": "경제협력개발기구(OECD)가 올해와 내년 한국 경제 성장률 전망치를 각각 3.8%와 3.1%로 상향 조정했다. 반도체 호황으로 수출과 투자가 늘어나는 가운데 소비 회복이 본격화하면..",
-          "link": "https://www.mk.co.kr/news/economy/12226491",
+          "title": "부실채권 팔수록 손해…4대 은행 매각 순손실 1년새 두 배로",
+          "summary": "연체율 관리 위해 정리 나섰지만 경기악화에 매각 손실 부담 커져국내 4대 시중은행이 올해 대출채권(부실채권)을 팔면서 입은 순손실이 1년 새 두 배 넘게 불어난 것으로 나타났다. ..",
+          "link": "https://www.mk.co.kr/news/economy/12227001",
           "source": "매일경제"
         },
         {
-          "title": "머스크·젠슨 황 '우주 야심'에…한국이 내밀 '비장의 카드' [강경주의 테크X]",
+          "title": "\"테슬라보다 더 싸게\"…중국산 반값 로보택시의 역습 [최수진의 모빌리티톡]",
           "summary": "",
-          "link": "https://www.hankyung.com/article/2026120495856",
+          "link": "https://www.hankyung.com/article/202612040359g",
           "source": "한국경제"
         },
         {
-          "title": "\"내년 韓 경제성장률 3.1%\"… OECD,전망치 0.5%P 상향",
-          "summary": "경제협력개발기구(OECD)가 한국 경제가 올해에 이어 내년에도 3%대 성장할 것이라는 전망을 내놨다. 반도체 호황으로 올해 수출이 호조를 보인 데 이어 내년엔 소비 회복도 이뤄질 ..",
-          "link": "https://www.mk.co.kr/news/economy/12226479",
+          "title": "대기업·금융기관 뭉칫돈 유입…5대 은행 정기예금 7조원 늘어",
+          "summary": "개인보다 기업·금융기관 자금 유입 주도 반도체 대기업 예치 효과는 은행별로 엇갈려 연말 만기 집중에 은행권 유동성 관리도 영향지난달 5대 은행의 정기예금이 한 달 새 7조원 넘게 ..",
+          "link": "https://www.mk.co.kr/news/economy/12227000",
           "source": "매일경제"
         },
         {
-          "title": "\"못생기면 어때요\"…고물가에 인기 폭발한 '1만원 삼겹살'",
+          "title": "23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상",
           "summary": "",
-          "link": "https://www.hankyung.com/article/2026120511077",
+          "link": "https://www.hankyung.com/article/202612061819g",
           "source": "한국경제"
         },
         {
-          "title": "GTX 6개 노선 구축·지하철 연장 … 수도권 30분 출퇴근권 넓어진다",
-          "summary": "정부가 수도권광역급행철도(GTX) 6개 노선 구축과 함께 서울 지하철의 외곽 연장을 추진한다. 경기 남양주·하남·김포 등 신도시에서 서울 도심으로 이동하는 시간이 대폭 줄어들어 수..",
-          "link": "https://www.mk.co.kr/news/economy/12226450",
+          "title": "“돈 다 줬는데 돌려주질 않는다뇨”…‘손해 막심’ 계약보험, 행사 취소전용 있었다",
+          "summary": "관객 안전사고 대비 배상책임보험 출연진·스태프 부상 대비 상해보험 대관 조건으로 보험 가입 요구하기도본격적인 연말 공연 시즌을 맞아 콘서트 등 각종 공연이 잇따라 열리고 있다. 수..",
+          "link": "https://www.mk.co.kr/news/economy/12226998",
           "source": "매일경제"
         },
         {
-          "title": "모자 쓰고 20분 만에 '이럴 줄은'…中서 나온 놀라운 연구 결과 [차이나 워치]",
+          "title": "“대출부터 갚지 마세요”…월세 300만원 받는 부부의 재테크",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612038417i",
+          "link": "https://www.hankyung.com/article/202612049579i",
           "source": "한국경제"
         },
         {
-          "title": "[단독] 벼랑 몰린 석화산단 … 위기특별지역 추진",
-          "summary": "정부가 국내 3대 석유화학산업단지가 있는 전남광주 여수시와 충남 서산시, 울산 남구를 산업위기대응특별지역으로 지정하는 방안을 추진한다. 석유화학 산업 구조조정이 본격화하면서 설비 ..",
-          "link": "https://www.mk.co.kr/news/economy/12226449",
+          "title": "“월 130만원 번다더니, 순자산은 1억5천만원?”…‘모은 돈’ 따라 달라졌다",
+          "summary": "고소득·소득순위 상관관계 달라 소득 하위 20% 가구 10곳중 1곳 빚 제외해도 전체가구 상위 40% 은퇴 전 경제활동 자산 축적때문지난해 소득이 하위 20%에 속한 가구 10곳 ..",
+          "link": "https://www.mk.co.kr/news/economy/12226989",
           "source": "매일경제"
         }
       ],
-      "summary": "OECD가 반도체 호황을 반영해 한국의 올해 성장률 전망을 3.8%로 상향 조정한 가운데, 석유화학 산업 구조조정 본격화로 여수·서산·울산이 산업위기대응특별지역 지정 추진에 나섰습니다."
+      "summary": "자산가 50만 명 돌파와 은행권 부실채권 증가 속에서 기업 자금 유입이 엇갈리는 유동성 흐름을 보이고 있습니다."
     },
     "JP": {
       "headlines": [
+        {
+          "title": "Bean-to-bar chocolate booms in New Zealand",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/food-beverage/bean-to-bar-chocolate-booms-in-new-zealand",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
+          "summary": "",
+          "link": "https://asia.nikkei.com/opinion/nintendo-and-other-japanese-game-makers-have-a-way-to-go-to-beat-gta-vi",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Japanese sake brewer Dassai targets US heartland with production boost",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Japan's Watami bets on Subway expansion in pivot away from pubs",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/food-beverage/japan-s-watami-bets-on-subway-expansion-in-pivot-away-from-pubs",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Mitsubishi, Sega and Tomy to launch US capsule toy business",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/media-entertainment/mitsubishi-sega-and-tomy-to-launch-us-capsule-toy-business",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
+          "summary": "",
+          "link": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "South Korea's public-private push brings 'resting' youth back to work",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work",
+          "source": "Nikkei Asia"
+        },
         {
           "title": "Kobe passes vacancy tax on condos, marking Japan's first such law",
           "summary": "",
@@ -80,60 +128,24 @@
           "summary": "",
           "link": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom",
           "source": "Nikkei Asia"
-        },
-        {
-          "title": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Nvidia probes Taiwan shipments, delays earnings filing",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "China AI companies scramble for domestic chips as US clamps down",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Ask the chatbot: How AI is taking over China's education",
-          "summary": "",
-          "link": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Japan plans homegrown atomic-clock network for economic security",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Osaka Expo failed to save records on building cost hikes: audit",
-          "summary": "",
-          "link": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit",
-          "source": "Nikkei Asia"
         }
       ],
-      "summary": "신칸센을 활용한 신선식품 물류 고속화가 주목받는 한편, 고베시가 일본 최초로 콘도미니엄 공실세 도입을 결정하며 부동산 시장 규제 강화의 신호탄을 쏘아 올렸습니다."
+      "summary": "고베시의 빈집세 도입과 내수 기업의 업종 전환 가속화 등 자국 내 구조적 변화 대응에 집중하고 있습니다."
     },
     "TW": {
       "headlines": [
+        {
+          "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmdLbXV2cjF6WGZndTN4Qzg2RjhZQmNXcE5kQ3NDVmpRbl8tclJHeFFpcjBVd29GLW4wX1lOa1E2bkhKYmxaMzExSTQtS2N2Q3F1a0JwX0VhemJ5NWFYNVRjWFRwS0ZIT1NKdGdGcUdEZzFPblFPckdUVVpzam5WNnRtS1VXN0xGQjdMdkNEMzVqUS1GbXp6UV84SThfeG9j?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "TSMC says it has not increased investment in Arizona factory",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+          "source": "Google News"
+        },
         {
           "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
           "summary": "",
@@ -141,51 +153,39 @@
           "source": "Google News"
         },
         {
-          "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+          "title": "TSMC reiterates US$265 billion investment in US",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHBRQXVCT1Y4WldpWnZjamhndEhhVHZOSTJGZWUzX2h3bDVwUWFPQ1ZlUHFEbDRBTS1xcm50SXBWQ3UxR2ZJU1oxY2xlU242blA4OVFzU25BVTFDekJyQ19lUVNLbkJUOVJ5MVk1YXNDT2R0a3d2clllREhpeXdsdjl2MGQ3MGVnaXF2ak0zM3NFbUVSY3VJQ2dDcUx3NDBSMW0tck1UaXJHN3JlM09aV0x3?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFTXRaaGdUemVVdENHZzhSV3BEMEdEVWYxZWVqbHlWQ1RkM0RKR3lZaUxvcElIM0IwdGJGdFdPbFNTNUxPOTdLYkNNSEhtZUYyaEdsZ013Z3E0SkRrUnZWU0s0eE1vMXdYN3drNU1TdWczMmhSUVVzQw?oc=5",
           "source": "Google News"
         },
         {
-          "title": "Taiwan Semiconductor Manufacturing company's latest expansion",
+          "title": "'More than a groundbreaking.' 5 takeaways from Trump's visit to TSMC",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY1dpYThtdlZNTXQ1c3lEZlpEV0k3ekY5d2hFUEswd0xXeXZIUVE1LWdmYVZ6Y0g0d09XREVsc1lxb3JwOVNUODlwalRxckNuekthU3dMWmoxUFVvWVJZcjdYUzN5VWpIUExnMTV5eEJXLUZNVWtHNzRERXdCTWtKRGdLTnAycnhBeGI5SXl0QnlJM1RBU2pOazNpcWlTMnFpVGJ0NmFGTG5TYW1rcWkxaWx0a1o3V0dkWmQwckFIbmczUHZXOWxVSmZsdF9CZTVo?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUGNnankyaHdrSmZCVmhDa1lzTjVmQThvcUJRZ0ZLVVRGcUZuOXE3RHpMR3FWNHo0MjU0dFpkMjNtV3Q2TXladThvSndfX2xwS2ZmZTMxUldwbWpzUUdLLVc4bmI5dm9SQVBsVGUwMVFZQW85VjZnUkFOM3FJT0VFY1VlOWc?oc=5",
           "source": "Google News"
         },
         {
-          "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+          "title": "TSMC clarifies U.S. investment remains at US$265 billion",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16QXlVR3VqSXU0aEpxVU4wdFdEc2NJYXhCMzFHUGJJbzg1cnVSRzUzUE5PZEw3SUdMX29aRDFsNEI0VnlhOG00V1h6TjhEOUwwSXB1SFVEVQ?oc=5",
           "source": "Google News"
         },
         {
-          "title": "Congressman Hamadeh Welcomes TSMC’s Historic Additional $100 Billion Investment in American Manufacturing",
+          "title": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy.",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uZXNRMU9GOUR0Zko1M2xpd3d3aVk4aTlHelN5TG5rZnA2REtPNGU0ZVZubE9BN09EYlE4RVY2cEdRdVA4LVBGWDVVQXptWXFmLUdKbnk5Q3Z6ZTFOYTFSLUpMTTJBVWRSdFpRWWdVR0RkZHFj?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzVFN1REZUpvR1lKY1ZVc0s0Ukw4Wk1Mc3AzemVmUE1rT3lNWGFYZ3gwWW42VXhWQ3RzSWp6VUswUnJuVm13b1hHdnk2a0dTTTdaQ18yNDI1YkF5clFxczNHdGRPY0s2TG5lX05MN2hHNHpxZnZ3Q0lSQW4yblgyWWxEY3FVU0NPTi0zMHRld3BwUW1YcUtUMFMyTW5UMmdENGVnczdpUFRLczQ?oc=5",
           "source": "Google News"
         },
         {
-          "title": "TSMC says it has not increased investment in Arizona factory",
+          "title": "TSMC pledges another $100 billion for Arizona as Trump touts a historic U.S. chipmaking investment",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tY1BtWVd5VllGOUxudnRLd2pmWVp2aEMwYkowSmQ5SUVMMmNTMXM1TEEwSkxoaTgxd2RpTzk1OUxSaGpaTkNBZGJDNXAxcjhMOVRCRG1HTjZHTE8tVDFYYUdVSEMyRDItRnA4ZDdzSVRFSmgwZnRyeA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96ZkxzUzlQZXJyYXZsd3ozdlZKZzUzUjE0UnNuREhMZngxYnVTMG5kbHRnSXFmX3E3UlF4QVBZU25iQlZ0U01UR0h6d2VZUDF4Y2o0dlJlZ000elhQXzFWTVJkQzExOHpRdFNBYWlBRC0yYUtOdERuallnckdLQQ?oc=5",
           "source": "Google News"
         },
         {
-          "title": "Trump says TSMC investment shrank under Biden. It actually grew",
+          "title": "TSMC Arizona Expansion Puts Taiwan Visa Pipeline in Focus",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WLVVPTkVUT3dMY1JhQ2NrV28xN3o0T01aUkkxMGhZbThVVHBXR0pqcDBqdFQ2OHptWFdudGFiTW1TUk1EVWktZkdiaUpUeWdCUWE3MFpVQWg5S3k2bTNwMzdQTWRnMEZ0TjNPZjBpTFZFaWpYU2NwaHBiLUlqLTA?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUdIBgwFBVV95cUxOeFV3dmNqckxoQXRDdGlaTnJkNXlQeUFuZzFHZEl5U254UzBqR3YyYURZMWZjdUx1VnRwUE9iSTk1ZWhOQ2pybmNOb3JtempJcjdKTkR3a2Rkb0t3LU1pb3FaNHBrVU56QldHWm1QXzVaQ09ZUzNiNjRGZTc0X2J6VVV1Zw?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "Trump celebrates expansion of Phoenix semiconductor manufacturing company",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHNhRDJETTVMNXp0aVdPS0phSk12eHBBY282aW11SFJoZEREdEVlTnZSM3VBOC1KREwxMXc0ZXFHamhBU3RWem1qSndBOFhycUVSUjNQTkhFRDBQdG1wdUJrajJWVVBpLU9jWEtfU1BHZE1CaGUwQ0hMWGYwUW1QTGxtdUozeTIxdmx0X0dXTEVScHl4WW1jd3BDcm92QUZpZDRMVDA1VWQ0VE11M3JYeDJpMWZOZmR4?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QWG14c3lSc1BMa2tmNVdoaDlyZHFIZFo1UEdzOWNxbEljLTZWSFZLZjZYWnYzTVlsVHdScFd1dkJoS3hBdloxVVNnaFE1VXF1SkdRQjhicURzb1pIMzR3dE93b3lsRUNlMEp5N2pDaGdMUQ?oc=5",
           "source": "Google News"
         },
         {
@@ -195,10 +195,28 @@
           "source": "Google News"
         }
       ],
-      "summary": "트럼프 당선인의 지지 속에 TSMC가 애리조나 공장에 1,000억 달러 규모의 추가 투자를 단행하며 대미 확장 가속화에 나섰으나, 관련 보도로 인해 증시에서는 차익실현 매물이 출회됐습니다."
+      "summary": "트럼프 당선인의 애리조나 공장 방문과 대규모 투자 재확인 속에서 TSMC의 글로벌 반도체 독점력이 다시 부각되었습니다."
     },
     "CN": {
       "headlines": [
+        {
+          "title": "Amid live music, talk show boom in China, shopping centres attempt to cash in",
+          "summary": "China’s real estate industry has received an unexpected boost from entertainment businesses like talk shows and pop concerts, with some operators chasing venues in prime locations to meet consumers’ rising demand for personal enrichment and culture. Performances by artists emerged as a key driver fo",
+          "link": "https://www.scmp.com/business/china-business/article/3376839/amid-live-music-talk-show-boom-china-shopping-centres-attempt-cash",
+          "source": "SCMP Business"
+        },
+        {
+          "title": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
+          "summary": "Europe’s looming battery passport mandate could expose Chinese battery makers to data security risks and higher compliance costs, analysts say, adding pressure on an industry already grappling with overcapacity concerns. From February 18 next year, every individual battery in electric vehicles (EVs)",
+          "link": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+          "source": "SCMP Business"
+        },
+        {
+          "title": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
+          "summary": "Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sector’s biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets. Industry executives have rushed to allay investor concerns that recent artificial intelligence adva",
+          "link": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
+          "source": "SCMP Business"
+        },
         {
           "title": "Retirement anxiety: China’s challenge grows as workers fear pensions won’t meet needs",
           "summary": "For Wang Xiaowu, a 60-year-old former property company manager in the central Chinese province of Anhui, retirement has brought more time to enjoy life – but also a lower-than-expected pension that has raised concerns about the future. Wang receives just over 4,600 yuan (US$690) a month, below the r",
@@ -240,39 +258,20 @@
           "summary": "Chinese EV battery maker Eve Energy has vowed to defend itself against a patent infringement claim from a Panasonic subsidiary – the second such allegation it has faced in the US this year – as competition with Japanese and South Korean rivals intensifies. Panasonic Energy, the battery arm of Japan’",
           "link": "https://www.scmp.com/business/china-evs/article/3376850/chinese-ev-battery-maker-eve-energy-fight-panasonic-units-us-patent-claim",
           "source": "SCMP Business"
-        },
-        {
-          "title": "Bitcoin’s 11% plunge, Warren Buffett’s legacy: 5 figures investors are watching this week",
-          "summary": "After fears of an AI valuation bubble rattled global capital markets in November, this week warnings over AI disruptions to cybersecurity sent bitcoin and other cryptocurrencies tumbling. Here are five figures that captured market attention this week: Bitcoin plunges 11 per cent The cryptocurrency s",
-          "link": "https://www.scmp.com/business/banking-finance/article/3376813/bitcoins-11-plunge-warren-buffetts-legacy-5-figures-investors-are-watching-week",
-          "source": "SCMP Business"
-        },
-        {
-          "title": "Post-quantum stocks soar in Hong Kong, mainland after security concerns spark bitcoin rout",
-          "summary": "Chinese stocks tied to post-quantum cryptography jumped in Hong Kong and mainland trading after a security concern-driven rout in bitcoin fuelled enthusiasm for the technology that can safeguard cryptocurrency. Shares of GoFintech Quantum Innovation surged by as much as 40 per cent in Hong Kong this",
-          "link": "https://www.scmp.com/business/china-business/article/3376820/post-quantum-stocks-soar-hong-kong-mainland-after-security-concerns-spark-bitcoin-rout",
-          "source": "SCMP Business"
-        },
-        {
-          "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
-          "summary": "An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces mounting scrutiny over its business dealings involving China. The three-page",
-          "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
-          "source": "SCMP Business"
         }
       ],
-      "summary": "중국 상하이 법원이 데이터 주권을 내세워 미국 중재 판정을 최초로 기각하며 크로스보더 기술 분쟁의 새로운 선례를 남겼고, 고령화에 따른 은퇴 연금 불안감이 커지고 있습니다."
+      "summary": "유럽 배터리 규제와 데이터 주권 판결 등 기술·무역 마찰 속에서 전통 부동산을 대체할 문화·엔터테인먼트 상업화가 시도되고 있습니다."
     }
   },
-  "trend_headline": "미국 대선발 공급망 재편과 TSMC 대규모 대미 투자 가속화",
-  "summary": "아시아 시장은 트럼프의 미국 내 반도체 투자 압박과 이에 대응하는 TSMC의 대규모 투자 확대가 핵심 화두로 부상했습니다. 동시에 한국은 OECD 성장률 상향 조정과 석유화학 위기 대응이 엇갈렸으며, 중화권에서는 미·중 기술 패권 갈등과 데이터 주권 이슈가 시장의 긴장감을 높이고 있습니다.",
+  "trend_headline": "글로벌 공급망 재편 속 첨단산업과 규제의 충돌",
+  "summary": "미국의 대만 반도체 압박과 유럽의 배터리 규제 강화 등 글로벌 공급망 재편 압력이 거세지는 가운데, 각국은 첨단산업 경쟁력 유지와 리스크 관리 사이의 균형점을 모색하고 있습니다.",
   "cross_country_themes": [
-    "반도체 공급망 재편",
-    "미·중 기술 및 무역 마찰",
-    "고령화 및 연금·복지 리스크"
+    "반도체 및 배터리 공급망 재편",
+    "미·중 기술 및 데이터 규제 마찰"
   ],
   "sector_hints": [
     "Semiconductors",
-    "Petrochemicals",
-    "EV Batteries"
+    "EV Batteries",
+    "Real Estate"
   ]
 }

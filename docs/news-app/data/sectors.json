@@ -1,72 +1,52 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sectors": [
-    {
-      "name": "Semiconductors",
-      "direction": "negative",
-      "score": -6.5,
-      "rationale": "미국 엔비디아의 분기 보고서 제출 연기 및 악재, 유럽 ASML의 대중 규제(MATCH Act) 여파 등 악재가 겹치며 글로벌 반도체 투심이 악화되었습니다.",
-      "related_tickers": [
-        "NVDA",
-        "TSM",
-        "ASML"
-      ],
-      "source_regions": [
-        "US",
-        "ASIA",
-        "EU"
-      ]
-    },
     {
       "name": "Technology",
       "direction": "negative",
-      "score": -6.0,
-      "rationale": "OpenAI 실적 우려로 인한 AI 생태계 불확실성 증대와 미·중 기술 패권 갈등 및 데이터 주권 분쟁으로 빅테크 전반에 하방 압력이 가해졌습니다.",
+      "score": -5.0,
+      "rationale": "엔비디아 청문회 및 소송 리스크, 비트코인 급락으로 인한 테크 전반의 투자심리 위축이 우세합니다. 다만 FBI의 AI 해킹 경고로 사이버보안 분야에 한정적인 매수세가 유입되었습니다.",
       "related_tickers": [
-        "MSFT",
-        "AAPL",
-        "NVDA"
+        "NVDA",
+        "S"
       ],
       "source_regions": [
-        "US",
-        "ASIA",
+        "US"
+      ]
+    },
+    {
+      "name": "Energy",
+      "direction": "negative",
+      "score": -5.5,
+      "rationale": "유럽 내 빅오일 기업에 대한 탄소 저장 의무화 논의 등 친환경 규제 강화가 직접적인 비용 부담 및 규제 리스크로 작용하고 있습니다.",
+      "related_tickers": [
+        "SHEL",
+        "TTE"
+      ],
+      "source_regions": [
         "EU"
       ]
     },
     {
       "name": "Financials",
-      "direction": "positive",
-      "score": 5.0,
-      "rationale": "이탈리아 은행권 M&A 승인 등 유럽 금융 시장 내 구조재편 및 재무 모멘텀 호재가 반영되었습니다.",
-      "related_tickers": [
-        "UCG",
-        "ISP"
-      ],
-      "source_regions": [
-        "EU"
-      ]
-    },
-    {
-      "name": "Materials",
       "direction": "negative",
-      "score": -5.5,
-      "rationale": "한국 석유화학 산업의 구조조정 본격화 및 산업위기대응특별지역 지정 추진 등 업황 부진 우려가 지속되고 있습니다.",
+      "score": -3.5,
+      "rationale": "한국 은행권의 부실채권(NPL) 증가 우려와 함께 ECB 총재의 WEF 수장 이동 가능성에 따른 유럽 통화정책 리더십 불확실성이 가중되고 있습니다.",
       "related_tickers": [
-        "051910.KS",
-        "011170.KS"
+        "KB",
+        "BNP"
       ],
       "source_regions": [
-        "ASIA"
+        "ASIA",
+        "EU"
       ]
     },
     {
       "name": "Real Estate",
       "direction": "negative",
       "score": -4.0,
-      "rationale": "일본 고베시의 콘도미니엄 공실세 도입 등 지방자치단체의 규제 강화가 부동산 투자 심리에 부정적 영향을 미쳤습니다.",
-      "related_tickers": [
-        "8801.T"
-      ],
+      "rationale": "일본 고베시의 빈집세 도입과 중국의 전통 부동산 약세 및 문화/엔터 상업화 대체 시도 등 아시아 지역 내 구조적 조정 여파가 지속되고 있습니다.",
+      "related_tickers": [],
       "source_regions": [
         "ASIA"
       ]
@@ -75,7 +55,7 @@
   "conflicting_signals": [
     {
       "sector": "Semiconductors",
-      "note": "한국은 반도체 수출 호조로 OECD 성장률 전망이 상향 조정(긍정적)된 반면, 미국(엔비디아 악재)과 유럽(대중 규제 및 ASML 타격)은 부정적 신호가 우세함"
+      "note": "미국(엔비디아 소송 리스크 및 청문회 조정을 받음)과 유럽(미국의 반도체 수출 통제 압박)에서는 부정적 신호가 강한 반면, 대만 등 아시아에서는 TSMC의 애리조나 공장 투자 재확인 및 독점력 부각으로 긍정적 신호가 대립하고 있습니다."
     }
   ]
 }

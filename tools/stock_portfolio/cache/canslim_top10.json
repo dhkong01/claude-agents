@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "analyzed": 139,
   "top10": [
     {
@@ -16,8 +16,8 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 379228127232,
-      "price": 461.91,
+      "market_cap": 383086788608,
+      "price": 466.61,
       "rs_rating": 99.0
     },
     {
@@ -34,12 +34,12 @@
       },
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "market_cap": 103589576704,
-      "price": 1001.37,
+      "market_cap": 105396813824,
+      "price": 1018.84,
       "rs_rating": 94.9
     },
     {
-      "ticker": "ANET",
+      "ticker": "FTNT",
       "canslim_score": 61,
       "scores": {
         "C": 10,
@@ -51,27 +51,9 @@
         "M": 7
       },
       "sector": "Technology",
-      "industry": "Computer Hardware",
-      "market_cap": 254133370880,
-      "price": 201.15,
-      "rs_rating": 92.1
-    },
-    {
-      "ticker": "AMD",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 1,
-        "S": 10,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "market_cap": 811693834240,
-      "price": 490.43,
+      "industry": "Software - Infrastructure",
+      "market_cap": 130962014208,
+      "price": 178.25,
       "rs_rating": 96.9
     },
     {
@@ -88,63 +70,9 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 863798427648,
-      "price": 761.1,
+      "market_cap": 825188024320,
+      "price": 727.08,
       "rs_rating": 96.2
-    },
-    {
-      "ticker": "FTNT",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 4,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "market_cap": 120918532096,
-      "price": 164.58,
-      "rs_rating": 95.6
-    },
-    {
-      "ticker": "TXN",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 4,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "market_cap": 269224148992,
-      "price": 294.63,
-      "rs_rating": 93.5
-    },
-    {
-      "ticker": "SNDK",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 1,
-        "S": 10,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "market_cap": 115106406400,
-      "price": 101.12,
-      "rs_rating": 92.8
     },
     {
       "ticker": "AMGN",
@@ -160,27 +88,99 @@
       },
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "market_cap": 258296053760,
-      "price": 477.52,
-      "rs_rating": 90.8
+      "market_cap": 262531399680,
+      "price": 485.35,
+      "rs_rating": 94.2
     },
     {
-      "ticker": "MPWR",
+      "ticker": "SNDK",
       "canslim_score": 58,
       "scores": {
         "C": 10,
         "A": 10,
-        "N": 4,
-        "S": 7,
+        "N": 1,
+        "S": 10,
         "L": 10,
         "I": 10,
         "M": 7
       },
       "sector": "Technology",
-      "industry": "Semiconductors",
-      "market_cap": 71108132864,
-      "price": 1458.09,
-      "rs_rating": 90.1
+      "industry": "Computer Hardware",
+      "market_cap": 116631740416,
+      "price": 102.46,
+      "rs_rating": 91.4
+    },
+    {
+      "ticker": "ROP",
+      "canslim_score": 58,
+      "scores": {
+        "C": 7,
+        "A": 10,
+        "N": 10,
+        "S": 4,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "market_cap": 48782376960,
+      "price": 492.57,
+      "rs_rating": 90.8
+    },
+    {
+      "ticker": "ABNB",
+      "canslim_score": 58,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 7,
+        "S": 7,
+        "L": 7,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "market_cap": 107688099840,
+      "price": 180.46,
+      "rs_rating": 88.7
+    },
+    {
+      "ticker": "ANET",
+      "canslim_score": 58,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 7,
+        "S": 7,
+        "L": 7,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "market_cap": 247690035200,
+      "price": 196.05,
+      "rs_rating": 87.3
+    },
+    {
+      "ticker": "CSX",
+      "canslim_score": 58,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 10,
+        "S": 4,
+        "L": 7,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Industrials",
+      "industry": "Railroads",
+      "market_cap": 96520331264,
+      "price": 52.36,
+      "rs_rating": 85.2
     }
   ]
 }

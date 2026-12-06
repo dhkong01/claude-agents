@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "quarter": "2026-Q4",
   "q_start": "2026-10-01",
   "sectors": [
@@ -98,49 +98,37 @@
         "ticker": "PANW",
         "rs": 99.0,
         "canslim": 64,
-        "price": 461.91
+        "price": 466.61
       },
       {
-        "ticker": "ANET",
-        "rs": 92.1,
-        "canslim": 61,
-        "price": 201.15
-      },
-      {
-        "ticker": "AMD",
+        "ticker": "FTNT",
         "rs": 96.9,
-        "canslim": 58,
-        "price": 490.43
+        "canslim": 61,
+        "price": 178.25
       },
       {
         "ticker": "MU",
         "rs": 96.2,
         "canslim": 58,
-        "price": 761.1
-      },
-      {
-        "ticker": "FTNT",
-        "rs": 95.6,
-        "canslim": 58,
-        "price": 164.58
-      },
-      {
-        "ticker": "TXN",
-        "rs": 93.5,
-        "canslim": 58,
-        "price": 294.63
+        "price": 727.08
       },
       {
         "ticker": "SNDK",
-        "rs": 92.8,
+        "rs": 91.4,
         "canslim": 58,
-        "price": 101.12
+        "price": 102.46
       },
       {
-        "ticker": "MPWR",
-        "rs": 90.1,
+        "ticker": "ROP",
+        "rs": 90.8,
         "canslim": 58,
-        "price": 1458.09
+        "price": 492.57
+      },
+      {
+        "ticker": "ANET",
+        "rs": 87.3,
+        "canslim": 58,
+        "price": 196.05
       }
     ],
     "Healthcare": [
@@ -148,13 +136,29 @@
         "ticker": "REGN",
         "rs": 94.9,
         "canslim": 64,
-        "price": 1001.37
+        "price": 1018.84
       },
       {
         "ticker": "AMGN",
-        "rs": 90.8,
+        "rs": 94.2,
         "canslim": 58,
-        "price": 477.52
+        "price": 485.35
+      }
+    ],
+    "Consumer Cyclical": [
+      {
+        "ticker": "ABNB",
+        "rs": 88.7,
+        "canslim": 58,
+        "price": 180.46
+      }
+    ],
+    "Industrials": [
+      {
+        "ticker": "CSX",
+        "rs": 85.2,
+        "canslim": 58,
+        "price": 52.36
       }
     ]
   },

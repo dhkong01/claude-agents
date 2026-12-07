@@ -1,52 +1,80 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sectors": [
+    {
+      "name": "Semiconductors",
+      "direction": "negative",
+      "score": -8.0,
+      "rationale": "미국 엔비디아의 회계 불확실성 및 CEO 스캔들 여파와 대만 반도체 공급망 차질 우려로 대만 증시가 5% 급락하는 등 미국과 아시아 양측에서 강한 하방 압력을 받고 있습니다.",
+      "related_tickers": [
+        "NVDA",
+        "TSM"
+      ],
+      "source_regions": [
+        "US",
+        "ASIA"
+      ]
+    },
     {
       "name": "Technology",
       "direction": "negative",
-      "score": -5.0,
-      "rationale": "엔비디아 청문회 및 소송 리스크, 비트코인 급락으로 인한 테크 전반의 투자심리 위축이 우세합니다. 다만 FBI의 AI 해킹 경고로 사이버보안 분야에 한정적인 매수세가 유입되었습니다.",
+      "score": -7.0,
+      "rationale": "AI 및 양자 컴퓨팅 보안 경고와 엔비디아발 파장이 기술주 전반에 악영향을 미치며 비트코인 급락 등 시장 변동성이 크게 확대되었습니다.",
       "related_tickers": [
         "NVDA",
-        "S"
+        "MSFT"
       ],
       "source_regions": [
-        "US"
+        "US",
+        "ASIA"
+      ]
+    },
+    {
+      "name": "Consumer Discretionary",
+      "direction": "positive",
+      "score": 6.0,
+      "rationale": "유럽 메르세데스-벤츠가 노조 합의를 통해 70억 유로 투자 및 공장 폐쇄 철회를 이끌어내고 프랑스·이탈리아의 원산지 표시 강화를 통한 역내 자동차 제조업 보호 기조가 긍정적으로 작용하고 있습니다.",
+      "related_tickers": [
+        "MBG",
+        "STLA"
+      ],
+      "source_regions": [
+        "EUROPE"
       ]
     },
     {
       "name": "Energy",
       "direction": "negative",
-      "score": -5.5,
-      "rationale": "유럽 내 빅오일 기업에 대한 탄소 저장 의무화 논의 등 친환경 규제 강화가 직접적인 비용 부담 및 규제 리스크로 작용하고 있습니다.",
+      "score": -6.5,
+      "rationale": "중동 호르무즈 해협 지정학 위기로 인한 카타르 LNG 프로젝트 지연 및 수십억 달러 손실 발생으로 유럽 에너지 수급과 관련 기업 실적 불확실성이 증대되었습니다.",
       "related_tickers": [
         "SHEL",
         "TTE"
       ],
       "source_regions": [
-        "EU"
+        "EUROPE"
       ]
     },
     {
-      "name": "Financials",
-      "direction": "negative",
-      "score": -3.5,
-      "rationale": "한국 은행권의 부실채권(NPL) 증가 우려와 함께 ECB 총재의 WEF 수장 이동 가능성에 따른 유럽 통화정책 리더십 불확실성이 가중되고 있습니다.",
+      "name": "Consumer Staples",
+      "direction": "positive",
+      "score": 5.0,
+      "rationale": "아시아 인플레이션 압력 속에서 일본 돈키호테 등 저가 식품 유통 채널의 내수 방어 실적 모멘텀이 부각되고 있습니다.",
       "related_tickers": [
-        "KB",
-        "BNP"
+        "7532.T"
       ],
       "source_regions": [
-        "ASIA",
-        "EU"
+        "ASIA"
       ]
     },
     {
       "name": "Real Estate",
-      "direction": "negative",
-      "score": -4.0,
-      "rationale": "일본 고베시의 빈집세 도입과 중국의 전통 부동산 약세 및 문화/엔터 상업화 대체 시도 등 아시아 지역 내 구조적 조정 여파가 지속되고 있습니다.",
-      "related_tickers": [],
+      "direction": "positive",
+      "score": 5.5,
+      "rationale": "일본 미츠비시부동산의 고급 호텔 투자 확대 등 아시아 상업용 부동산 시장 내 실리콘밸리 연계 및 개발 호재가 반영되고 있습니다.",
+      "related_tickers": [
+        "8802.T"
+      ],
       "source_regions": [
         "ASIA"
       ]
@@ -54,8 +82,8 @@
   ],
   "conflicting_signals": [
     {
-      "sector": "Semiconductors",
-      "note": "미국(엔비디아 소송 리스크 및 청문회 조정을 받음)과 유럽(미국의 반도체 수출 통제 압박)에서는 부정적 신호가 강한 반면, 대만 등 아시아에서는 TSMC의 애리조나 공장 투자 재확인 및 독점력 부각으로 긍정적 신호가 대립하고 있습니다."
+      "sector": "Financials",
+      "note": "미국 미 증권거래소의 23시간 거래 시스템 도입이 시장 변동성을 키우고 홍콩 거래소 등 아시아 전통 금융기관에 구조적 경쟁 압박을 가하는 부정적 신호와, 한국의 AI 금융 빅데이터 플랫폼 개방 및 핀테크 성장이라는 긍정적 신호가 교차하고 있습니다."
     }
   ]
 }

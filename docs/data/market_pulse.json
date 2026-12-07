@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "indices": {
     "nasdaq": {
       "price": 24186.78,
@@ -23,37 +23,37 @@
       "region": "US"
     },
     "kospi": {
-      "price": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01,
+      "price": 5291.68,
+      "change": 50.13,
+      "change_pct": 0.96,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 711.39,
-      "change": -44.74,
-      "change_pct": -5.92,
+      "price": 712.81,
+      "change": 1.42,
+      "change_pct": 0.2,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 59944.73,
-      "change": -1665.17,
-      "change_pct": -2.7,
+      "price": 59849.84,
+      "change": -94.89,
+      "change_pct": -0.16,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3618.69,
-      "change": -45.33,
-      "change_pct": -1.24,
+      "price": 3601.98,
+      "change": -16.71,
+      "change_pct": -0.46,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10701.06,
-      "change": -334.14,
-      "change_pct": -3.03,
+      "price": 10644.95,
+      "change": -56.11,
+      "change_pct": -0.52,
       "label": "심천성분",
       "region": "ASIA"
     }
@@ -89,10 +89,10 @@
   "guru_insights": [
     {
       "name": "Warren Buffett",
-      "insight": "오마하에 있는 워런 버핏의 세계 내부를 조명한 기사입니다.",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZkNYd19HOE05U1IyWmp0VEFVdG9lcWZvTGxDSUNMSkowcXlmc1dNRWRxT29JM0JtZzIyUk5JVjNQTHRIU2RHbmh5WGNhTW80RV90bk1pUjBYTjZEcURtWVlobkpxOHpXdWN5NXFrME9LcFhhZHRBRFQyTHFvZGV5ZW1QSTRjVHdNZmVRZGFBYw?oc=5"
+      "insight": "상위 자산 관리사들이 전하는 워런 버핏의 투자 교훈 7가지를 다룬 기사입니다.",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2dEX0ZwcERKbzhDN1RhWVBQZVBzOVVYRXVISF9oVUhobWhfTlFfeDNrbW1xcUZCUTNwakw1RzNrcUhsQVhWdVRCX2FoeWJ1dTdBcUJEcVdYMEYxT2ZqQXR4eXVYQkJwOHp1eG54LTVXdG9PMTN1eklMeXc5U1Bhamd0UkJlQXVwNnZwenlidmVmY3NHdjBnWQ?oc=5"
     }
   ],
-  "guru_date": "2026-12-06"
+  "guru_date": "2026-12-07"
 }

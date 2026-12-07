@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "data": [
     {
       "ticker": "REGN",
@@ -10,6 +10,16 @@
       "dist_to_upper_pct": -1.7,
       "dist_to_lower_pct": 9.6,
       "channel_width_pct": 8.8
+    },
+    {
+      "ticker": "ROP",
+      "current": 492.57,
+      "donchian_upper": 490.96,
+      "donchian_lower": 458.13,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -0.3,
+      "dist_to_lower_pct": 7.0,
+      "channel_width_pct": 7.2
     },
     {
       "ticker": "AMGN",
@@ -30,16 +40,6 @@
       "dist_to_upper_pct": -1.0,
       "dist_to_lower_pct": 26.4,
       "channel_width_pct": 34.5
-    },
-    {
-      "ticker": "ROP",
-      "current": 492.57,
-      "donchian_upper": 490.96,
-      "donchian_lower": 458.13,
-      "signal": "BREAKOUT",
-      "dist_to_upper_pct": -0.3,
-      "dist_to_lower_pct": 7.0,
-      "channel_width_pct": 7.2
     },
     {
       "ticker": "FTNT",
@@ -72,16 +72,6 @@
       "channel_width_pct": 30.0
     },
     {
-      "ticker": "AMD",
-      "current": 451.14,
-      "donchian_upper": 585.3,
-      "donchian_lower": 406.03,
-      "signal": "HOLD",
-      "dist_to_upper_pct": 29.7,
-      "dist_to_lower_pct": 10.0,
-      "channel_width_pct": 44.2
-    },
-    {
       "ticker": "MU",
       "current": 727.08,
       "donchian_upper": 811.3,
@@ -90,6 +80,16 @@
       "dist_to_upper_pct": 11.6,
       "dist_to_lower_pct": 18.2,
       "channel_width_pct": 36.5
+    },
+    {
+      "ticker": "AMD",
+      "current": 451.14,
+      "donchian_upper": 585.3,
+      "donchian_lower": 406.03,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 29.7,
+      "dist_to_lower_pct": 10.0,
+      "channel_width_pct": 44.2
     },
     {
       "ticker": "INSM",

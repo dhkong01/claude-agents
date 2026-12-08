@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "indices": {
     "nasdaq": {
-      "price": 24186.78,
-      "change": -586.24,
-      "change_pct": -2.37,
+      "price": 23826.04,
+      "change": -360.74,
+      "change_pct": -1.49,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 50760.79,
-      "change": -396.08,
-      "change_pct": -0.77,
+      "price": 50420.61,
+      "change": -340.18,
+      "change_pct": -0.67,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7297.07,
-      "change": -108.91,
-      "change_pct": -1.47,
+      "price": 7222.54,
+      "change": -74.53,
+      "change_pct": -1.02,
       "label": "S&P500",
       "region": "US"
     },
     "kospi": {
-      "price": 5291.68,
-      "change": 50.13,
-      "change_pct": 0.96,
+      "price": 5328.41,
+      "change": 104.47,
+      "change_pct": 2.0,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 712.81,
-      "change": 1.42,
-      "change_pct": 0.2,
+      "price": 729.53,
+      "change": 22.26,
+      "change_pct": 3.15,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 59849.84,
-      "change": -94.89,
-      "change_pct": -0.16,
+      "price": 60012.33,
+      "change": 388.97,
+      "change_pct": 0.65,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3601.98,
-      "change": -16.71,
-      "change_pct": -0.46,
+      "price": 3639.59,
+      "change": 38.97,
+      "change_pct": 1.08,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10644.95,
-      "change": -56.11,
-      "change_pct": -0.52,
+      "price": 10768.18,
+      "change": 168.94,
+      "change_pct": 1.59,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
-    "total": 513,
-    "advancers": 285,
-    "decliners": 226,
-    "unchanged": 2,
-    "adv_pct": 55.6,
-    "coverage": 99.2,
-    "as_of": "2026-12-04",
+    "total": 515,
+    "advancers": 141,
+    "decliners": 370,
+    "unchanged": 4,
+    "adv_pct": 27.4,
+    "coverage": 99.6,
+    "as_of": "2026-12-07",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,26 +73,19 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 21.67,
+    "vix": 23.26,
     "volatility": "NORMAL",
-    "fear_greed": 39.8,
+    "fear_greed": 32.0,
     "fear_greed_rating": "fear",
-    "yield2y": 4.86,
-    "yield10y": 5.02,
-    "yield30y": 5.38,
+    "yield2y": 4.79,
+    "yield10y": 5.0,
+    "yield30y": 5.37,
     "rate_env": "HIGH",
     "dollar_trend": "STRENGTHENING",
     "market_trend": "BEAR",
-    "mfi": 29.3,
+    "mfi": 30.3,
     "mfi_signal": "중립"
   },
-  "guru_insights": [
-    {
-      "name": "Warren Buffett",
-      "insight": "상위 자산 관리사들이 전하는 워런 버핏의 투자 교훈 7가지를 다룬 기사입니다.",
-      "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2dEX0ZwcERKbzhDN1RhWVBQZVBzOVVYRXVISF9oVUhobWhfTlFfeDNrbW1xcUZCUTNwakw1RzNrcUhsQVhWdVRCX2FoeWJ1dTdBcUJEcVdYMEYxT2ZqQXR4eXVYQkJwOHp1eG54LTVXdG9PMTN1eklMeXc5U1Bhamd0UkJlQXVwNnZwenlidmVmY3NHdjBnWQ?oc=5"
-    }
-  ],
-  "guru_date": "2026-12-07"
+  "guru_insights": [],
+  "guru_date": "2026-12-08"
 }

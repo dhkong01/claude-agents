@@ -1,89 +1,62 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "sectors": [
     {
-      "name": "Semiconductors",
-      "direction": "negative",
-      "score": -8.0,
-      "rationale": "미국 엔비디아의 회계 불확실성 및 CEO 스캔들 여파와 대만 반도체 공급망 차질 우려로 대만 증시가 5% 급락하는 등 미국과 아시아 양측에서 강한 하방 압력을 받고 있습니다.",
+      "name": "Healthcare",
+      "direction": "positive",
+      "score": 8.0,
+      "rationale": "일라이릴리의 차세대 비만치료제 '레타트루티드'가 성공적인 임상 성과를 거두며 헬스케어 섹터 전반에 강한 상승 모멘텀을 제공했습니다.",
       "related_tickers": [
-        "NVDA",
-        "TSM"
+        "LLY"
       ],
       "source_regions": [
-        "US",
-        "ASIA"
+        "US"
       ]
     },
     {
       "name": "Technology",
       "direction": "negative",
-      "score": -7.0,
-      "rationale": "AI 및 양자 컴퓨팅 보안 경고와 엔비디아발 파장이 기술주 전반에 악영향을 미치며 비트코인 급락 등 시장 변동성이 크게 확대되었습니다.",
+      "score": -5.5,
+      "rationale": "마이크로소프트 등 주요 빅테크 기업의 AI 인프라 투자 수익성에 대한 의구심과 차익실현 매물 출회로 기술주 전반의 투자심리가 위축되었습니다.",
       "related_tickers": [
-        "NVDA",
-        "MSFT"
+        "MSFT",
+        "AAPL",
+        "META"
       ],
       "source_regions": [
-        "US",
-        "ASIA"
+        "US"
       ]
     },
     {
-      "name": "Consumer Discretionary",
+      "name": "Industrials",
       "direction": "positive",
-      "score": 6.0,
-      "rationale": "유럽 메르세데스-벤츠가 노조 합의를 통해 70억 유로 투자 및 공장 폐쇄 철회를 이끌어내고 프랑스·이탈리아의 원산지 표시 강화를 통한 역내 자동차 제조업 보호 기조가 긍정적으로 작용하고 있습니다.",
-      "related_tickers": [
-        "MBG",
-        "STLA"
-      ],
+      "score": 7.0,
+      "rationale": "EU 집행위원회의 대규모 기업 결합 규제 완화 결정으로 유럽 내 전통 제조업 및 인프라 기업들의 M&A 및 글로벌 경쟁력 강화가 기대됩니다.",
+      "related_tickers": [],
       "source_regions": [
-        "EUROPE"
+        "EU"
       ]
     },
     {
-      "name": "Energy",
-      "direction": "negative",
-      "score": -6.5,
-      "rationale": "중동 호르무즈 해협 지정학 위기로 인한 카타르 LNG 프로젝트 지연 및 수십억 달러 손실 발생으로 유럽 에너지 수급과 관련 기업 실적 불확실성이 증대되었습니다.",
-      "related_tickers": [
-        "SHEL",
-        "TTE"
-      ],
-      "source_regions": [
-        "EUROPE"
-      ]
-    },
-    {
-      "name": "Consumer Staples",
+      "name": "Financials",
       "direction": "positive",
-      "score": 5.0,
-      "rationale": "아시아 인플레이션 압력 속에서 일본 돈키호테 등 저가 식품 유통 채널의 내수 방어 실적 모멘텀이 부각되고 있습니다.",
-      "related_tickers": [
-        "7532.T"
-      ],
+      "score": 6.5,
+      "rationale": "유럽의 독점 규제 완화에 따른 M&A 자문 및 투자은행(IB) 활성화 기대감과 아시아 자산 시장으로의 자본 재배치 흐름이 긍정적으로 작용했습니다.",
+      "related_tickers": [],
       "source_regions": [
-        "ASIA"
-      ]
-    },
-    {
-      "name": "Real Estate",
-      "direction": "positive",
-      "score": 5.5,
-      "rationale": "일본 미츠비시부동산의 고급 호텔 투자 확대 등 아시아 상업용 부동산 시장 내 실리콘밸리 연계 및 개발 호재가 반영되고 있습니다.",
-      "related_tickers": [
-        "8802.T"
-      ],
-      "source_regions": [
+        "EU",
         "ASIA"
       ]
     }
   ],
   "conflicting_signals": [
     {
-      "sector": "Financials",
-      "note": "미국 미 증권거래소의 23시간 거래 시스템 도입이 시장 변동성을 키우고 홍콩 거래소 등 아시아 전통 금융기관에 구조적 경쟁 압박을 가하는 부정적 신호와, 한국의 AI 금융 빅데이터 플랫폼 개방 및 핀테크 성장이라는 긍정적 신호가 교차하고 있습니다."
+      "sector": "Semiconductors",
+      "note": "미국(마이크론 하락, AI 투자 의구심)과 대만(TSMC 주가 조정 및 수출 통제 압박)에서는 부정적 신호가 우세한 반면, 한국·일본(반도체 수출 호조) 및 중국(기술 자립 및 신규 반도체주 강세)에서는 긍정적 모멘텀이 상충하고 있습니다."
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "note": "미국 시장에서는 테슬라가 스페이스X와의 합병 협상 결렬 소식으로 하락세를 보인 반면, 유럽 시장에서는 자동차 제조업 규제 완화 기대감으로 긍정적 분위기가 조성되었습니다."
     }
   ]
 }

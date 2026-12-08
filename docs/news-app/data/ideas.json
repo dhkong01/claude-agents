@@ -1,134 +1,130 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "horizons": {
     "1w": [
       {
-        "theme": "엔비디아 악재 및 양자 보안 경고로 인한 반도체·기술주 투심 냉각",
+        "theme": "차세대 비만치료제 임상 성과 모멘텀",
         "sectors": [
-          "Semiconductors",
-          "Technology"
+          "Healthcare"
         ],
         "tickers": [
-          "NVDA",
-          "TSM",
-          "MSFT"
+          "LLY"
         ],
-        "rationale": "엔비디아 회계 불확실성 및 CEO 스캔들, 양자 컴퓨팅 경고 여파로 대만 증시 급락과 비트코인 폭락 등 기술주 전반의 단기 변동성이 극대화됨.",
-        "risk": "엔비디아 측의 적극적 해명 또는 기술적 반발 매수세 유입 가능성",
+        "rationale": "일라이릴리의 차세대 비만치료제 '레타트루티드' 임상 성과 발표로 헬스케어 섹터 전반에 강력한 단기 모멘텀이 형성됨.",
+        "risk": "단기 급등에 따른 차익실현 매물 출회 및 세부 임상 데이터 검증 리스크",
         "conviction": "high"
       },
       {
-        "theme": "중동 호르무즈 해협 위기에 따른 유럽 에너지 기업 실적 충격",
+        "theme": "빅테크 실적 기대감 기반 단기 디커플링",
         "sectors": [
-          "Energy"
+          "Technology"
         ],
         "tickers": [
-          "SHEL",
-          "TTE"
+          "AAPL",
+          "META"
         ],
-        "rationale": "중동 지정학 위기로 카타르 LNG 프로젝트 지연 및 수십억 달러 손실 보도가 잇따르며 유럽 주요 에너지 기업에 단기 하방 압력 작동.",
-        "risk": "유가 및 천연가스 가격 급등에 따른 정제마진 개선 착시 효과",
+        "rationale": "AI CapEx 회의론으로 주요 기술주가 하락하는 가운데, 안정적 업그레이드 주기 및 신제품 호재를 가진 종목 중심으로 단기 수급 집중.",
+        "risk": "기술주 전반의 투자심리 추가 악화 시 동반 조정 가능성",
         "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "유럽 완성차 구조조정 타결 및 역내 제조업 보호 모멘텀",
+        "theme": "AI 인프라 ROI 의구심과 기술주 단기 자금 유출",
         "sectors": [
-          "Consumer Discretionary"
+          "Technology"
         ],
         "tickers": [
-          "MBG",
-          "STLA"
+          "MSFT"
         ],
-        "rationale": "메르세데스의 노사 합의를 통한 70억 유로 투자 및 공장 폐쇄 철회와 더불어 프랑스·이탈리아의 원산지 표시 강화로 역내 자동차주 자금 유입 호조.",
-        "risk": "유럽 전반의 경기 둔화 우려 지속",
-        "conviction": "high"
+        "rationale": "마이크로소프트 등 빅테크의 AI 인프라 투자 대비 수익성 검증 지연과 차익실현 매물 누적으로 단기 자금 흐름 약세 지속.",
+        "risk": "예상보다 빠른 AI 수익화 지표 확인 시 급반등 리스크",
+        "conviction": "medium"
       },
       {
-        "theme": "아시아 인플레이션 환경 속 저가 유통 방어주 자금 쏠림",
+        "theme": "유럽 M&A 자문 및 IB 활성화 모멘텀",
         "sectors": [
-          "Consumer Staples"
+          "Financials"
         ],
-        "tickers": [
-          "7532.T"
-        ],
-        "rationale": "아시아 매크로 불확실성 및 인플레이션 국면에서 일본 돈키호테 등 실속형 유통 채널의 내수 방어적 실적 모멘텀 부각.",
-        "risk": "일본 엔화 가치 변동에 따른 외국인 자금 이탈",
+        "tickers": [],
+        "rationale": "EU의 기업 결합 규제 완화 결정으로 금융권의 M&A 자문 수수료 수혜 및 자본 재배치 기대감이 단기 자금 유입을 자극.",
+        "risk": "유럽 경기 둔화 우려로 인한 실제 M&A 딜 집행 지연",
         "conviction": "medium"
       }
     ],
     "3m": [
       {
-        "theme": "일본 상업용 부동산 및 고급 리조트 자산 재평가",
+        "theme": "EU 규제 완화에 따른 산업재 밸류에이션 재평가",
         "sectors": [
-          "Real Estate"
+          "Industrials"
         ],
-        "tickers": [
-          "8802.T"
-        ],
-        "rationale": "미츠비시부동산 등 일본 대형 부동산 업체의 고급 호텔 투자 확대 및 실리콘밸리 연계 개발 프로젝트의 실적 반영 기대.",
-        "risk": "일본은행(BOJ)의 추가 금리 인상 속도 가속화",
-        "conviction": "medium"
+        "tickers": [],
+        "rationale": "독일·프랑스 주도의 EU 독점 규제 완화 정책이 분기 실적 시즌을 거치며 전통 제조업 및 인프라 기업의 M&A 파이프라인 구체화로 연결.",
+        "risk": "EU 회원국 간 이해관계 대립으로 인한 규제 완화 법안 입법 지연",
+        "conviction": "high"
       },
       {
-        "theme": "미국 23시간 거래제 도입에 따른 아시아 금융주 구조적 경계감",
+        "theme": "대중 반도체 수출 통제 및 중기 파급효과",
         "sectors": [
-          "Financials"
+          "Technology"
         ],
         "tickers": [
-          "NVDA",
           "TSM"
         ],
-        "rationale": "미 증권거래소의 아시아 시간대 거래 개시로 홍콩 등 기존 아시아 거래소의 역외 거래량 유출 및 시장 경쟁 압박이 가중됨.",
-        "risk": "아시아 각국 금융당국의 대응 규제 및 핀테크 빅데이터 결합 호재",
+        "rationale": "미국의 대중국 규제 강화 및 TSMC의 해외 투자 비용 증가가 분기 실적 마진 압박 및 생산성 변동성으로 가시화.",
+        "risk": "중국의 기술 자립 가속화 및 아시아 반도체 수출 호조 지속",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "AI 밸류체인 및 반도체 공급망 재편과 변동성 국면",
+        "theme": "차세대 대사질환 치료제 시장의 구조적 성숙",
         "sectors": [
-          "Semiconductors",
+          "Healthcare"
+        ],
+        "tickers": [
+          "LLY"
+        ],
+        "rationale": "비만·대사질환 치료제의 성공적인 임상 결과가 실적 램프업으로 이어지며 6개월 단위 공급망 확충과 글로벌 침투율 확대 증명.",
+        "risk": "경쟁사의 임상 추격 및 주요국 약가 인하 압박",
+        "conviction": "high"
+      },
+      {
+        "theme": "반도체 공급망 재편 및 해외 팹 이전에 따른 수급 변화",
+        "sectors": [
           "Technology"
         ],
         "tickers": [
-          "NVDA",
-          "TSM",
-          "MSFT"
+          "TSM"
         ],
-        "rationale": "대만 반도체 공급망 차질 우려와 미국 통화정책 둔화가 결합되어 미-아시아 반도체 공급망의 재편 및 중기 밸류에이션 조정이 불가피함.",
-        "risk": "빅테크 기업들의 AI CAPEX 지출 재가속화",
+        "rationale": "TSMC의 해외 공장 건설 등 지정학적 리스크 극복을 위한 공급망 다변화가 진행되며 구조적 비용 상승 및 수급 재편 진행.",
+        "risk": "글로벌 IT 전방 수요 폭발에 따른 비용 증가 상쇄",
         "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "유럽 역내 제조업 보호주의 강원화 및 산업 공급망 내재화 레짐",
+        "theme": "유럽 경제 주권 강화 및 글로벌 대표기업(National Champions) 육성",
         "sectors": [
-          "Consumer Discretionary"
+          "Industrials",
+          "Financials"
         ],
-        "tickers": [
-          "MBG",
-          "STLA"
-        ],
-        "rationale": "프랑스·이탈리아를 중심으로 한 수입품 원산지 표시 의무화 등 유럽의 탈글로벌화 정책 및 역내 제조업 보호 기조가 구조적 패러다임으로 정착.",
-        "risk": "글로벌 무역 분쟁 격화에 따른 글로벌 수출 차질",
+        "tickers": [],
+        "rationale": "공급망 분열 및 지정학적 리스크에 대응해 EU 규제 프레임워크가 완화되면서 유럽 대기업 간 대형 합병 및 구조적 경쟁력 재편 장기화.",
+        "risk": "글로벌 보호무역주의 심화에 따른 유럽 수출 기업의 피해",
         "conviction": "high"
       },
       {
-        "theme": "ECB 리더십 전환 및 글로벌 에너지 안보 재편",
+        "theme": "미·중 기술 분리 및 반도체 생태계 양극화 레짐",
         "sectors": [
-          "Energy",
-          "Financials"
+          "Technology"
         ],
         "tickers": [
-          "SHEL",
-          "TTE"
+          "MSFT"
         ],
-        "rationale": "라가르드 ECB 총재의 수장 교체 가능성 및 중동 호르무즈 해협발 구조적 에너지 공급망 불안이 유럽 통화정책 및 에너지 시장에 장기 불확실성을 초래.",
-        "risk": "중동 지정학적 리스크의 조기 타결 및 에너지 가격 안정",
-        "conviction": "low"
+        "rationale": "미국의 수출 통제와 중국의 기술 자립 정책이 1년 이상 장기화되며 글로벌 IT/반도체 공급망과 기술 표준이 완전히 양분되는 구조적 변화.",
+        "risk": "미·중 지정학적 타협 타결 또는 글로벌 기술 표준 통합 유지",
+        "conviction": "medium"
       }
     ]
   }

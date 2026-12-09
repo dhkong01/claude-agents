@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "phase": "RISK_OFF",
   "m_score": 2,
   "signals": {
     "market_trend": "BEAR",
-    "market_ret3m": -0.0542,
-    "vix_level": 23.26,
+    "market_ret3m": -0.0441,
+    "vix_level": 21.83,
     "volatility": "NORMAL",
     "yield10y": 5.0,
     "rate_env": "HIGH",
     "yield30y": 5.37,
     "yield2y": 4.79,
-    "fear_greed_score": 32.0,
+    "fear_greed_score": 30.6,
     "fear_greed_rating": "fear",
     "dollar_trend": "STRENGTHENING"
   },

@@ -1,129 +1,132 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "horizons": {
     "1w": [
       {
-        "theme": "차세대 비만치료제 임상 성과 모멘텀",
+        "theme": "연준 금리 결정 경계감 및 단기 반도체 규제 악재",
         "sectors": [
-          "Healthcare"
+          "Technology",
+          "Semiconductors"
         ],
         "tickers": [
-          "LLY"
+          "QQQ",
+          "NVDA"
         ],
-        "rationale": "일라이릴리의 차세대 비만치료제 '레타트루티드' 임상 성과 발표로 헬스케어 섹터 전반에 강력한 단기 모멘텀이 형성됨.",
-        "risk": "단기 급등에 따른 차익실현 매물 출회 및 세부 임상 데이터 검증 리스크",
+        "rationale": "연방준비제도의 금리 결정을 앞둔 경계감 속에서 미 의회의 대중 수출 통제 법안 추진 및 법무부(DOJ) 수사 소식이 기술주 및 반도체 단기 투심을 압박.",
+        "risk": "연준의 비둘기파적 스탠스 확인 시 단기 숏커버링 반등 가능성",
         "conviction": "high"
       },
       {
-        "theme": "빅테크 실적 기대감 기반 단기 디커플링",
+        "theme": "소비재 개별 기업 악재에 따른 단기 변동성",
         "sectors": [
-          "Technology"
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "AAPL",
-          "META"
+          "LULU"
         ],
-        "rationale": "AI CapEx 회의론으로 주요 기술주가 하락하는 가운데, 안정적 업그레이드 주기 및 신제품 호재를 가진 종목 중심으로 단기 수급 집중.",
-        "risk": "기술주 전반의 투자심리 추가 악화 시 동반 조정 가능성",
+        "rationale": "룰루레몬의 신발 사업 철수 및 실적 부진 발표로 경기소비재 업종 단기 악재 부각.",
+        "risk": "단기 과매도에 따른 저가 매수세 유입",
         "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "AI 인프라 ROI 의구심과 기술주 단기 자금 유출",
+        "theme": "지정학적 리스크 심화에 따른 에너지 섹터 단기 모멘텀",
+        "sectors": [
+          "Energy"
+        ],
+        "tickers": [
+          "XOM",
+          "CVX"
+        ],
+        "rationale": "호르무즈 해협 위기 고조 및 카타르/일본의 에너지 자산 투자 확대 움직임이 단기 자금 유입과 에너지 가격 지지를 견인.",
+        "risk": "중동 지정학적 긴장 완화 및 유가 급락",
+        "conviction": "high"
+      },
+      {
+        "theme": "EU DMA 게이트키퍼 지정에 따른 빅테크 규제 압박",
         "sectors": [
           "Technology"
         ],
         "tickers": [
-          "MSFT"
+          "MSFT",
+          "AMZN"
         ],
-        "rationale": "마이크로소프트 등 빅테크의 AI 인프라 투자 대비 수익성 검증 지연과 차익실현 매물 누적으로 단기 자금 흐름 약세 지속.",
-        "risk": "예상보다 빠른 AI 수익화 지표 확인 시 급반등 리스크",
-        "conviction": "medium"
-      },
-      {
-        "theme": "유럽 M&A 자문 및 IB 활성화 모멘텀",
-        "sectors": [
-          "Financials"
-        ],
-        "tickers": [],
-        "rationale": "EU의 기업 결합 규제 완화 결정으로 금융권의 M&A 자문 수수료 수혜 및 자본 재배치 기대감이 단기 자금 유입을 자극.",
-        "risk": "유럽 경기 둔화 우려로 인한 실제 M&A 딜 집행 지연",
+        "rationale": "EU 집행위원회의 AWS 및 마이크로소프트 아주어 DMA 게이트키퍼 지정으로 1개월간 빅테크 구름 서비스 부문 투심 위축 지속.",
+        "risk": "법적 소송 제기 및 행정 처분 유예",
         "conviction": "medium"
       }
     ],
     "3m": [
       {
-        "theme": "EU 규제 완화에 따른 산업재 밸류에이션 재평가",
+        "theme": "대중 수출 통제 법안 입법화 및 반도체 분기 실적 하향 우려",
         "sectors": [
-          "Industrials"
+          "Semiconductors"
         ],
-        "tickers": [],
-        "rationale": "독일·프랑스 주도의 EU 독점 규제 완화 정책이 분기 실적 시즌을 거치며 전통 제조업 및 인프라 기업의 M&A 파이프라인 구체화로 연결.",
-        "risk": "EU 회원국 간 이해관계 대립으로 인한 규제 완화 법안 입법 지연",
+        "tickers": [
+          "NVDA",
+          "TSM",
+          "ASML"
+        ],
+        "rationale": "미 의회의 대중 반도체 칩/장비 수출 통제 법안 통과 임박과 사법 불확실성이 분기 실적 추정치 및 밸류에이션 하향 조정을 유발.",
+        "risk": "수출 통제 가이드라인 완화 또는 우회 시장 공급 확대",
         "conviction": "high"
       },
       {
-        "theme": "대중 반도체 수출 통제 및 중기 파급효과",
+        "theme": "아시아 자본시장 침체 및 금융 업종 실적 부진",
         "sectors": [
-          "Technology"
+          "Financials"
         ],
         "tickers": [
-          "TSM"
+          "EWJ"
         ],
-        "rationale": "미국의 대중국 규제 강화 및 TSMC의 해외 투자 비용 증가가 분기 실적 마진 압박 및 생산성 변동성으로 가시화.",
-        "risk": "중국의 기술 자립 가속화 및 아시아 반도체 수출 호조 지속",
+        "rationale": "일본 상장기업 공모가 하회(70%) 등 아시아 IPO 시장 한파와 내수 부진이 금융 업종의 분기 수익성을 압박.",
+        "risk": "아시아 각국 정부의 증시 부양책 및 자본시장 활성화 정책 발표",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "차세대 대사질환 치료제 시장의 구조적 성숙",
+        "theme": "글로벌 에너지 공급망 구조적 재편",
         "sectors": [
-          "Healthcare"
+          "Energy"
         ],
         "tickers": [
-          "LLY"
+          "XOM",
+          "CVX"
         ],
-        "rationale": "비만·대사질환 치료제의 성공적인 임상 결과가 실적 램프업으로 이어지며 6개월 단위 공급망 확충과 글로벌 침투율 확대 증명.",
-        "risk": "경쟁사의 임상 추격 및 주요국 약가 인하 압박",
+        "rationale": "호르무즈 해협 위기 장기화 대응을 위한 카타르의 미국산 LNG 다변화 및 일본의 글로벌 에너지 자산 투자가 6개월 단위 수급 구조 변화를 주도.",
+        "risk": "글로벌 경기 침체로 인한 중기 에너지 수요 둔화",
         "conviction": "high"
       },
       {
-        "theme": "반도체 공급망 재편 및 해외 팹 이전에 따른 수급 변화",
+        "theme": "미·중 기술 패권 경쟁과 중국 기술 국산화 디커플링",
         "sectors": [
-          "Technology"
+          "Technology",
+          "Semiconductors"
         ],
         "tickers": [
-          "TSM"
+          "TSM",
+          "MCHI"
         ],
-        "rationale": "TSMC의 해외 공장 건설 등 지정학적 리스크 극복을 위한 공급망 다변화가 진행되며 구조적 비용 상승 및 수급 재편 진행.",
-        "risk": "글로벌 IT 전방 수요 폭발에 따른 비용 증가 상쇄",
+        "rationale": "서방의 빅테크/반도체 규제 강화에 맞서 중국의 자국 기술 국산화 드라이브가 본격화되며 글로벌 공급망의 중기적 이원화 진행.",
+        "risk": "미·중 반도체 타협안 도출 또는 범용 칩 통제 유예",
         "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "유럽 경제 주권 강화 및 글로벌 대표기업(National Champions) 육성",
+        "theme": "글로벌 통화정책 전환과 거시 레짐 변화",
         "sectors": [
-          "Industrials",
+          "Technology",
           "Financials"
         ],
-        "tickers": [],
-        "rationale": "공급망 분열 및 지정학적 리스크에 대응해 EU 규제 프레임워크가 완화되면서 유럽 대기업 간 대형 합병 및 구조적 경쟁력 재편 장기화.",
-        "risk": "글로벌 보호무역주의 심화에 따른 유럽 수출 기업의 피해",
-        "conviction": "high"
-      },
-      {
-        "theme": "미·중 기술 분리 및 반도체 생태계 양극화 레짐",
-        "sectors": [
-          "Technology"
-        ],
         "tickers": [
-          "MSFT"
+          "QQQ",
+          "SPY"
         ],
-        "rationale": "미국의 수출 통제와 중국의 기술 자립 정책이 1년 이상 장기화되며 글로벌 IT/반도체 공급망과 기술 표준이 완전히 양분되는 구조적 변화.",
-        "risk": "미·중 지정학적 타협 타결 또는 글로벌 기술 표준 통합 유지",
+        "rationale": "연준의 금리 결정 주기 전환에 따른 글로벌 금리 사이클 변화가 1년 단위 자본시장 침체 탈출 및 기술주 밸류에이션 재평가를 좌우.",
+        "risk": "인플레이션 재발로 인한 고금리 장기화(Higher for longer)",
         "conviction": "medium"
       }
     ]

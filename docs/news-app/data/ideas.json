@@ -1,132 +1,144 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "horizons": {
     "1w": [
       {
-        "theme": "연준 금리 결정 경계감 및 단기 반도체 규제 악재",
+        "theme": "AI 인프라 호실적 및 자사주 매입 단기 모멘텀",
         "sectors": [
-          "Technology",
           "Semiconductors"
         ],
         "tickers": [
-          "QQQ",
-          "NVDA"
+          "TSM",
+          "AVGO"
         ],
-        "rationale": "연방준비제도의 금리 결정을 앞둔 경계감 속에서 미 의회의 대중 수출 통제 법안 추진 및 법무부(DOJ) 수사 소식이 기술주 및 반도체 단기 투심을 압박.",
-        "risk": "연준의 비둘기파적 스탠스 확인 시 단기 숏커버링 반등 가능성",
+        "rationale": "TSMC의 역대 최대 월간 매출 급증(+63.5~64%)과 브로드컴의 200억 달러 자사주 매입 발표로 AI 인프라 단기 투자심리 강화.",
+        "risk": "엔비디아 대상 반독점/규제 조사 리스크 및 미국 대중국 수출 제한 우려",
         "conviction": "high"
       },
       {
-        "theme": "소비재 개별 기업 악재에 따른 단기 변동성",
+        "theme": "중앙은행 금리 인상 시그널에 따른 리츠 단기 약세",
         "sectors": [
-          "Consumer Discretionary"
+          "Real Estate"
         ],
         "tickers": [
-          "LULU"
+          "EQIX",
+          "DLR"
         ],
-        "rationale": "룰루레몬의 신발 사업 철수 및 실적 부진 발표로 경기소비재 업종 단기 악재 부각.",
-        "risk": "단기 과매도에 따른 저가 매수세 유입",
+        "rationale": "미 연준의 추가 금리 인상 시그널과 일본은행(BOJ)의 금리 인상 예고가 단기 자금 조달 비용 부담으로 작용.",
+        "risk": "금리 인상 발언의 단기 재료 소진 및 매수세 유입",
         "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "지정학적 리스크 심화에 따른 에너지 섹터 단기 모멘텀",
-        "sectors": [
-          "Energy"
-        ],
-        "tickers": [
-          "XOM",
-          "CVX"
-        ],
-        "rationale": "호르무즈 해협 위기 고조 및 카타르/일본의 에너지 자산 투자 확대 움직임이 단기 자금 유입과 에너지 가격 지지를 견인.",
-        "risk": "중동 지정학적 긴장 완화 및 유가 급락",
-        "conviction": "high"
-      },
-      {
-        "theme": "EU DMA 게이트키퍼 지정에 따른 빅테크 규제 압박",
-        "sectors": [
-          "Technology"
-        ],
-        "tickers": [
-          "MSFT",
-          "AMZN"
-        ],
-        "rationale": "EU 집행위원회의 AWS 및 마이크로소프트 아주어 DMA 게이트키퍼 지정으로 1개월간 빅테크 구름 서비스 부문 투심 위축 지속.",
-        "risk": "법적 소송 제기 및 행정 처분 유예",
-        "conviction": "medium"
-      }
-    ],
-    "3m": [
-      {
-        "theme": "대중 수출 통제 법안 입법화 및 반도체 분기 실적 하향 우려",
-        "sectors": [
-          "Semiconductors"
-        ],
-        "tickers": [
-          "NVDA",
-          "TSM",
-          "ASML"
-        ],
-        "rationale": "미 의회의 대중 반도체 칩/장비 수출 통제 법안 통과 임박과 사법 불확실성이 분기 실적 추정치 및 밸류에이션 하향 조정을 유발.",
-        "risk": "수출 통제 가이드라인 완화 또는 우회 시장 공급 확대",
-        "conviction": "high"
-      },
-      {
-        "theme": "아시아 자본시장 침체 및 금융 업종 실적 부진",
+        "theme": "디지털 유로 합의에 따른 미국 결제망 우려 및 금융주 혼조",
         "sectors": [
           "Financials"
         ],
         "tickers": [
-          "EWJ"
+          "V",
+          "MA",
+          "JPM"
         ],
-        "rationale": "일본 상장기업 공모가 하회(70%) 등 아시아 IPO 시장 한파와 내수 부진이 금융 업종의 분기 수익성을 압박.",
-        "risk": "아시아 각국 정부의 증시 부양책 및 자본시장 활성화 정책 발표",
+        "rationale": "EU의 디지털 유로 합의로 미국 결제 인프라 의존도 축소 논의가 가시화되며 단기 자금 유출 경계감 형성.",
+        "risk": "미 연준 금리 인상 시그널에 따른 은행권 순이자마진(NIM) 개선 기대감",
+        "conviction": "medium"
+      },
+      {
+        "theme": "아시아 완성차 및 소비재 실적 압박 지속",
+        "sectors": [
+          "Consumer Discretionary"
+        ],
+        "tickers": [
+          "HMC",
+          "TM"
+        ],
+        "rationale": "중국 내 가격 경쟁 심화와 소비 침체로 인한 주요 완성차 기업들의 구조조정 및 단기 실적 하방 압력.",
+        "risk": "중국 정부의 경기 부양책 발표 또는 단기 가격 경쟁 완화",
+        "conviction": "high"
+      }
+    ],
+    "3m": [
+      {
+        "theme": "통화정책 긴축 및 지정학 규제로 인한 데이터센터 성장 둔화",
+        "sectors": [
+          "Real Estate"
+        ],
+        "tickers": [
+          "EQIX",
+          "DLR"
+        ],
+        "rationale": "연준 및 BOJ의 금리 인상 기조와 미국의 대중 반도체 제재로 동남아 데이터센터 건설 차질이 분기 실적에 반영.",
+        "risk": "AI 서버용 데이터센터 수요의 급격한 회복",
+        "conviction": "high"
+      },
+      {
+        "theme": "AI 인프라 실적 확인 대 대중국 규제 파급효과 대립",
+        "sectors": [
+          "Semiconductors"
+        ],
+        "tickers": [
+          "TSM",
+          "NVDA"
+        ],
+        "rationale": "분기 실적 시즌 AI 반도체 수요 확인에도 불구하고, 미국의 대중국 제재 강화 여파가 기업 실적 가이던스 상방을 제한.",
+        "risk": "미국 정부의 대중 수출 규제 수위 완화",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "글로벌 에너지 공급망 구조적 재편",
+        "theme": "아시아 AI 반도체 중심의 공급망 구조적 재편",
         "sectors": [
-          "Energy"
-        ],
-        "tickers": [
-          "XOM",
-          "CVX"
-        ],
-        "rationale": "호르무즈 해협 위기 장기화 대응을 위한 카타르의 미국산 LNG 다변화 및 일본의 글로벌 에너지 자산 투자가 6개월 단위 수급 구조 변화를 주도.",
-        "risk": "글로벌 경기 침체로 인한 중기 에너지 수요 둔화",
-        "conviction": "high"
-      },
-      {
-        "theme": "미·중 기술 패권 경쟁과 중국 기술 국산화 디커플링",
-        "sectors": [
-          "Technology",
           "Semiconductors"
         ],
         "tickers": [
           "TSM",
-          "MCHI"
+          "AVGO"
         ],
-        "rationale": "서방의 빅테크/반도체 규제 강화에 맞서 중국의 자국 기술 국산화 드라이브가 본격화되며 글로벌 공급망의 중기적 이원화 진행.",
-        "risk": "미·중 반도체 타협안 도출 또는 범용 칩 통제 유예",
+        "rationale": "미국의 대중 기술 제재 장기화 속 아시아 반도체 벨트 중심의 재정 흑자 및 공급망 재편 수혜 고착화.",
+        "risk": "미·중 무역 갈등 극단화에 따른 글로벌 공급망 단절",
+        "conviction": "high"
+      },
+      {
+        "theme": "EU-중국 무역 갈등 고조에 따른 글로벌 소비재 구조조정",
+        "sectors": [
+          "Consumer Discretionary"
+        ],
+        "tickers": [
+          "HMC",
+          "TM"
+        ],
+        "rationale": "EU의 보호무역주의 강화 및 중국과의 무역 갈등 심화로 글로벌 완성차 공급망 차질과 장기 수요 침체 지속.",
+        "risk": "EU-중국 간 관세 협상 극적 타결",
         "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "글로벌 통화정책 전환과 거시 레짐 변화",
+        "theme": "디지털 유로 상용화에 따른 글로벌 결제 패러다임 전환",
         "sectors": [
-          "Technology",
           "Financials"
         ],
         "tickers": [
-          "QQQ",
-          "SPY"
+          "V",
+          "MA"
         ],
-        "rationale": "연준의 금리 결정 주기 전환에 따른 글로벌 금리 사이클 변화가 1년 단위 자본시장 침체 탈출 및 기술주 밸류에이션 재평가를 좌우.",
-        "risk": "인플레이션 재발로 인한 고금리 장기화(Higher for longer)",
+        "rationale": "EU의 탈미국 결제망 독자 구축 기조가 본격화됨에 따라 기존 결제 네트워크 기업의 장기 밸류에이션 재평가.",
+        "risk": "디지털 유로 도입 지연 및 기존 결제 인프라의 강력한 사용자 락인 효과",
+        "conviction": "medium"
+      },
+      {
+        "theme": "글로벌 고금리 레짐 고착화 및 부동산 자산 재평가",
+        "sectors": [
+          "Real Estate"
+        ],
+        "tickers": [
+          "EQIX",
+          "DLR"
+        ],
+        "rationale": "미 연준과 BOJ의 동시 금리 인상 기조 전환으로 고금리가 구조화되며 상업용 및 데이터센터 부동산 자산 가치 장기 하향 조정.",
+        "risk": "글로벌 경기 둔화로 인한 중앙은행들의 급격한 금리 인하 전환",
         "conviction": "medium"
       }
     ]

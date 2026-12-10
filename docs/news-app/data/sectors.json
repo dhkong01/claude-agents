@@ -1,78 +1,69 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "sectors": [
     {
       "name": "Semiconductors",
-      "direction": "negative",
-      "score": -6.5,
-      "rationale": "미국 의회의 대중국 반도체 칩 및 장비 수출 통제 법안 통과 임박, 법무부(DOJ) 수사 우려, TSMC 주가 약세 등 규제 및 사법 불확실성이 단기 투자 심리를 강하게 압박하고 있습니다.",
+      "direction": "positive",
+      "score": 7.5,
+      "rationale": "TSMC의 역대 최대 월간 실적(매출 63.5%~64% 급증)과 브로드컴의 200억 달러 자사주 매입을 통해 강력한 AI 인프라 수요가 확인됨. 엔비디아 조사 리스크와 대중국 수출 규제 여파가 상방을 일부 제한하나 전반적인 모멘텀은 긍정적임.",
       "related_tickers": [
-        "NVDA",
         "TSM",
-        "ASML"
+        "AVGO",
+        "NVDA"
       ],
       "source_regions": [
         "US",
-        "ASIA"
-      ]
-    },
-    {
-      "name": "Technology",
-      "direction": "negative",
-      "score": -5.5,
-      "rationale": "유럽연합(EU)의 아마존 웹서비스(AWS) 및 마이크로소프트 아주어(Azure)에 대한 디지털시장법(DMA) 게이트키퍼 지정 등 글로벌 빅테크 대상 반독점·시장 규제 강도가 크게 높아졌습니다.",
-      "related_tickers": [
-        "MSFT",
-        "AMZN"
-      ],
-      "source_regions": [
-        "US",
-        "EUROPE",
         "ASIA"
       ]
     },
     {
       "name": "Consumer Discretionary",
       "direction": "negative",
-      "score": -5.0,
-      "rationale": "룰루레몬의 신발 사업 철수 및 실적 부진 발표와 함께 한국 시장의 내수 부진 지속 등 경기소비재 업종 전반에 부정적 영향이 이어지고 있습니다.",
+      "score": -4.5,
+      "rationale": "중국 시장 내 가격 및 속도 경쟁 심화로 혼다가 신임 CEO를 발탁하는 등 구조조정에 나섰으며, 소비 침체 및 무역 갈등 영향으로 아시아 내 완성차 및 소비재 기업들의 실적 압박이 가중됨.",
       "related_tickers": [
-        "LULU"
+        "HMC",
+        "TM"
       ],
       "source_regions": [
-        "US",
         "ASIA"
       ]
     },
     {
-      "name": "Energy",
-      "direction": "positive",
-      "score": 6.0,
-      "rationale": "호르무즈 해협 위기로 인한 에너지 공급망 불안이 고조되는 가운데, 카타르에너지의 미국산 LNG 도입 다변화 추진과 일본의 에너지 자산 투자 확대가 섹터 모멘텀을 지지하고 있습니다.",
+      "name": "Real Estate",
+      "direction": "negative",
+      "score": -5.5,
+      "rationale": "미 연준과 일본은행(BOJ)의 추가 금리 인상 기조로 인한 자금 조달 비용 상승과 함께, 미국의 대중국 반도체 규제 여파로 동남아시아 데이터센터 건설에 제동이 걸리며 악재로 작용함.",
       "related_tickers": [
-        "XOM",
-        "CVX"
+        "EQIX",
+        "DLR"
       ],
       "source_regions": [
-        "EUROPE",
-        "ASIA"
+        "US",
+        "ASIA",
+        "EU"
       ]
     },
     {
       "name": "Financials",
-      "direction": "negative",
-      "score": -4.5,
-      "rationale": "일본 상장기업의 70%가 공모가를 하회하는 등 아시아 IPO 시장 한파와 자본시장 침체 우려가 금융 업종 전반의 투심 악화로 연결되고 있습니다.",
-      "related_tickers": [],
+      "direction": "neutral",
+      "score": 0.0,
+      "rationale": "미 연준의 추가 금리 인상 시그널은 은행 순이자마진(NIM)에 긍정적일 수 있으나, 유로존의 디지털 유로 도입 합의에 따른 전통 결제망(Visa/Mastercard 등) 입지 약화 우려 및 고물가 지속에 따른 통화정책 부담이 혼재함.",
+      "related_tickers": [
+        "JPM",
+        "V",
+        "MA"
+      ],
       "source_regions": [
-        "ASIA"
+        "US",
+        "EU"
       ]
     }
   ],
   "conflicting_signals": [
     {
-      "sector": "Technology",
-      "note": "미국과 유럽에서는 수출 통제 및 DMA 규제 강화로 악재가 우세한 반면, 중국 시장에서는 자국 기술 국산화 드라이브로 인한 외국인 투자 유입 기대로 긍정적 신호가 상충합니다."
+      "sector": "Financials",
+      "note": "미국은 금리 인상 시그널이 은행권에 유리하게 작용할 수 있는 반면, 유럽은 디지털 유로 합의로 인한 기존 결제 시스템 의존도 축소 추진 및 고물가 속 금리 인상에 따른 경제 부담이 교차함."
     }
   ]
 }

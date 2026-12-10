@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "rs90_count": 14,
   "stocks": [
     {
@@ -23,27 +23,27 @@
       "rs_rating": 96.2
     },
     {
-      "ticker": "AMGN",
+      "ticker": "MU",
       "rs_rating": 95.6
     },
     {
-      "ticker": "INSM",
+      "ticker": "AMGN",
       "rs_rating": 94.9
     },
     {
-      "ticker": "ADP",
+      "ticker": "AMD",
       "rs_rating": 94.2
     },
     {
-      "ticker": "MAR",
+      "ticker": "ADP",
       "rs_rating": 93.5
     },
     {
-      "ticker": "AMD",
+      "ticker": "ABNB",
       "rs_rating": 92.8
     },
     {
-      "ticker": "ABNB",
+      "ticker": "INSM",
       "rs_rating": 92.1
     },
     {
@@ -51,7 +51,7 @@
       "rs_rating": 91.4
     },
     {
-      "ticker": "GILD",
+      "ticker": "MAR",
       "rs_rating": 90.8
     },
     {
@@ -59,23 +59,23 @@
       "rs_rating": 90.1
     },
     {
-      "ticker": "CCEP",
+      "ticker": "GILD",
       "rs_rating": 89.4
     },
     {
-      "ticker": "MU",
+      "ticker": "CCEP",
       "rs_rating": 88.7
     },
     {
-      "ticker": "ANET",
+      "ticker": "CSCO",
       "rs_rating": 88.0
     },
     {
-      "ticker": "CSCO",
+      "ticker": "TXN",
       "rs_rating": 87.3
     },
     {
-      "ticker": "TXN",
+      "ticker": "ANET",
       "rs_rating": 86.6
     },
     {
@@ -87,7 +87,7 @@
       "rs_rating": 85.2
     },
     {
-      "ticker": "GEHC",
+      "ticker": "SHOP",
       "rs_rating": 84.6
     },
     {
@@ -95,40 +95,40 @@
       "rs_rating": 83.9
     },
     {
-      "ticker": "SHOP",
+      "ticker": "GEHC",
       "rs_rating": 83.2
     },
     {
-      "ticker": "CSX",
+      "ticker": "FAST",
       "rs_rating": 82.5
     },
     {
-      "ticker": "KDP",
+      "ticker": "CTAS",
       "rs_rating": 81.8
     },
     {
-      "ticker": "CTAS",
+      "ticker": "KDP",
       "rs_rating": 81.1
     },
     {
-      "ticker": "FAST",
+      "ticker": "MPWR",
       "rs_rating": 80.4
     },
     {
-      "ticker": "PYPL",
+      "ticker": "TRI",
       "rs_rating": 79.8
     },
     {
-      "ticker": "TRI",
+      "ticker": "TLN",
       "rs_rating": 79.1
     }
   ],
   "portfolio_rs": {
-    "VKTX": 50.9,
-    "MRVL": 58.4,
-    "CRDO": 11.7,
-    "NBIS": 15.1,
-    "RDDT": 12.4,
-    "VRT": 28.9
+    "VKTX": 65.3,
+    "MRVL": 66.0,
+    "CRDO": 12.4,
+    "NBIS": 20.6,
+    "RDDT": 11.7,
+    "VRT": 29.6
   }
 }

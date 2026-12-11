@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "data": [
     {
-      "ticker": "ABNB",
-      "current": 189.58,
-      "donchian_upper": 186.9,
-      "donchian_lower": 172.15,
-      "signal": "BREAKOUT",
-      "dist_to_upper_pct": -1.4,
-      "dist_to_lower_pct": 9.2,
-      "channel_width_pct": 8.6
-    },
-    {
-      "ticker": "CSCO",
-      "current": 120.57,
-      "donchian_upper": 117.01,
-      "donchian_lower": 93.99,
-      "signal": "BREAKOUT",
-      "dist_to_upper_pct": -3.0,
-      "dist_to_lower_pct": 22.0,
-      "channel_width_pct": 24.5
-    },
-    {
-      "ticker": "ADP",
-      "current": 321.89,
-      "donchian_upper": 321.71,
-      "donchian_lower": 310.79,
-      "signal": "BREAKOUT",
-      "dist_to_upper_pct": -0.1,
-      "dist_to_lower_pct": 3.4,
-      "channel_width_pct": 3.5
-    },
-    {
-      "ticker": "PLTR",
-      "current": 188.41,
-      "donchian_upper": 184.42,
-      "donchian_lower": 161.18,
-      "signal": "BREAKOUT",
-      "dist_to_upper_pct": -2.1,
-      "dist_to_lower_pct": 14.5,
-      "channel_width_pct": 14.4
-    },
-    {
       "ticker": "REGN",
-      "current": 1052.01,
+      "current": 1035.6,
       "donchian_upper": 1060.48,
       "donchian_lower": 969.6,
       "signal": "HOLD",
-      "dist_to_upper_pct": 0.8,
-      "dist_to_lower_pct": 7.8,
+      "dist_to_upper_pct": 2.4,
+      "dist_to_lower_pct": 6.4,
       "channel_width_pct": 9.4
     },
     {
-      "ticker": "PANW",
-      "current": 455.87,
-      "donchian_upper": 471.11,
-      "donchian_lower": 352.99,
+      "ticker": "ABNB",
+      "current": 184.07,
+      "donchian_upper": 189.58,
+      "donchian_lower": 172.15,
       "signal": "HOLD",
-      "dist_to_upper_pct": 3.3,
-      "dist_to_lower_pct": 22.6,
-      "channel_width_pct": 33.5
+      "dist_to_upper_pct": 3.0,
+      "dist_to_lower_pct": 6.5,
+      "channel_width_pct": 10.1
+    },
+    {
+      "ticker": "CSCO",
+      "current": 116.08,
+      "donchian_upper": 120.57,
+      "donchian_lower": 94.2,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 3.9,
+      "dist_to_lower_pct": 18.8,
+      "channel_width_pct": 28.0
+    },
+    {
+      "ticker": "PANW",
+      "current": 439.12,
+      "donchian_upper": 471.11,
+      "donchian_lower": 356.14,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 7.3,
+      "dist_to_lower_pct": 18.9,
+      "channel_width_pct": 32.3
+    },
+    {
+      "ticker": "FTNT",
+      "current": 171.39,
+      "donchian_upper": 184.56,
+      "donchian_lower": 134.96,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 7.7,
+      "dist_to_lower_pct": 21.3,
+      "channel_width_pct": 36.8
     },
     {
       "ticker": "ZS",
-      "current": 275.07,
+      "current": 262.33,
       "donchian_upper": 302.75,
       "donchian_lower": 230.86,
       "signal": "HOLD",
-      "dist_to_upper_pct": 10.1,
-      "dist_to_lower_pct": 16.1,
+      "dist_to_upper_pct": 15.4,
+      "dist_to_lower_pct": 12.0,
       "channel_width_pct": 31.1
     },
     {
       "ticker": "CRWD",
-      "current": 246.37,
+      "current": 234.57,
       "donchian_upper": 271.62,
       "donchian_lower": 209.3,
       "signal": "HOLD",
-      "dist_to_upper_pct": 10.2,
-      "dist_to_lower_pct": 15.0,
+      "dist_to_upper_pct": 15.8,
+      "dist_to_lower_pct": 10.8,
       "channel_width_pct": 29.8
     },
     {
-      "ticker": "FTNT",
-      "current": 175.81,
-      "donchian_upper": 184.56,
-      "donchian_lower": 132.5,
-      "signal": "HOLD",
-      "dist_to_upper_pct": 5.0,
-      "dist_to_lower_pct": 24.6,
-      "channel_width_pct": 39.3
-    },
-    {
       "ticker": "MU",
-      "current": 739.08,
+      "current": 709.77,
       "donchian_upper": 811.3,
       "donchian_lower": 601.25,
       "signal": "HOLD",
-      "dist_to_upper_pct": 9.8,
-      "dist_to_lower_pct": 18.6,
+      "dist_to_upper_pct": 14.3,
+      "dist_to_lower_pct": 15.3,
       "channel_width_pct": 34.9
+    },
+    {
+      "ticker": "AMGN",
+      "current": 471.67,
+      "donchian_upper": 485.35,
+      "donchian_lower": 466.52,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 2.9,
+      "dist_to_lower_pct": 1.1,
+      "channel_width_pct": 4.0
+    },
+    {
+      "ticker": "INSM",
+      "current": 170.4,
+      "donchian_upper": 170.89,
+      "donchian_lower": 170.26,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 0.3,
+      "dist_to_lower_pct": 0.1,
+      "channel_width_pct": 0.4
     }
   ]
 }

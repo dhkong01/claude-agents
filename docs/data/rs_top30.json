@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "rs90_count": 14,
   "stocks": [
     {
@@ -31,23 +31,23 @@
       "rs_rating": 94.9
     },
     {
-      "ticker": "AMD",
+      "ticker": "INSM",
       "rs_rating": 94.2
     },
     {
-      "ticker": "ADP",
+      "ticker": "AMD",
       "rs_rating": 93.5
     },
     {
-      "ticker": "ABNB",
+      "ticker": "ADP",
       "rs_rating": 92.8
     },
     {
-      "ticker": "INSM",
+      "ticker": "ABNB",
       "rs_rating": 92.1
     },
     {
-      "ticker": "ROP",
+      "ticker": "GILD",
       "rs_rating": 91.4
     },
     {
@@ -59,19 +59,15 @@
       "rs_rating": 90.1
     },
     {
-      "ticker": "GILD",
+      "ticker": "ROP",
       "rs_rating": 89.4
-    },
-    {
-      "ticker": "CCEP",
-      "rs_rating": 88.7
     },
     {
       "ticker": "CSCO",
       "rs_rating": 88.0
     },
     {
-      "ticker": "TXN",
+      "ticker": "CCEP",
       "rs_rating": 87.3
     },
     {
@@ -79,56 +75,60 @@
       "rs_rating": 86.6
     },
     {
-      "ticker": "COST",
+      "ticker": "TXN",
       "rs_rating": 85.9
     },
     {
-      "ticker": "AAPL",
+      "ticker": "COST",
       "rs_rating": 85.2
     },
     {
-      "ticker": "SHOP",
+      "ticker": "AAPL",
       "rs_rating": 84.6
     },
     {
-      "ticker": "PLTR",
+      "ticker": "CTAS",
       "rs_rating": 83.9
     },
     {
-      "ticker": "GEHC",
+      "ticker": "PLTR",
       "rs_rating": 83.2
     },
     {
-      "ticker": "FAST",
+      "ticker": "MPWR",
       "rs_rating": 82.5
     },
     {
-      "ticker": "CTAS",
+      "ticker": "GEHC",
       "rs_rating": 81.8
     },
     {
-      "ticker": "KDP",
+      "ticker": "MDLZ",
       "rs_rating": 81.1
     },
     {
-      "ticker": "MPWR",
+      "ticker": "FAST",
       "rs_rating": 80.4
     },
     {
-      "ticker": "TRI",
+      "ticker": "TLN",
       "rs_rating": 79.8
     },
     {
-      "ticker": "TLN",
+      "ticker": "SHOP",
       "rs_rating": 79.1
+    },
+    {
+      "ticker": "SNDK",
+      "rs_rating": 78.4
     }
   ],
   "portfolio_rs": {
-    "VKTX": 65.3,
+    "VKTX": 88.7,
     "MRVL": 66.0,
-    "CRDO": 12.4,
-    "NBIS": 20.6,
-    "RDDT": 11.7,
+    "CRDO": 11.7,
+    "NBIS": 14.4,
+    "RDDT": 12.4,
     "VRT": 29.6
   }
 }

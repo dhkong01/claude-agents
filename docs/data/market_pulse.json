@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "indices": {
     "nasdaq": {
-      "price": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16,
+      "price": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 50735.17,
-      "change": -3.63,
-      "change_pct": -0.01,
+      "price": 49148.59,
+      "change": -1586.58,
+      "change_pct": -3.13,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7258.07,
-      "change": 0.99,
-      "change_pct": 0.01,
+      "price": 7046.57,
+      "change": -211.5,
+      "change_pct": -2.91,
       "label": "S&P500",
       "region": "US"
     },
     "kospi": {
-      "price": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71,
+      "price": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 733.78,
-      "change": 9.15,
-      "change_pct": 1.26,
+      "price": 707.88,
+      "change": -25.9,
+      "change_pct": -3.53,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 59814.04,
-      "change": 459.05,
-      "change_pct": 0.77,
+      "price": 57564.61,
+      "change": -2249.43,
+      "change_pct": -3.76,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3652.71,
-      "change": 17.64,
-      "change_pct": 0.49,
+      "price": 3629.1,
+      "change": -23.61,
+      "change_pct": -0.65,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10795.1,
-      "change": 127.65,
-      "change_pct": 1.2,
+      "price": 10684.36,
+      "change": -110.74,
+      "change_pct": -1.03,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
     "total": 515,
-    "advancers": 250,
-    "decliners": 264,
-    "unchanged": 1,
-    "adv_pct": 48.5,
+    "advancers": 30,
+    "decliners": 485,
+    "unchanged": 0,
+    "adv_pct": 5.8,
     "coverage": 99.6,
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,19 +73,26 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 21.44,
-    "volatility": "NORMAL",
-    "fear_greed": 28.8,
-    "fear_greed_rating": "fear",
-    "yield2y": 4.83,
-    "yield10y": 4.94,
-    "yield30y": 5.31,
+    "vix": 25.71,
+    "volatility": "HIGH",
+    "fear_greed": 24.1,
+    "fear_greed_rating": "extreme fear",
+    "yield2y": 4.78,
+    "yield10y": 4.93,
+    "yield30y": 5.3,
     "rate_env": "HIGH",
     "dollar_trend": "STRENGTHENING",
     "market_trend": "BEAR",
-    "mfi": 35.9,
+    "mfi": 36.3,
     "mfi_signal": "중립"
   },
-  "guru_insights": [],
-  "guru_date": "2026-12-10"
+  "guru_insights": [
+    {
+      "name": "Warren Buffett",
+      "insight": "트럼프가 401(k) 내 사모펀드 투자를 허용하는 입장을 보인 반면, 워런 버핏은 이에 반대하는 입장을 나타냈다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories"
+    }
+  ],
+  "guru_date": "2026-12-11"
 }

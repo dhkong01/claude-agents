@@ -1,20 +1,18 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "risk_score": 10.0,
   "risk_level": "HIGH",
   "market_bias": "RISK_OFF",
-  "high_risk_signals": 4,
-  "medium_risk_signals": 5,
+  "high_risk_signals": 2,
+  "medium_risk_signals": 4,
   "sector_impacts": {
     "Energy": "ELEVATED",
     "Semiconductors": "WATCH",
     "Defense": "ELEVATED",
-    "Financials": "WATCH"
+    "Consumer": "WATCH"
   },
   "top_risk_events": [
-    "As Ukraine War Weighs On Russians, Putin Holds Marathon Annual News Conference",
-    "The U.S.\u2019S Economic War Is Driving A Medical Care Crisis In Iran",
-    "Behind World War Ii\u2019S Big Code-Breaking Secret, Hidden Polish Hands"
+    "Flaunting Nuclear Might, Putin Warns Europe Of Risks Of Wider War"
   ],
   "recommendation": "\uace0\uc704\ud5d8 \uad6d\uba74 (Energy, Defense \ube44\uc911 \ucd95\uc18c). \ud3ec\uc9c0\uc158 \ucd95\uc18c \ubc0f \ud604\uae08 \ube44\uc911 \ud655\ub300 \uad8c\uc7a5.",
   "hedge": {

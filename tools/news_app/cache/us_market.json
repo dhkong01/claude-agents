@@ -1,23 +1,119 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "region": "US",
   "headlines": [
     {
-      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-      "summary": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
-      "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+      "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
       "source": "CNBC"
     },
     {
-      "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+      "summary": "Jurassic World star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million nearly $3 million under their initial asking price.",
+      "link": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2Rvb2czTWQxa056b3NMVHV3bkRQVmlUYURCWk1ITk54RUJWSlpkQVlLNGo4TzZRVDNDelNNTG5EbWw2Ui1ENW52Qk1vZS1ZZFVBUktSOG84SGwwQnlLb0I4b3dDZGdSZVVDYzljVzd0cy1HUUFfblh1T0Jid1NjY08yRlg1UWtBRDVsVEZFY3BtNWVhVk9GREVudnEtZWRKbmpDUkJBYWd1dllidnhMeUx3?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum",
+      "title": "European Gas Set for Fourth Weekly Drop as LNG Flows Near Record",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjhqUmdyNXZZMXRldHNPWFQ4dmRlNm1iWWRoaWtvVjJfQ3hfSjROUWh4ZnZ1V1lhVUFSWUQybzY2QW11VjZCc2FGdHVtdXJLLU4yTXJzQ2NxbVhERm5CaVBmTDRqRHB1blB1TGwwSjJMOXhobzJERUY4Sks3b19iMXpPa051Sk11YUk5Q1l2ZW1mZUVmVmRnTWp6U3o5d2ZXZXFic0pQVHhxcmgzYXVvWA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmNDZlItWmtkOEMtbGRKN3ZYMy12ck1RanlzLWhvcTF1cnltYkIzTTZMZzloVU9IWk9fN3J5cE1NVFlTcVdNWkdfaDdPOUc1dmFWelF3dDllNTlnQWstTWduTGxkWUhqVHhBblhrRE0yOC1SbDd1aTdPYUdBZVIwdjZjUnctUVJQT2dCejBZaXRfeDhveldYN3d2ZFQzdlhpRUdpM3BCb2cwZWN1NXM4aUFyUDB5dw?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "The Bond Market Is on the Brink of Sending a Scary Economic Signal",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzdNWkZ0aW4tRUxHa1drVUpWVi1YNFUtcHhhd1kyWWxHOHExY0NhZjVsT1JhemI0aVVEZE92X0VBOTN5Y2RpOERUYUNFR1lVSDBCUmRQZGg5QmtWVTg0SS05cTZwVEg5ZVlHdjJTbkVzZl9KaDJLYXRzTmd2dXRUQlN0TzFNaUNjZFNhOTlyWDEyYTJ3ekliVkNjWW9kM3JLVGluMUMtUk10ZmZj?oc=5",
+      "source": "Barron's"
+    },
+    {
+      "title": "Michigan auto industry under pressure from China, Southern states",
+      "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+      "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here s why I regret it.",
+      "summary": "My wife loves it and calls it her happy place.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz’s U.N. Outpost",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHhrVERDUlRDUXA0ekF6REpDOHZBVURyUlVmTEsteWpSREFUU01NaW1uaFlBeWlNcjBBVFlLQ1hlVEFsLW8zOUhmbXFTZVk5TFZSLUR5dTF4cmc4UDE0QkpZbmgtMWFmNjVGWjcySmJOUnVrZ1RBbzhnMnVOZHp3QmxjS1R6bWkyaHJVQ3B5RXNyajNVUjlmMHlxMjJ4bnVpQ3N5aWN5dV9oR2xUaDk3YldqcU93ZHo1V05jYjkweEYzZw?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUdhMUNTaUZxTEF1V0ZDSzZLa1M3YTM5RnBjbnRoVDFqNmRPYlVtVWxCVjNjWFphOWZVcGRvRTNWQlBBYjcxMk5KQldubHBXY2JBX2hNa1JCQUx6ZzkyRFluYUZ0ckRZUUNlS0ctWUZYZWZfSzZXRklieklNTDgzYmtsXzFDY0ZqeDJnOEhGUS1CVG1DMVpteDJGcHc0QXFSbXZLUk5JSlFmVlBlemFERA?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Why Nvidia Stock’s Jensen Huang Rally Has Faded",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5",
+      "source": "Barron's"
+    },
+    {
+      "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+      "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+      "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "summary": "Recession risks are still underpriced by the market and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+      "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Exclusive | Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWJEanR0TlFDVUJWNFBIZkJ3N1NpdjB0OTdQNTdtTmVaNGxzT1pDMUdUaS1ZQURTZ2daSHkxY0JjS21YQXZpYzZFa1lPX3BSZm1wUW1sVWw1NWQ3aW9iZlFPdHJfSGpWaDliVk1HNFQzOHd1REhkYU5CUVNmel9lZkVJSUZqTExpQW5Ddy1HZDN5c1RXM1E?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "A Debt Crisis Is Brewing in 2027 for the World’s Richest Economies",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONG1JODIxUXRSTnRENHpWMFdhTU9FaDdyXzdIOFFjOHJXYnQ5WGhsb2J4czRieTBhMURRa3ZvTEdsakg3M1dSR2NVOXZKWmFZQWxqUTFUSlNJMG5qeVdXTzBHT3c2Vjlocll0bE8yN0x2eG9qX1lMelJ1bTJ2VVpxNDNaU2NyVS05TkZZc3VvNzk3ZVFuaEFTWVlzV0RoaGxpa3dMQXhRYS1oYktLczFDSHZDN01VWXZkVTZvTzR5OA?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Tesla Stock Could End Its Losing Streak With an Assist From Battery Storage",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNnN5VWRfV1VYNnNNT1lrV29qQUdacm9EV1ItdHpZTXhmVDNCdmdOYmhqeGE1RTl1ZmZtYk0xejdySGUwTExsMXQtUGhlWkdZd3FCUm1RaUR4elVWWGhMTmVXOUUzdl9DcXYtaWZRalphR0dKVmFydW41TjRUMXo3ck5JYWs0Ymg5dHc?oc=5",
+      "source": "Barron's"
+    },
+    {
+      "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+      "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
+      "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "GameStop s stock drops 13% after the company proposes more than doubling its share count",
+      "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Stellantis Scraps Sale of Canada Plant After Reaching Deal With Government",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGVWNW55akgyZW1CNFlRNk84a19CeEpwa1JhRV9xVVVfQVFSNlI3RnFPcWs1Y1BKRHhPODg4YXNuVm80MGdGc0h1VFZDbzVBdjBaQXFnNkNIdXNlZVUzOUNXWUhkOUktUGVabjJhN1FlVkZseEY3Y0F4ZjUyUTEwdlROUk9KMzBRb09VX21VNWdoRGxWaEw1TVJnalZGN1N4Vml6STkxanFmUE5YRmpvTGtfdDhSb0YwRFE?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "Novatek in Talks With China as Europe’s Russian LNG Ban Looms",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0tkekdKMEdaa0xJNlBpVnYwVTl1RkZzdFJCTFo5R1ZKd0VXeVVzVkMyeEpSeWhFUFFCeTk3UXJ4cFFEN01wZi1CbWRtNTBQNngwdFk3dmF1Ym1feUNidldxa0tSdVVzSzlDbzRWQVFhWHNhQlJ6WW96VEJmclpzY1ZFYWJtY0V6RDVEX2FlYzY1ZVgyQjNtWnMxclhva0ZyclBVX2ZOdEswaFRoRmcyb3J3?oc=5",
       "source": "Bloomberg"
     },
     {
@@ -25,114 +121,18 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0NZU0Y1OXBXMFIwbkdjZUtLX0JEbFdFd2dGS1BrQ3ZFdzNVd2RHa2hGd1FJdnJwbmphaW53UDBDSFd2MGVfdXh2Xy13Y0thMEJra0VpUTI2YzA5MGxvOGloX2ZCS3RyaWwxTW91ZkFUekxSc0FhUUJ6cmU3aDIxOFk5TW5RWE5qX0hQMnFDRXJ1dw?oc=5",
       "source": "Barron's"
-    },
-    {
-      "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-      "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
-      "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Putin’s War Is Coming Home, and Russia Is Struggling to Cope",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZjAtNThPSDd0MThXcURtTHpzWDZGMEZJbmU1VXR3SW9iVW5mUzNOVkVNX2xSMFRlOUwtTEFmTmhiTnd4SWYtYm1tNmMxWUpnYnlwcnU5MkVWbmZZd1VVdnFaUDZrdG5PbFR3SmdtRWt2cEduMHZ1NURESmtnQzUtZ1ljWVZmVmZJUU1fN2NpQzduMGtiM2dhWUY5Q0UzRkpEWUhWZHQ5X2FrdTFNU2FYRlk1RXp0LTlfcGFseE1ZNTNRRlk?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-      "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
-      "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamJmTzRjcFNIOHI5TENJOHN5NV8zVDVJZWVoRWEzOHZFNG1zTHEzV0xwaWZCSGpoU0tmNU1NblpUWXk5alVTNjBSS1o2V29nNFJDbTNqaGZtbjJ5Qm52RTRodndrdF91UFhvbkpzalRGem9ReWpkcHdXemFONXE2bi1WZUl4MTkwdVpEMXhIUERfT3BXaXM0YXNSLUtRMlpuVkdEYldqN0V4VVlvNmplQXBiQQ?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn.",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-      "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
-      "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "‘Dune: Part Three’ Review: A Solemn Saga Returns",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWU1YU1dVaHIzX3BKaTJQMWRaT2gzNEFPNEVFVC1ZZ2Yxb1pUUFM0RV80U3lDTkNmMGVZZTl1Vko0UXlNX2Y5ZHlVZk5mVWc1Mzh5NWVrNmszY2cxYmlKVEdPMkRuU29veWNHcms2MXF1MGhQSXVoWUpsNVdOV3NpR01iSTg5TmVkd1hHMGdzRkRfdUlLVWc?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzgwUFhsakVyRVBZenVfWGZZYXNlbjdadUFDMGlJakZwVTBJOHZFX2M1dXBCMkhhYlozNm42U21HSXlSb2o0a2VldVlod1lNUHd3UmptT056Z3dRSzlobE92RG1zZk9uVVFvT3FfT0hSbzEwRk9jbGhBbnZWVDlYMmJFNEt0aGpYS1JNV01JMjFCYjR5NHpleDNzMlpZWjdBMzkydkdLQWhkbk9oeElNcVdn?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Why CoreWeave, Data Center Stocks Aren’t Rattled by New Senate Bill",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWNOMVhaQzJJeFJxX3BXVEYxQ0lZYk9idVF6Z1BPdUVvclpBM19EMDViSTBwSVZnekYyVkEyMTNGYUNLRlMzTGxxcHJhQ1EwbGIzTkRpaEVYbTR1NzMxT1c2TGxicjFSN3EyNk1ORzQtN3VzbExpWkVwMms4QTc1dmZxMkd2QXpKUW1MZVB2aW9aaTdlTVZ6X3ZCLUYxSjA?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-      "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "American Bar Association Stripped of Ability to Accredit Law Schools",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ09fWm9BM0o5aDY0ZnBNa3Q3NC1JMGoxTkZKaUZITndPZkt1Q2o0MmVOOVMyQjZ6YzNGbTNBclRDUlg5MnpiNFdURlpEU0dKV0oyczRrdVExemNucXVXanNTR2VUZUFOZm9yWjZReDVuV1BVTUdKT0MzMVFNWFUyc3hFWW1Dbkx1SHktNE80eWZIdW85SHBNNnJxU1dycUtSNjBKUFMtRDlSb1UxNDFCRHJmUVR2Zw?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Why the Investment Case for AI Is on Shaky Ground",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3NidGJ2Y0tGbHdsb1hHUHJjOFZmaUo4Q3B5TkdHRmpxYXRUanlUai1Ud21acUc1QzZWbjhyeXZzN0tXTnZPc0s0ZENQN1pWOThJMjRVTkVZaENoVUlUUWRiSmg4alNBR0JtN0NKbHFpeDdTaFpFM0Q2NzQxbnc5bUdaQWtvUFJ6VDhuS25aSU0xRm9yY1FLaGRlaXZHRjl0WWpqVTVaM1o2V0l4bTd5TEpwUkNuNU9WbGtxMkZfdTBhelU3MUxvZA?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Boeing Layoffs Are Symptomatic of Its Issues. What the Stock Needs.",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42UVlYanJhZmxyaUNRRnY3Y0draktFUVQzc185MjY1SVVYUkxXbnNqX2ZzWURCeTBOTWFoNkdKUU5LeXVwWmk2ck1iQkZ2cHRUUFUwMlFXRTFlb3VTb1E5eWdQczJvc3dfdHl5MzZ3SlBJZ0doWUM5ZTBYb3g?oc=5",
-      "source": "Barron's"
     }
   ],
-  "trend_headline": "AI 모멘텀과 빅테크 규제 리스크의 공존",
-  "summary": "TSMC의 급등과 브로드컴의 대규모 자사주 매입으로 AI 인프라 수요는 건재함을 증명했으나, 엔비디아를 둘러싼 규제 및 조사 리스크와 연준의 추가 금리 인상 시그널이 시장의 경계감을 높이고 있습니다.",
+  "trend_headline": "테크주 급락과 안전자산 선호 심화",
+  "summary": "AI 거품 우려와 테크주 중심의 대규모 매도세가 이어지면서 나스닥 선물 하락과 함께 국채 가격이 상승하는 등 위험 회피 심리가 시장을 지배했습니다. 엔비디아는 CEO 복귀 이후의 상승분을 상당 부분 반납했고, 월가에서는 밸류에이션 부담이 가중된 빅테크 피난처에 대한 경고음이 커졌습니다.",
   "key_points": [
-    "TSMC, 강력한 AI 수요 모멘텀에 힘입어 매출 64% 급증",
-    "브로드컴, AI 수요 호조 속 200억 달러 규모 자사주 매입 발표",
-    "엔비디아, 10-Q 공시를 통한 젠슨 황 관련 조사 및 수출 통제 우려 부각"
+    "엔비디아는 CEO 복귀 이후 시가총액이 약 1조 달러 가까이 감소",
+    "테크주 매도세 유입 속 미 국채(Treasuries)는 안전자산 매수세로 가격 상승",
+    "뱅크오브아메리카(BofA), 애플·월마트 등 강세 종목에 대한 리세션 트랩 경고"
   ],
   "sector_hints": [
     "Technology",
-    "Semiconductors",
-    "Financials"
+    "Financials",
+    "Consumer Staples"
   ]
 }

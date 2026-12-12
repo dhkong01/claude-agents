@@ -1,69 +1,57 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "sectors": [
     {
       "name": "Semiconductors",
       "direction": "positive",
-      "score": 7.5,
-      "rationale": "TSMC의 역대 최대 월간 실적(매출 63.5%~64% 급증)과 브로드컴의 200억 달러 자사주 매입을 통해 강력한 AI 인프라 수요가 확인됨. 엔비디아 조사 리스크와 대중국 수출 규제 여파가 상방을 일부 제한하나 전반적인 모멘텀은 긍정적임.",
+      "score": 8.0,
+      "rationale": "TSMC의 11월 매출 급증 및 AI 반도체 관련 견조한 수요가 확인되며 업황 호조세가 지속되고 있습니다.",
       "related_tickers": [
         "TSM",
         "AVGO",
         "NVDA"
       ],
       "source_regions": [
-        "US",
         "ASIA"
       ]
     },
     {
-      "name": "Consumer Discretionary",
+      "name": "Energy",
       "direction": "negative",
-      "score": -4.5,
-      "rationale": "중국 시장 내 가격 및 속도 경쟁 심화로 혼다가 신임 CEO를 발탁하는 등 구조조정에 나섰으며, 소비 침체 및 무역 갈등 영향으로 아시아 내 완성차 및 소비재 기업들의 실적 압박이 가중됨.",
+      "score": -7.0,
+      "rationale": "중동 지역 지정학적 긴장 완화 및 미국-이란 갈등 완화 기대로 국제 유가가 8월 이후 최저치로 하락하여 수익성 악화 우려가 반영되었습니다.",
       "related_tickers": [
-        "HMC",
-        "TM"
+        "XOM",
+        "CVX",
+        "SHEL"
       ],
       "source_regions": [
-        "ASIA"
+        "EU"
       ]
     },
     {
       "name": "Real Estate",
-      "direction": "negative",
-      "score": -5.5,
-      "rationale": "미 연준과 일본은행(BOJ)의 추가 금리 인상 기조로 인한 자금 조달 비용 상승과 함께, 미국의 대중국 반도체 규제 여파로 동남아시아 데이터센터 건설에 제동이 걸리며 악재로 작용함.",
+      "direction": "positive",
+      "score": 6.5,
+      "rationale": "미국 10년물 국채 금리가 급락하면서 자본 조달 비용 하락 기대감이 부동산 및 리츠 자산에 긍정적으로 작용하고 있습니다.",
       "related_tickers": [
-        "EQIX",
-        "DLR"
+        "PLD",
+        "AMT",
+        "EQIX"
       ],
       "source_regions": [
-        "US",
-        "ASIA",
-        "EU"
-      ]
-    },
-    {
-      "name": "Financials",
-      "direction": "neutral",
-      "score": 0.0,
-      "rationale": "미 연준의 추가 금리 인상 시그널은 은행 순이자마진(NIM)에 긍정적일 수 있으나, 유로존의 디지털 유로 도입 합의에 따른 전통 결제망(Visa/Mastercard 등) 입지 약화 우려 및 고물가 지속에 따른 통화정책 부담이 혼재함.",
-      "related_tickers": [
-        "JPM",
-        "V",
-        "MA"
-      ],
-      "source_regions": [
-        "US",
-        "EU"
+        "US"
       ]
     }
   ],
   "conflicting_signals": [
     {
+      "sector": "Consumer Discretionary",
+      "note": "EU의 브렉시트 EV 관세 2년 연기 추진은 유럽 자동차업체에 호재이나, 미국의 중국산 차량 금지 입법 및 한국 청년층 고용·내수 위축은 악재로 작용하여 지역별 호악재가 대립하고 있습니다."
+    },
+    {
       "sector": "Financials",
-      "note": "미국은 금리 인상 시그널이 은행권에 유리하게 작용할 수 있는 반면, 유럽은 디지털 유로 합의로 인한 기존 결제 시스템 의존도 축소 추진 및 고물가 속 금리 인상에 따른 경제 부담이 교차함."
+      "note": "미국 국채 금리 하락에 따른 조달 여건 개선 및 홍콩의 금융 허브 유치 노력은 긍정적이나, 미국 Principal Financial 사이버 사고 및 한국 가계부채 리스크 증대는 부정적 영향으로 엇갈리고 있습니다."
     }
   ]
 }

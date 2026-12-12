@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "indices": {
     "nasdaq": {
-      "price": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03,
+      "price": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 49148.59,
-      "change": -1586.58,
-      "change_pct": -3.13,
+      "price": 48993.88,
+      "change": -154.71,
+      "change_pct": -0.31,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7046.57,
-      "change": -211.5,
-      "change_pct": -2.91,
+      "price": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28,
       "label": "S&P500",
       "region": "US"
     },
@@ -60,12 +60,12 @@
   },
   "breadth": {
     "total": 515,
-    "advancers": 30,
-    "decliners": 485,
-    "unchanged": 0,
-    "adv_pct": 5.8,
+    "advancers": 248,
+    "decliners": 265,
+    "unchanged": 2,
+    "adv_pct": 48.2,
     "coverage": 99.6,
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,26 +73,19 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 25.71,
-    "volatility": "HIGH",
-    "fear_greed": 24.1,
+    "vix": 23.25,
+    "volatility": "NORMAL",
+    "fear_greed": 24.5,
     "fear_greed_rating": "extreme fear",
     "yield2y": 4.78,
-    "yield10y": 4.93,
-    "yield30y": 5.3,
+    "yield10y": 4.88,
+    "yield30y": 5.27,
     "rate_env": "HIGH",
     "dollar_trend": "STRENGTHENING",
     "market_trend": "BEAR",
-    "mfi": 36.3,
+    "mfi": 40.5,
     "mfi_signal": "중립"
   },
-  "guru_insights": [
-    {
-      "name": "Warren Buffett",
-      "insight": "트럼프가 401(k) 내 사모펀드 투자를 허용하는 입장을 보인 반면, 워런 버핏은 이에 반대하는 입장을 나타냈다.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories"
-    }
-  ],
-  "guru_date": "2026-12-11"
+  "guru_insights": [],
+  "guru_date": "2026-12-12"
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "rs90_count": 14,
   "stocks": [
     {
@@ -11,19 +11,19 @@
       "rs_rating": 98.3
     },
     {
-      "ticker": "CRWD",
+      "ticker": "FTNT",
       "rs_rating": 97.6
     },
     {
-      "ticker": "FTNT",
+      "ticker": "CRWD",
       "rs_rating": 96.9
     },
     {
-      "ticker": "REGN",
+      "ticker": "MU",
       "rs_rating": 96.2
     },
     {
-      "ticker": "MU",
+      "ticker": "REGN",
       "rs_rating": 95.6
     },
     {
@@ -39,51 +39,51 @@
       "rs_rating": 93.5
     },
     {
-      "ticker": "ADP",
+      "ticker": "ABNB",
       "rs_rating": 92.8
     },
     {
-      "ticker": "ABNB",
+      "ticker": "ADP",
       "rs_rating": 92.1
     },
     {
-      "ticker": "GILD",
+      "ticker": "ROP",
       "rs_rating": 91.4
     },
     {
-      "ticker": "MAR",
+      "ticker": "IDXX",
       "rs_rating": 90.8
     },
     {
-      "ticker": "IDXX",
+      "ticker": "SHOP",
       "rs_rating": 90.1
     },
     {
-      "ticker": "ROP",
+      "ticker": "MAR",
       "rs_rating": 89.4
+    },
+    {
+      "ticker": "GILD",
+      "rs_rating": 88.7
     },
     {
       "ticker": "CSCO",
       "rs_rating": 88.0
     },
     {
-      "ticker": "CCEP",
+      "ticker": "TXN",
       "rs_rating": 87.3
     },
     {
-      "ticker": "ANET",
+      "ticker": "CCEP",
       "rs_rating": 86.6
     },
     {
-      "ticker": "TXN",
+      "ticker": "ANET",
       "rs_rating": 85.9
     },
     {
-      "ticker": "COST",
-      "rs_rating": 85.2
-    },
-    {
-      "ticker": "AAPL",
+      "ticker": "MPWR",
       "rs_rating": 84.6
     },
     {
@@ -91,44 +91,44 @@
       "rs_rating": 83.9
     },
     {
-      "ticker": "PLTR",
+      "ticker": "COST",
       "rs_rating": 83.2
     },
     {
-      "ticker": "MPWR",
+      "ticker": "AAPL",
       "rs_rating": 82.5
     },
     {
-      "ticker": "GEHC",
+      "ticker": "FAST",
       "rs_rating": 81.8
     },
     {
-      "ticker": "MDLZ",
+      "ticker": "GEHC",
       "rs_rating": 81.1
     },
     {
-      "ticker": "FAST",
+      "ticker": "TLN",
       "rs_rating": 80.4
     },
     {
-      "ticker": "TLN",
+      "ticker": "SNDK",
       "rs_rating": 79.8
     },
     {
-      "ticker": "SHOP",
+      "ticker": "PLTR",
       "rs_rating": 79.1
     },
     {
-      "ticker": "SNDK",
+      "ticker": "CSX",
       "rs_rating": 78.4
     }
   ],
   "portfolio_rs": {
-    "VKTX": 88.7,
-    "MRVL": 66.0,
-    "CRDO": 11.7,
-    "NBIS": 14.4,
-    "RDDT": 12.4,
-    "VRT": 29.6
+    "VKTX": 85.2,
+    "MRVL": 64.6,
+    "CRDO": 13.1,
+    "NBIS": 12.4,
+    "RDDT": 11.7,
+    "VRT": 30.3
   }
 }

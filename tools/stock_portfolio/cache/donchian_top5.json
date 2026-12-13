@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "stocks": [
     {
       "ticker": "ABNB",
@@ -16,7 +16,7 @@
       "pivot": null,
       "sector": "Consumer Cyclical",
       "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 11.0
     },
     {
       "ticker": "SHOP",
@@ -33,7 +33,7 @@
       "pivot": null,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 11.0
     },
     {
       "ticker": "REGN",
@@ -50,7 +50,7 @@
       "pivot": null,
       "sector": "Healthcare",
       "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 11.0
     },
     {
       "ticker": "CSCO",
@@ -67,7 +67,7 @@
       "pivot": null,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 11.0
     },
     {
       "ticker": "PANW",
@@ -84,21 +84,21 @@
       "pivot": null,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 3.0
+      "allocation_pct": 11.0
     }
   ],
   "hedge": {
-    "long_pct": 15,
-    "sqqq_pct": 25,
-    "cash_pct": 60,
-    "per_stock_pct": 3.0,
-    "action": "MAX_DEFENSIVE",
+    "long_pct": 55,
+    "sqqq_pct": 15,
+    "cash_pct": 30,
+    "per_stock_pct": 11.0,
+    "action": "MODERATE_HEDGE",
     "sqqq_active": true,
     "elevated_sectors": [
       "Energy",
       "Semiconductors",
       "Defense"
     ],
-    "reasoning": "Risk 10.0 \u2014 \uadf9\ub2e8 \ubc29\uc5b4. SQQQ 25% + \ud604\uae08 60%. \ub871 \ucd5c\uc18c\ud654. [Energy, Semiconductors, Defense ELEVATED]"
+    "reasoning": "Risk 6.5 \u2014 SQQQ 15% \uc911\ud615 \ud5e4\uc9c0, \ud604\uae08 30% \ubc29\uc5b4. [Energy, Semiconductors, Defense ELEVATED]"
   }
 }

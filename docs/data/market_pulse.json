@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "indices": {
     "nasdaq": {
       "price": 23587.96,
@@ -86,6 +86,13 @@
     "mfi": 40.5,
     "mfi_signal": "중립"
   },
-  "guru_insights": [],
-  "guru_date": "2026-12-12"
+  "guru_insights": [
+    {
+      "name": "Carl Icahn",
+      "insight": "월스트리트의 투자자 칼 아이칸이 흔들리는 제국을 구하기 위해 분투하고 있다.",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1ZXWEdlUWFNMXpIWGlyMnItbGpVdWY0TWt4VlBVbEJuVGl5UnpLQ1ZKcEZzWWFYS2VydG5wVW5TelVMbmZfMzM2YzR5UldkaGJtMkpWZVp2a3VNV1kwa3ZfQkxBTXpGYjVYeU90YUY2aW1CTnpWMU1rd0Nha3QtZjVRbnhNUUs1Q0FzckVHemNpYVdqel9zS3FtUGstTTV5bklGREVnQ0tsTWxNdW13?oc=5"
+    }
+  ],
+  "guru_date": "2026-12-13"
 }

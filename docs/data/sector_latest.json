@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "quarter": "2026-Q4",
   "q_start": "2026-10-01",
   "sectors": [
@@ -164,7 +164,7 @@
   },
   "macro": {
     "phase": "RISK_OFF",
-    "vix": 23.25,
+    "vix": 22.87,
     "yield10y": 4.88,
     "rec_sectors": [
       "Utilities",
@@ -174,7 +174,7 @@
     ]
   },
   "geo_risk": {
-    "risk_score": 6.5,
+    "risk_score": 10.0,
     "risk_level": "HIGH",
     "market_bias": "RISK_OFF"
   }

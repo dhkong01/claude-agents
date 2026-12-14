@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "phase": "RISK_OFF",
   "m_score": 2,
   "signals": {
     "market_trend": "BEAR",
     "market_ret3m": -0.0685,
-    "vix_level": 23.25,
+    "vix_level": 22.87,
     "volatility": "NORMAL",
     "yield10y": 4.88,
     "rate_env": "HIGH",

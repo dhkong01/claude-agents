@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "indices": {
     "nasdaq": {
       "price": 23587.96,
@@ -23,37 +23,37 @@
       "region": "US"
     },
     "kospi": {
-      "price": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36,
+      "price": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53,
+      "price": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 57564.61,
-      "change": -2249.43,
-      "change_pct": -3.76,
+      "price": 58683.56,
+      "change": 1118.95,
+      "change_pct": 1.94,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3629.1,
-      "change": -23.61,
-      "change_pct": -0.65,
+      "price": 3632.58,
+      "change": 3.49,
+      "change_pct": 0.1,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10684.36,
-      "change": -110.74,
-      "change_pct": -1.03,
+      "price": 10748.88,
+      "change": 64.52,
+      "change_pct": 0.6,
       "label": "심천성분",
       "region": "ASIA"
     }
@@ -73,7 +73,7 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 23.25,
+    "vix": 22.87,
     "volatility": "NORMAL",
     "fear_greed": 24.5,
     "fear_greed_rating": "extreme fear",
@@ -86,13 +86,6 @@
     "mfi": 40.5,
     "mfi_signal": "중립"
   },
-  "guru_insights": [
-    {
-      "name": "Carl Icahn",
-      "insight": "월스트리트의 투자자 칼 아이칸이 흔들리는 제국을 구하기 위해 분투하고 있다.",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1ZXWEdlUWFNMXpIWGlyMnItbGpVdWY0TWt4VlBVbEJuVGl5UnpLQ1ZKcEZzWWFYS2VydG5wVW5TelVMbmZfMzM2YzR5UldkaGJtMkpWZVp2a3VNV1kwa3ZfQkxBTXpGYjVYeU90YUY2aW1CTnpWMU1rd0Nha3QtZjVRbnhNUUs1Q0FzckVHemNpYVdqel9zS3FtUGstTTV5bklGREVnQ0tsTWxNdW13?oc=5"
-    }
-  ],
-  "guru_date": "2026-12-13"
+  "guru_insights": [],
+  "guru_date": "2026-12-14"
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "mode": "weekly",
+  "date": "2026-12-14",
+  "mode": "daily",
   "rs_top10": [
     {
       "ticker": "PANW",
@@ -45,37 +45,37 @@
   ],
   "rs90_count": 14,
   "geo_risk": {
-    "date": "2026-12-13",
-    "risk_score": 6.5,
+    "date": "2026-12-14",
+    "risk_score": 10.0,
     "risk_level": "HIGH",
     "market_bias": "RISK_OFF",
-    "high_risk_signals": 1,
-    "medium_risk_signals": 3,
+    "high_risk_signals": 2,
+    "medium_risk_signals": 5,
     "sector_impacts": {
       "Energy": "ELEVATED",
       "Semiconductors": "ELEVATED",
       "Defense": "ELEVATED",
-      "Consumer": "WATCH",
-      "Financials": "WATCH"
+      "Consumer": "WATCH"
     },
     "top_risk_events": [
       "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-      "Trump And Putin Announce Holiday Cease-Fire In Ukraine War"
+      "Born Into Yemen’S War",
+      "Russia Aims To Intensify Sabotage Attacks On Europe, U.K. Defense Chief To Warn"
     ],
     "recommendation": "고위험 국면 (Energy, Semiconductors, Defense 비중 축소). 포지션 축소 및 현금 비중 확대 권장.",
     "hedge": {
-      "long_pct": 55,
-      "sqqq_pct": 15,
-      "cash_pct": 30,
-      "per_stock_pct": 11.0,
-      "action": "MODERATE_HEDGE",
+      "long_pct": 15,
+      "sqqq_pct": 25,
+      "cash_pct": 60,
+      "per_stock_pct": 3.0,
+      "action": "MAX_DEFENSIVE",
       "sqqq_active": true,
       "elevated_sectors": [
         "Energy",
         "Semiconductors",
         "Defense"
       ],
-      "reasoning": "Risk 6.5 — SQQQ 15% 중형 헤지, 현금 30% 방어. [Energy, Semiconductors, Defense ELEVATED]"
+      "reasoning": "Risk 10.0 — 극단 방어. SQQQ 25% + 현금 60%. 롱 최소화. [Energy, Semiconductors, Defense ELEVATED]"
     }
   },
   "vcp_top20": [
@@ -1426,7 +1426,7 @@
       "pivot": null,
       "sector": "Consumer Cyclical",
       "in_both": true,
-      "allocation_pct": 11.0
+      "allocation_pct": 3.0
     },
     {
       "ticker": "SHOP",
@@ -1443,7 +1443,7 @@
       "pivot": null,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 11.0
+      "allocation_pct": 3.0
     },
     {
       "ticker": "REGN",
@@ -1460,7 +1460,7 @@
       "pivot": null,
       "sector": "Healthcare",
       "in_both": true,
-      "allocation_pct": 11.0
+      "allocation_pct": 3.0
     },
     {
       "ticker": "CSCO",
@@ -1477,7 +1477,7 @@
       "pivot": null,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 11.0
+      "allocation_pct": 3.0
     },
     {
       "ticker": "PANW",
@@ -1494,7 +1494,7 @@
       "pivot": null,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 11.0
+      "allocation_pct": 3.0
     }
   ],
   "sqqq_channel": {
@@ -1506,5 +1506,117 @@
     "dist_to_lower_pct": 12.8,
     "channel_width_pct": 39.1,
     "ticker": "SQQQ"
-  }
+  },
+  "price_freshness": {
+    "status": "FRESH",
+    "latest_date": "2026-12-11",
+    "checked_at": "2026-12-14 10:12",
+    "sample": {
+      "SPY": 705.29,
+      "QQQ": 640.57,
+      "NVDA": 127.53
+    }
+  },
+  "tracking": [
+    {
+      "ticker": "ABNB",
+      "current": 189.61,
+      "donchian_upper": 189.58,
+      "donchian_lower": 178.11,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -0.0,
+      "dist_to_lower_pct": 6.1,
+      "channel_width_pct": 6.4
+    },
+    {
+      "ticker": "SHOP",
+      "current": 161.28,
+      "donchian_upper": 154.08,
+      "donchian_lower": 136.86,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -4.5,
+      "dist_to_lower_pct": 15.1,
+      "channel_width_pct": 12.6
+    },
+    {
+      "ticker": "REGN",
+      "current": 1041.1,
+      "donchian_upper": 1060.48,
+      "donchian_lower": 969.6,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 1.9,
+      "dist_to_lower_pct": 6.9,
+      "channel_width_pct": 9.4
+    },
+    {
+      "ticker": "CSCO",
+      "current": 117.58,
+      "donchian_upper": 120.57,
+      "donchian_lower": 97.04,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 2.5,
+      "dist_to_lower_pct": 17.5,
+      "channel_width_pct": 24.2
+    },
+    {
+      "ticker": "PANW",
+      "current": 439.82,
+      "donchian_upper": 471.11,
+      "donchian_lower": 366.76,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 7.1,
+      "dist_to_lower_pct": 16.6,
+      "channel_width_pct": 28.5
+    },
+    {
+      "ticker": "ZS",
+      "current": 257.98,
+      "donchian_upper": 302.75,
+      "donchian_lower": 239.49,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 17.4,
+      "dist_to_lower_pct": 7.2,
+      "channel_width_pct": 26.4
+    },
+    {
+      "ticker": "FTNT",
+      "current": 173.11,
+      "donchian_upper": 184.56,
+      "donchian_lower": 139.48,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 6.6,
+      "dist_to_lower_pct": 19.4,
+      "channel_width_pct": 32.3
+    },
+    {
+      "ticker": "CRWD",
+      "current": 231.4,
+      "donchian_upper": 271.62,
+      "donchian_lower": 217.2,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 17.4,
+      "dist_to_lower_pct": 6.1,
+      "channel_width_pct": 25.1
+    },
+    {
+      "ticker": "MU",
+      "current": 756.75,
+      "donchian_upper": 798.44,
+      "donchian_lower": 646.95,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 5.5,
+      "dist_to_lower_pct": 14.5,
+      "channel_width_pct": 23.4
+    },
+    {
+      "ticker": "AMGN",
+      "current": 472.32,
+      "donchian_upper": 485.35,
+      "donchian_lower": 466.52,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 2.8,
+      "dist_to_lower_pct": 1.2,
+      "channel_width_pct": 4.0
+    }
+  ]
 }

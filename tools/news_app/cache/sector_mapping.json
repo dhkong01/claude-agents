@@ -1,14 +1,42 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sectors": [
     {
       "name": "Semiconductors",
       "direction": "positive",
       "score": 8.5,
-      "rationale": "TSMC의 3분기 글로벌 점유율 74% 달성 및 강력한 매출 호조, 지속적인 글로벌 AI 칩 수요로 인해 성장 기대감이 고조되고 있습니다.",
+      "rationale": "미국 마이크론의 실적 발표 기대감과 대만 TSMC의 압도적인 AI 반도체 시장 점유율(74%), 중국 전기차 업체들의 자체 칩 R&D 투자 확대가 맞물려 글로벌 반도체 생태계 전반에 강력한 상승 모멘텀을 제공하고 있습니다.",
       "related_tickers": [
         "TSM",
+        "MU",
         "NVDA"
+      ],
+      "source_regions": [
+        "US",
+        "ASIA"
+      ]
+    },
+    {
+      "name": "Technology",
+      "direction": "positive",
+      "score": 7.0,
+      "rationale": "오라클의 실적 발표를 앞둔 기대감과 앤트로픽의 나스닥 100 편입, AI 신모델 경쟁 심화가 맞물려 빅테크 및 소프트웨어 분야의 투자 심리를 개선시키고 있습니다.",
+      "related_tickers": [
+        "ORCL",
+        "MSFT"
+      ],
+      "source_regions": [
+        "US"
+      ]
+    },
+    {
+      "name": "Consumer Staples",
+      "direction": "positive",
+      "score": 6.0,
+      "rationale": "일본 정부가 재정 압박에도 불구하고 2년 간의 식품 감세 조치를 통과시킴에 따라 내수 소비 진작과 필수소비재 기업들의 수혜가 기대됩니다.",
+      "related_tickers": [
+        "PG",
+        "COST"
       ],
       "source_regions": [
         "ASIA"
@@ -16,61 +44,37 @@
     },
     {
       "name": "Energy",
-      "direction": "positive",
-      "score": 7.5,
-      "rationale": "중동 지정학적 리스크 가중 및 호르무즈 해협 탱커 피습 등 공급망 불안이 지속되면서 국제 유가 및 에너지 가격 상승을 자극하고 있습니다.",
+      "direction": "neutral",
+      "score": 0.0,
+      "rationale": "BP의 36억 달러 규모 북해 자산 매각 등 전통 에너지 기업의 구조조정과 이탈리아 등 우파 진영의 EU 탄소시장(ETS) 약화 시도로 인한 그린딜 모멘텀 후퇴가 복합적으로 작용하고 있습니다.",
       "related_tickers": [
-        "XOM",
-        "CVX"
+        "BP",
+        "SHEL"
       ],
       "source_regions": [
-        "US"
-      ]
-    },
-    {
-      "name": "Consumer Discretionary",
-      "direction": "negative",
-      "score": -7.0,
-      "rationale": "미국의 가계 비용 부담 증가와 인플레이션 압박, 중국 자동차 시장의 공격적인 할인 경쟁 및 내수 침체로 임의소비재 전반의 내수 압박이 가중되고 있습니다.",
-      "related_tickers": [
-        "TSLA",
-        "AMZN"
-      ],
-      "source_regions": [
-        "US",
-        "ASIA"
+        "EU"
       ]
     },
     {
       "name": "Financials",
-      "direction": "positive",
-      "score": 6.0,
-      "rationale": "영국과 미국의 인플레이션 고착화에 따른 추가 금리 인상 가능성이 예대마진 개선 기대감을 유지시키며, 일본의 토큰화 예금 및 EU의 디지털 유로 도입 합의 등 디지털 금융 전환 모멘텀이 더해지고 있습니다.",
+      "direction": "neutral",
+      "score": -1.0,
+      "rationale": "미국 연준과 영란은행의 추가 금리 인상 가능성은 순이자마진(NIM) 측면에서 긍정적일 수 있으나, 한국의 가계대출 한도 축소 등 유동성 조이기와 영국의 경기 정체(GDP 0%)에 따른 신용 리스크 우려가 상쇄되고 있습니다.",
       "related_tickers": [
         "JPM",
-        "HSBC",
-        "MUFG"
+        "BAC"
       ],
       "source_regions": [
         "US",
         "ASIA",
         "EU"
       ]
-    },
-    {
-      "name": "Industrials",
-      "direction": "negative",
-      "score": -5.5,
-      "rationale": "지정학적 리스크로 인한 공급망 불안과 유가 변동성 확대, 한국의 전력 인프라 부족에 따른 AI 데이터센터 투자 이탈 우려 등이 산업재 성장성을 제약하고 있습니다.",
-      "related_tickers": [
-        "CAT",
-        "GE"
-      ],
-      "source_regions": [
-        "US",
-        "ASIA"
-      ]
     }
   ],
-  "conflicting_signals": []
+  "conflicting_signals": [
+    {
+      "sector": "Financials",
+      "note": "미국과 영국은 추가 금리 인상 전망으로 이자 수익 확대 기대가 있는 반면, 한국의 가계대출 총량 규제로 인한 대출 성장의 제한과 영국의 경기 제자리걸음(GDP 0%)에 따른 자산 건전성 악화 우려가 대립하고 있습니다."
+    }
+  ]
 }

@@ -1,155 +1,185 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "region": "ASIA",
   "countries": {
     "KR": {
       "headlines": [
         {
-          "title": "AI 전력 수요 감당못하는 한국…\"데이터센터 건설 여건 최하위권\"",
+          "title": "우리銀, 신용대출 한도 1억→1000만원…연말 대출 옥죄기",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612136620i",
+          "link": "https://www.hankyung.com/article/202612149162i",
           "source": "한국경제"
         },
         {
-          "title": "\"경제정책, 성장 넘어 국민행복으로\"",
-          "summary": "정부가 지난 5월부터 준비해오던 '2045 중장기 국가발전전략'을 다음달 발표한다. '2045 전략'의 핵심 슬로건은 '행복'으로 결정된 것으로 알려졌다. 13일 관가에 따르면 ..",
-          "link": "https://www.mk.co.kr/news/economy/12233060",
+          "title": "매경·통일연구원 청소년나눔아카데미 졸업식",
+          "summary": "매일경제신문과 통일문화연구원이 14일 서울 강서구의 탈북민 청소년 대안학교인 여명학교에서 '청소년 나눔 아카데미' 제5기 졸업식을 개최했다. 이날 행사에는 라종억 통일문화연구원 이..",
+          "link": "https://www.mk.co.kr/news/economy/12233918",
           "source": "매일경제"
         },
         {
-          "title": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
+          "title": "현대홈쇼핑, 사업·투자 분리…현대백화점 '단일 지주체제' 성큼",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612136369i",
+          "link": "https://www.hankyung.com/article/202612149087g",
           "source": "한국경제"
         },
         {
-          "title": "한국, 높은 취득·상속세에",
-          "summary": "한국이 경제협력개발기구(OECD) 회원국 가운데 전체 세수에서 재산 관련 세금이 차지하는 비중이 3년 연속 가장 높은 것으로 집계됐다. 취득세·증권거래세 등 거래세와 상속·증여세 ..",
-          "link": "https://www.mk.co.kr/news/economy/12233054",
+          "title": "현대해상 오너3세…정경선 사장 승진",
+          "summary": "정몽윤 현대해상 회장의 장남이자 오너 일가 3세인 정경선 현대해상 최고지속가능책임자(CSO)가 사장으로 승진한다. 이석현 대표이사도 사장으로 올라섰다. 14일 현대해상은 정 CSO..",
+          "link": "https://www.mk.co.kr/news/economy/12233915",
           "source": "매일경제"
         },
         {
-          "title": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
+          "title": "1년 만에 공식석상 참석한 쿠팡 로저스 대표…정부와 '관계개선' 시그널",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612136507i",
+          "link": "https://www.hankyung.com/article/202612149116g",
           "source": "한국경제"
         },
         {
-          "title": "정부, 내달 '2045 국가전략' 발표… 5대 중장기 과제 선정",
-          "summary": "정부가 다음달 발표할 '2045 중장기 국가발전전략'의 핵심은 '국민의 행복'이다. 성장의 과실을 모두에게 나눈다는 단기 목표를 달성하되, 중장기적으로는 국민 삶의 질을 실질적으로..",
-          "link": "https://www.mk.co.kr/news/economy/12233055",
+          "title": "기업은 부도·서민은 연체 … 금융권으로 부실 번진다",
+          "summary": "K자형 경기 양극화가 심해지면서 기업과 가계의 부실이 동시에 커지고 있다. 경영 여건이 악화된 기업들은 빚을 갚지 못해 부도 위기에 몰리고, 서민과 취약차주들은 늘어난 이자와 생활..",
+          "link": "https://www.mk.co.kr/news/economy/12233903",
           "source": "매일경제"
         },
         {
-          "title": "BNK금융, 증권·자산운용 등 4개 회사 대표 교체..70년대생 CEO 2명",
+          "title": "미국서 번 돈 한국으로…AI가 재편한 韓·美·대만 '무역 삼각형' [김주완의 글로벌머니 X파일]",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612136511i",
+          "link": "https://www.hankyung.com/article/202612148800i",
           "source": "한국경제"
         },
         {
-          "title": "정부 \"야간 외환거래 늘리면 인센티브\"",
-          "summary": "정부가 야간 외환시장 유동성을 높이기 위해 심야에 외환을 거래하는 금융기관에 인센티브를 주는 방안을 검토한다. 또 해외 투자자들이 국내에 원화 현금계좌를 개설하지 않고도 환전·결제..",
-          "link": "https://www.mk.co.kr/news/economy/12233051",
+          "title": "“다른 은행 찾아야 하나”…우리은행, 15일부터 신용대출 한도 ‘팍’ 줄인다",
+          "summary": "1억원에서 1000만원으로 줄여 ‘마통’도 5000만원→1000만원 축소 “가계대출 총량 관리 기조”우리은행이 연말까지 개인신용대출상품 최대한도를 1000만원으로 축소한다. 14..",
+          "link": "https://www.mk.co.kr/news/economy/12233902",
           "source": "매일경제"
         },
         {
-          "title": "\"제2의 이순채 가보자\"…이번엔 파리바게뜨서 100만뷰 터졌다 [영상]",
+          "title": "덕산네오룩스, 중증·난치질환 어린이 위해 서울아산병원에 5억원 기부",
           "summary": "",
-          "link": "https://www.hankyung.com/article/2026121365227",
+          "link": "https://www.hankyung.com/article/202612148922i",
           "source": "한국경제"
         },
         {
-          "title": "갈등 커진 배달앱 수수료 15% 상한제 연내입법 무산",
-          "summary": "배달 애플리케이션(앱) 수수료 규제 법안의 연내 입법이 사실상 무산됐다. 법안이 발의된 지 1년이 넘도록 국회 정무위원회 법안심사소위원회 문턱조차 넘지 못한 데다 수수료 규제를 둘..",
-          "link": "https://www.mk.co.kr/news/economy/12233050",
+          "title": "[표] 당좌거래정지",
+          "summary": "",
+          "link": "https://www.mk.co.kr/news/economy/12233889",
           "source": "매일경제"
         }
       ],
-      "summary": "AI 전력 인프라 부족과 데이터센터 건설 여건 악화로 마이크로소프트의 대규모 투자가 일본으로 선회할 위기에 직면했으며, 정부는 야간 외환거래 인센티브 검토 등 자본시장 유연화에 나섰습니다."
+      "summary": "우리은행이 연말 가계대출 총량 관리를 위해 신용대출 한도를 1000만원으로 대폭 축소하는 등 금융권의 유동성 조이기가 본격화되었습니다."
     },
     "JP": {
       "headlines": [
         {
-          "title": "Asia's policy rate decisions, G20 in Miami, Sara Duterte's verdict",
+          "title": "BRICS diplomats doubt Miami G20 can produce consensus",
           "summary": "",
-          "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict",
+          "link": "https://asia.nikkei.com/politics/international-relations/brics-diplomats-doubt-miami-g20-can-produce-consensus",
           "source": "Nikkei Asia"
         },
         {
-          "title": "US, China each have an Achilles' heel in the race to dominate AI",
+          "title": "Volkswagen loses $1.25bn Indian tax appeal, threatening investment",
           "summary": "",
-          "link": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai",
+          "link": "https://asia.nikkei.com/business/automobiles/volkswagen-loses-1.25bn-indian-tax-appeal-threatening-investment",
           "source": "Nikkei Asia"
         },
         {
-          "title": "Pakistan seeks Africa-style zero-tariff with China; experts skeptical",
+          "title": "Japanese businessman returns home after serving China spy sentence",
           "summary": "",
-          "link": "https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical",
+          "link": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japanese-businessman-returns-home-after-serving-china-spy-sentence",
           "source": "Nikkei Asia"
         },
         {
-          "title": "Footloose in Chennai: A tour of my hometown",
+          "title": "Nissan courts old-school fans with iconic Skyline reboot to revive brand",
           "summary": "",
-          "link": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-chennai-a-tour-of-my-hometown",
+          "link": "https://asia.nikkei.com/business/automobiles/nissan-courts-old-school-fans-with-iconic-skyline-reboot-to-revive-brand",
           "source": "Nikkei Asia"
         },
         {
-          "title": "Yotel seeks further growth in Asia with its small but stylish rooms",
+          "title": "Vietnam's Sun PhuQuoc Air signs $19.5bn deal for Boeing 777X jets",
           "summary": "",
-          "link": "https://asia.nikkei.com/business/travel-leisure/yotel-seeks-further-growth-in-asia-with-its-small-but-stylish-rooms",
+          "link": "https://asia.nikkei.com/business/transportation/vietnam-s-sun-phuquoc-air-signs-19.5bn-deal-for-boeing-777x-jets",
           "source": "Nikkei Asia"
         },
         {
-          "title": "Mazda touts climate push with toy car made from captured carbon",
+          "title": "Trump-Xi summit may buy time but deeper tensions threaten 2027",
           "summary": "",
-          "link": "https://asia.nikkei.com/business/automobiles/mazda-touts-climate-push-with-toy-car-made-from-captured-carbon",
+          "link": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-xi-summit-may-buy-time-but-deeper-tensions-threaten-2027",
           "source": "Nikkei Asia"
         },
         {
-          "title": "BOJ and Japan banks race to catch up on tokenized deposits",
+          "title": "China's Great Wall Motor shares jump after $625mn 'overseas' tax subsidy",
           "summary": "",
-          "link": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
+          "link": "https://asia.nikkei.com/business/automobiles/china-s-great-wall-motor-shares-jump-after-625mn-overseas-tax-subsidy",
           "source": "Nikkei Asia"
         },
         {
-          "title": "Historic buildings get a makeover on Bangkok's riverfront",
+          "title": "Japan passes 2-year food tax cut as fiscal pressures rise",
           "summary": "",
-          "link": "https://asia.nikkei.com/life-arts/life/historic-buildings-get-a-makeover-on-bangkok-s-riverfront",
+          "link": "https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise",
           "source": "Nikkei Asia"
         },
         {
-          "title": "Japan, Ecuador move toward trade talks as Tokyo expands South American ties",
+          "title": "China-built railway in Malaysia highlights deepening ties, debt concerns",
           "summary": "",
-          "link": "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties",
+          "link": "https://asia.nikkei.com/business/transportation/china-built-railway-in-malaysia-highlights-deepening-ties-debt-concerns",
           "source": "Nikkei Asia"
         },
         {
-          "title": "Well-behaved chatbots may support children, but cannot replace humans",
+          "title": "Vietnam's Viettel eyes global markets with new homegrown weapons",
           "summary": "",
-          "link": "https://asia.nikkei.com/opinion/well-behaved-chatbots-may-support-children-but-cannot-replace-humans",
+          "link": "https://asia.nikkei.com/business/aerospace-defense-industries/vietnam-s-viettel-eyes-global-markets-with-new-homegrown-weapons",
           "source": "Nikkei Asia"
         }
       ],
-      "summary": "미일 간 AI 패권 경쟁 속에서, 일본 은행들과 일본은행(BOJ)은 토큰화 예금 도입 레이스를 가속화하며 금융 디지털 전환에 박차를 가하고 있습니다."
+      "summary": "재정 압박 가중 속에 일본 정부가 2년 간의 식품 감세 조치를 통과시키며 내수 진작과 물가 부담 완화를 도모하고 있습니다."
     },
     "TW": {
       "headlines": [
         {
           "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTg5ajlKWENZWDVqbVBWemlONGZ3QVQ4di1sa3AxWVFJaTZIbEtSY1QtYTRaakc3R2dVMGVYVEFQOHNVOTNtRVBvRTJmeERlbC1uRUM4WUgxVDdrYk10UUstcURzSmRJemJPSTJZU1ZSdDhFMFNSeG8zS3NoSXhIb2dJdUVhTWNTUFNvdXd5YzBFNlB6aTNWVzNJakphaTI1MjJFcjNVQUpEb2ZtRmlQTlc0bXZwX2VTUFRv?oc=5",
           "source": "Google News"
         },
         {
-          "title": "A Taiwan Crisis Means “a $10 Trillion GDP Loss,” per a Hard Fork Guest. TSMC Holders Own That Risk",
+          "title": "Nexstrom deploys 2D semiconductor system at Taiwan's ITRI",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWDNvbmdsUTVsYzNTYnJ0NWZRRU4za3plRXdNTnoydjQyMGd3b1drNU10Z04yOVJoWVNHN3dINzdvRlQtX2Njb1ZXTzRtNVlPSm9EWFF4RVhMaVhuY3lsSmtucGVNdFZfT0M1Z2hQLW5PZE5ES0JwckN5UXdJX0pEbUpVcDJqbDZHUWE1UmtLSHdTZWxvWTU3bVRac1RIMmhsakU4d0c1dTNaVkZCdzBrbWYyZGFxV3RqaFFv?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaXlLcTR5UkVLXzFUNUdSOHdmZ3NBUS1uOGVMYm5zc2xQMm9yaWszODhWTGh5a0xaeDJRMUVSRUN5ZDcyUG9kUHl5YnJkbzhMdXZ0SDdibmFBcmI4WnVXVG5iRHNUeEQyY3l2NmVOek5tLUhURGxxOGxEbHZwb3U4SlFWazhzM0E?oc=5",
           "source": "Google News"
         },
         {
-          "title": "TSMC to keep core operations in Taiwan",
+          "title": "Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RR2YzREZaX3VkWWRCc0hJRXFmOU9oUlIwNk5SMXZaQzNYbkZPYjdTSXhfN1NIeGV5clVJRk5sTHZMajRoNjdwLXZUUVN3SnlGbW5mQmNkcEpXT2UtLVRSUU0yQVpkT2lHNFM4VDloeFVnU2doNFE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRDh1RW1hQklRV0E5RDl3QTZELXpqSFNHUml1bGRtaGpkenFSNEtHaUdPc2hoY3VYUTBOWkNxNi1Xb3U0YnRkVEdGQVdLOUNncWtMQm9OaDNKeXBreS1TVmFJemNGcmVDQ1Q3SU94T191bGgwbUtBQU1TU2MtSnRtUUxOdHhsdVA4ZDdxZDVrUFlfRm5WQ3NnaGY1Z25STkZXQXFfTW9vNA?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "TSMC market share rises to 74%",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43SFdpaDRwNTVDYWVFRUhKWm9WazZKYmRwUmZIbzN2dG52SXJzVUhOS3g4bDhEbnJCLVBHTEp0NGxuSHc1cFRFVVdFd2hDSDhWOUQ5UW9uV1FmeF95Q25HSktQMVp2emhrU0QyRDBNSUF0dXlORFE?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Rumor That Taiwan's Bank of Taiwan Lost NT$10.4 Billion Defending TSMC Goes Viral; Bank of Taiwan Clarifies It Was Client Orders, Not Proprietary Funds",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWllsSEMwc2h6SkRxV1BlYnR3dmVEVjFRYzZDN3dPb3FZRHBiOXQyVURYMnlIcV9pNzFiU1BMMlpwTEpYeGMxYW9LQllFdHN0NC1zbW94YzJrTHI4aFVqMm9jZ2E0RnBqenJRaUN0OGNxbjJDV0E?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Beyond the AI Boom: A Look Ahead to 2027",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYTZlUlFpem1qSHBFVzhiMHhXcEVBM3g4cTl1OGloRkdtQU54c05kS1BhRFo3TTh4QU53NEpVZXhrSktzaXN5dmhYakNqbnlzOGxRMm9WTUJyb2RPY2JEakp4ZUYwTGh0VW5GdjVvaURGdjJiQzl4anBfb0l2dUZCNktHZw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Broadcom's Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor’s Most Scarce Resource Keeps Me Buying",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbFg0N3lFcXBvSlQ1b0VaSmlFZUxhRXJrX0h5UktHeTAwNVF5R0tpQlMwLTJENTYwNi1jMHBmeGNMTHdlVUJWU1dxME9LYU9kRjBOOVpBbk9LeTdha2xpdnd3Y0xWdlVnNkhfRXZya1VLVEJ2cGUycHpxTGZCMHpwdW5rTEVCS3QyUGZOOE55UjVMNUFSWjg0S2VvLUVBcWxOZ2psM3hkR0hhWTQ2ZVZYWHhYelVCLW02cGdsNXlYV0IzTk1RMm9mdnVUSzBmUzFLRF91VENSTFBZQkVVSnEweWd1SFJlYXExdHM0?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Weekly news roundup: Weekly news roundup: Arizona chips cost twice Taiwan's, CXMT ramps HBM3E, Seagate HDDs sold out a year ahead",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc0FkV3FqLTNPd3BSMl9NQTh1SnZmb3dNcnFhWGRlRTdIM3p3LUZET3pMd0VOVzVzTUtwQnRMV0cyeEFZc0Q2N1AweTE1aHJweF8zRGk5RVl2Y1dZTzJjd1pKVzhCc0FkMFp1MFlPS3VNOE1FaUxMWmZDMko5a09hSllpWGxYLWZRcjZSamFvbGF2Y0VPVkZUYWdIZHRGT2ZSWjFmZg?oc=5",
           "source": "Google News"
         },
         {
@@ -159,120 +189,90 @@
           "source": "Google News"
         },
         {
-          "title": "Taiwan Semiconductor Manufacturing Company Limited Reports November 2026 Net Revenue of NT$561.91 billion",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSENia0NFTEQ3VEhLLVFXQVV1NkhrU1hSR3ZlYzQydXJ5cXYzVFc3QzlQZ0t2dUFTdENXbWV0N0FwRmE0SlZUS3ItSVM0emF0ZjUwcFNRRkhjeG9MZndmWjhKXzEwaXRSeTdxdkR3YVlNNXJuYmt5bGxVUHBYZTNPbGhTUDJNV2JQVDl2UTZBQV9DVm5WMERodFVqMzBYeDIyLVF6WTBNZG1XSG1CclU4MFY3RWE4UDFDN0NB?oc=5",
-          "source": "Google News"
-        },
-        {
           "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks",
           "summary": "",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3FKVmxlXzRHZHNOVFFsaUJ1SFVjY0VNdnc5a0llY0djMEZBSjFzSXF5SVctREl6Qi1OQ2o5bmNCUkdPLVdLRUlVdHpoQU1sSXg0VjJUalBkYlNjTWttRTFtcFU3YU9WR1lGeXNMeG0ybTB0OHZTMG5vcEl0Z28xS3B4bWVIZjgwSTVlYlNTVkxPNXpkMERPcUVUbmJtUlpBQ3VHcmlISEZtcW8?oc=5",
           "source": "Google News"
-        },
-        {
-          "title": "Taiwan Semiconductor Is Set Up to Double to $700 in 2027—One Valuation Clue Tells Why",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlBJeTdtVnRzNUlNUlNpY0Fld1hKc0QwaHE5MkpUN1lQQmJvRXVLdV9pcDBmbDNxWGxxU3Nub2t5Tjd2aEJYSmJxa2xwVDl3VG1YcHVxWUhObTJWZmJ3MTdJdFlzdHhrT3NKZzY3ZFV0NUJhblk5RFBWRmJkRU43T1pzaHhzTlJfY29UN1lSR0d6aTZVUm96YllSU0tjS1JfV2ZiSk1pYnpWNnZnNW52NS01U3Mzc1JIZkdpLXM0S1BlYnlYVGZJ?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "Here's How Much $1,000 Invested In Taiwan Semiconductor 20 Years Ago Would Be Worth Today",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbm9zTHI5azdGZ3FqRnd2Ri1Bdl9KaFpoanRzZ3FHR3RnVXpTUHctNnFtSWdDZGpJRklqanV3WWFFcndmS25Gbnl3Z1ZlQTFaNERjQWk3TVd0cUQxQ1A1WFBDSEJIcW9fTm56ckhiU00wYXpKenoxUTIzWTdWTGM1TnkzRXFOUnFRVl8zTFlObEhIcFV1LTFFdGpxOXphQjdtaXN0UlJkLXREbmxRZlluMXcyb21yTnk5VlFUNFBhM1JUTU8wbEcyY3BuTQ?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "TSMC’s November sales jump as AI chip demand stays strong",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUTdQb044OFFuZ25FZHVUYWhUUUR6a0Z2NUhnV2Q1ZWpxQmM0cHJQbEVya1BiN1VFQTZwVGEycGJWN3RsQWtJNEdEekpzdEMyUE8yT1MxUk9WY29EeVZwR3JsRzZzd3lIdGVMbDYwenXSAXZBVV95cUxNSUhydXlMTFlreXNKM3JaaXlTZ1V4dE91dGJkQXMydXFkVUVic19TYVpzbXd4VDRRRGZqWFZNR19oX0kxYnVsYk44LU9lbDNPNkZFTms3QUcwdWp5MDQyZUxwY3BlSzJ0R0NlVXlnY1R5MU5uWGVn?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "TSMC's market share rises to record 74% in Q3",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Qb2FEbW9jaFZyM1FNeGZqR3c1a2pyQmFaTDhDWTFYejZIX3dZd01NUkc5LXJoazBMb09ydl91TlUxZUQ1MzdKa1hFUHV2T1ZwOTJvajZqbw?oc=5",
-          "source": "Google News"
         }
       ],
-      "summary": "TSMC는 11월 강력한 매출 호조와 3분기 74%라는 압도적 시장 점유율을 기록한 가운데, AI 칩 수요 지속에 힘입어 2027년 밸류에이션 상승 기대감이 고조되고 있습니다."
+      "summary": "TSMC가 첨단 HPC 칩 양산과 74%에 달하는 압도적 시장 점유율을 바탕으로 글로벌 인공지능(AI) 반도체 공급망의 중심축임을 재확인했습니다."
     },
     "CN": {
       "headlines": [
         {
-          "title": "Can Hongkong Land’s US$1 billion Landmark overhaul defend its Central rental empire?",
-          "summary": "On Chater Road in Central, a building-sized imitation of an elaborate transit hall wraps around an exterior section of the Landmark mall. The hoarding, which is complete with a Louis Vuitton signature monogram, is a temporary barrier constructed as part of a large-scale renovation of the mall’s luxu",
-          "link": "https://www.scmp.com/business/companies/article/3377816/can-hongkong-lands-us1-billion-landmark-overhaul-defend-its-central-rental-empire",
+          "title": "From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area",
+          "summary": "The closed-door SCMP C-Suite roundtable was held in conjunction with the Chinese Mainland and Hong Kong SAR, China Joint Business Mission to Thailand, co-organised by the Ministry of Commerce of the People’s Republic of China and the Belt and Road Office of the Government of the Hong Kong Special Ad",
+          "link": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377985/apec-action-business-leaders-explore-closer-economic-ties-between-thailand-and-greater-bay-area",
           "source": "SCMP Business"
         },
         {
-          "title": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
-          "summary": "Chinese carmakers, under pressure to meet their full-year sales targets, are doubling down on promotional packages, raising the prospect of a new round of discount wars in an already sluggish market. Major automotive companies from Tesla to Leapmotor were offering interest-free loans, insurance subs",
-          "link": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
+          "title": "HKMA explores extending interbank settlement hours, paving way for longer stock trading",
+          "summary": "The Hong Kong Monetary Authority is exploring extending the operating time of the interbank settlement system, paving the way for potential extension of trading hours of the Hong Kong stock market, several banking sources told the South China Morning Post. The authority is in talks with the banking ",
+          "link": "https://www.scmp.com/business/banking-finance/article/3377975/hkma-explores-extending-interbank-settlement-hours-paving-way-longer-stock-trading",
           "source": "SCMP Business"
         },
         {
-          "title": "Why hotel investors remain bullish on Asia despite surging fuel costs",
-          "summary": "Hotel and hospitality operators are seeing more opportunities in Asia despite higher travel costs amid the US-Israel war on Iran, which has sent fuel prices surging. From Hong Kong-based Swire Hotels, Marriott International and Minor Hotels to Bangkok Dusit Medical Services (BDMS), the region’s tour",
-          "link": "https://www.scmp.com/business/article/3377743/why-hotel-investors-remain-bullish-asia-despite-surging-fuel-costs",
+          "title": "Great Wall Motor’s US$624 million rebate sends shares in Chinese carmakers higher",
+          "summary": "Shares in Hong Kong-listed mainland Chinese carmakers have jumped, spurred by an announcement by Great Wall Motor that it received a massive 4.17 billion yuan (US$624.4 million) rebate from an overseas government. Great Wall, mainland China’s largest sport-utility vehicle (SUV) maker, saw its shares",
+          "link": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
           "source": "SCMP Business"
         },
         {
-          "title": "New York mayor’s tax-the-rich rally gives tailwind to Hong Kong’s wealth ambitions",
-          "summary": "As New York City Mayor Zohran Mamdani took aim at the world’s first trillionaire Elon Musk and rallied mass support for his tax-the-rich plan, Hong Kong is opening its arms to global capital by expanding tax relief on qualifying carried interest for fund managers. Mamdani hosted a “Tax the Rich to C",
-          "link": "https://www.scmp.com/business/money/wealth/article/3377711/new-york-mayors-tax-rich-rally-gives-tailwind-hong-kongs-wealth-ambitions",
+          "title": "Buy Chinese gold miners’ shares, as metal will return to record levels, Goldman Sachs says",
+          "summary": "Shares in major Chinese gold miners listed in Hong Kong are poised to rise, according to Wall Street investment bank Goldman Sachs, which has a bullish view on long-term gold prices and expects more overseas acquisitions to offset domestic headwinds. Gold could climb to US$4,650 an ounce by the end ",
+          "link": "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says",
           "source": "SCMP Business"
         },
         {
-          "title": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
-          "summary": "Hong Kong-founded manufacturing-technology firm Laservall bought three grade-A office units in Kowloon Bay for HK$35.56 million (US$4.5 million), acquiring the space at a discount from a descendant of the founder of Liu Chong Hing Bank as the district suffers the city’s highest office vacancy rate. ",
-          "link": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
+          "title": "In its South Korean venture, China’s Zeekr seeks a spot in the luxury car market",
+          "summary": "This article was first published by The Korea Times in a partnership with the South China Morning Post. South Korea has long been a lucrative market for foreign luxury carmakers, from German stalwarts BMW and Mercedes-Benz to electric vehicle pioneer Tesla – and now China’s Zeekr wants a place in th",
+          "link": "https://www.scmp.com/business/china-evs/article/3377955/its-south-korean-venture-chinas-zeekr-seeks-spot-luxury-car-market",
           "source": "SCMP Business"
         },
         {
-          "title": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
-          "summary": "As mainland China’s box office sharply declined over the last two months, cinemas have turned to a new income stream by screening live NBA games on the big screen, with plans to also feature Christmas Day matchups, the All‑Star Game, playoffs and the finals. Chinese sports platform Migu, together wi",
-          "link": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump",
+          "title": "China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange",
+          "summary": "The delisting of Evergrande Auto from the Hong Kong stock exchange on Monday marks another step in its parent company’s retreat from the capital markets, but the scars of its collapse remain as liquidation proceedings and debt-recovery efforts continue. The company, officially known as China Evergra",
+          "link": "https://www.scmp.com/business/companies/article/3377883/china-evergrandes-long-unravelling-continues-ev-unit-kicked-hong-kong-exchange",
           "source": "SCMP Business"
         },
         {
-          "title": "Who wins a place on China’s C929? For Comac, supplier quality beats origin",
-          "summary": "Chinese suppliers who missed the boat on the C919 programme are eager to get on board the C929 widebody jetliner project, riding the tailwind of Beijing’s push for greater aviation self-sufficiency. But industry insiders say the country’s leading planemaker will continue to source the best products ",
-          "link": "https://www.scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin",
+          "title": "Fall of the ‘aristocrats’: how surging supply sank China’s luxury fruit prices",
+          "summary": "Profits at the blueberry grower where Chen Canling works have fallen by more than 30 per cent over the past three years. “Domestic demand has peaked and supply is saturated,” said the sales director, whose company produces more than 3,000 tonnes of blueberries annually in southwestern China’s Yunnan",
+          "link": "https://www.scmp.com/economy/china-economy/article/3377035/fall-aristocrats-how-surging-supply-sank-chinas-luxury-fruit-prices",
           "source": "SCMP Business"
         },
         {
-          "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-          "summary": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing Chinese open-weight AI models in the United States. Ryan Lee, open-source lead at Shan",
-          "link": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+          "title": "China’s Li Auto doubles down on in-house chip R&D as US curbs exports",
+          "summary": "Chinese electric vehicle (EV) maker Li Auto has vowed to double down on investing in in-house self-driving chips, aiming for greater supply chain independence for its global expansion amid tightening US export controls. After officially launching its self-designed MACH M100 chip for autonomous drivi",
+          "link": "https://www.scmp.com/business/china-evs/article/3377815/chinas-li-auto-doubles-down-house-chip-rd-us-curbs-exports",
           "source": "SCMP Business"
         },
         {
-          "title": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
-          "summary": "Hong Kong’s initial public offering (IPO) issuers should get more opportunities next year as investor interest spreads from AI technology into a wider range of sectors, according to UBS. The Swiss bank expects IPOs in Hong Kong to raise HK$300 billion to HK$350 billion in 2027, slightly below the ro",
-          "link": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
+          "title": "With high interest rates likely to persist, how will Asia-Pacific Reits fare next year?",
+          "summary": "While Asia’s real estate investment trusts (Reits) are likely to encounter more challenges next year, with higher interest rates in many markets, analysts say there are some bright spots and an upside in the sector. An index compiled by British, European and American organisations – the FTSE EPRA Na",
+          "link": "https://www.scmp.com/business/article/3377751/high-interest-rates-likely-persist-how-will-asia-pacific-reits-fare-next-year",
           "source": "SCMP Business"
         },
         {
-          "title": "Hong Kong taps London bullion standards as gold hub ambitions gather pace",
-          "summary": "Hong Kong’s new gold clearing system will use London’s benchmark list of accredited refiners in managing its own register, embedding international standards into its infrastructure as the city pushes to become a global bullion hub. Hong Kong Precious Metals Central Clearing Company Limited (HKPMCC) ",
-          "link": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+          "title": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
+          "summary": "China has summoned representatives of General Motors (GM) and other US carmakers over proposed legislation that would bar Chinese-linked vehicles from the American market, in a move that analysts say serves as a ‘verbal warning’ on bilateral trade ties. A ministry spokesperson said on Saturday that ",
+          "link": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
           "source": "SCMP Business"
         }
       ],
-      "summary": "중국 자동차 업계가 연간 판매 목표 달성을 위해 공격적인 판촉과 우회 할인 경쟁에 돌입한 한편, 상하이 및 홍콩 시장에서는 박스오피스 침체 속 대안 수익원 발굴과 자본 유치 노력이 이어지고 있습니다."
+      "summary": "미국의 대중국 수출 통제 강화에 대응해 리오토 등 주요 전기차 업체들이 자체 칩 연구개발(R&D) 투자를 대폭 확대하며 공급망 자립을 서두르고 있습니다."
     }
   },
-  "trend_headline": "AI 인프라 한계와 전력난이 가른 아시아 팹·데이터센터 지형도",
-  "summary": "한국이 AI 데이터센터 건설 여건과 전력 부족 문제로 글로벌 빅테크 투자를 일본에 빼앗길 위기에 놓인 반면, 대만 TSMC는 압도적인 AI 칩 수요를 바탕으로 고공행진을 지속하고 있습니다. 동시에 일본은 디지털 금융 인프라 확장에 속도를 내고 중국은 내수 침체 속 산업 전반의 자구책 마련에 분주한 하루였습니다.",
+  "trend_headline": "금융 조이기와 AI 칩 공급망 독립 가속화",
+  "summary": "한국의 가계대출 옥죄기와 중국 전기차 업계의 자체 칩 개발 가속화가 맞물린 하루였습니다. 대만은 TSMC의 압도적인 AI 반도체 생산 능력을 과시했고, 일본은 재정 압박 속 식품 감세 조치를 단행하며 각국이 대내외 리스크 관리와 기술 자립에 총력을 기울이는 모습입니다.",
   "cross_country_themes": [
-    "AI Infrastructure & Power Demand",
-    "Semiconductors & Big Tech Supply Chain"
+    "AI 반도체 생태계",
+    "금융 및 유동성 리스크 관리",
+    "공급망 자립화"
   ],
   "sector_hints": [
     "Semiconductors",
-    "Data Centers",
-    "Automotive",
-    "Financial Services"
+    "Banking",
+    "Automotive"
   ]
 }

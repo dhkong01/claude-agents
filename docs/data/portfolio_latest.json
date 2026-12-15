@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "total_cost": 112695,
   "next_rebalance": "2026-08-21",
   "holdings": [
@@ -7,48 +7,48 @@
       "ticker": "VKTX",
       "shares": 350,
       "avg_cost": 33.48,
-      "price": 38.15,
-      "value": 13352.5,
+      "price": 40.66,
+      "value": 14231.91,
       "cost": 11718.0
     },
     {
       "ticker": "MRVL",
       "shares": 120,
       "avg_cost": 236.6,
-      "price": 148.86,
-      "value": 17863.2,
+      "price": 153.38,
+      "value": 18406.2,
       "cost": 28392.0
     },
     {
       "ticker": "CRDO",
       "shares": 100,
       "avg_cost": 250,
-      "price": 88.39,
-      "value": 8839.0,
+      "price": 87.43,
+      "value": 8743.0,
       "cost": 25000
     },
     {
       "ticker": "NBIS",
       "shares": 100,
       "avg_cost": 225.85,
-      "price": 84.29,
-      "value": 8429.0,
+      "price": 87.22,
+      "value": 8722.0,
       "cost": 22585.0
     },
     {
       "ticker": "RDDT",
       "shares": 50,
       "avg_cost": 200,
-      "price": 94.78,
-      "value": 4739.0,
+      "price": 94.32,
+      "value": 4716.0,
       "cost": 10000
     },
     {
       "ticker": "VRT",
       "shares": 50,
       "avg_cost": 300,
-      "price": 172.29,
-      "value": 8614.5,
+      "price": 172.94,
+      "value": 8647.0,
       "cost": 15000
     }
   ]

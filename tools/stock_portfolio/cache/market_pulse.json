@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "indices": {
     "nasdaq": {
-      "price": 23587.96,
-      "change": 253.62,
-      "change_pct": 1.09,
+      "price": 23391.21,
+      "change": 82.46,
+      "change_pct": 0.35,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 48993.88,
-      "change": -154.71,
-      "change_pct": -0.31,
+      "price": 48111.88,
+      "change": -387.67,
+      "change_pct": -0.8,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7066.17,
-      "change": 19.6,
-      "change_pct": 0.28,
+      "price": 6968.78,
+      "change": -15.8,
+      "change_pct": -0.23,
       "label": "S&P500",
       "region": "US"
     },
@@ -60,12 +60,12 @@
   },
   "breadth": {
     "total": 515,
-    "advancers": 248,
-    "decliners": 265,
-    "unchanged": 2,
-    "adv_pct": 48.2,
+    "advancers": 150,
+    "decliners": 364,
+    "unchanged": 1,
+    "adv_pct": 29.1,
     "coverage": 99.6,
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-15",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,17 +73,17 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 22.87,
-    "volatility": "NORMAL",
-    "fear_greed": 24.5,
+    "vix": 25.41,
+    "volatility": "HIGH",
+    "fear_greed": 23.1,
     "fear_greed_rating": "extreme fear",
-    "yield2y": 4.78,
-    "yield10y": 4.88,
-    "yield30y": 5.27,
+    "yield2y": 4.74,
+    "yield10y": 4.86,
+    "yield30y": 5.26,
     "rate_env": "HIGH",
     "dollar_trend": "STRENGTHENING",
     "market_trend": "BEAR",
-    "mfi": 40.5,
+    "mfi": 32.4,
     "mfi_signal": "중립"
   }
 }

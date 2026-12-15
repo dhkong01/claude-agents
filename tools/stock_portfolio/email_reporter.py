@@ -19,8 +19,8 @@ def load_config() -> dict:
             "email_config.json 없음.\n"
             "아래 내용으로 파일 생성 후 실제 값으로 채우세요:\n"
             '{\n  "smtp_server": "smtp.gmail.com",\n  "smtp_port": 587,\n'
-            '  "sender": "yrlokdh@gmail.com",\n  "password": "앱 비밀번호 16자리",\n'
-            '  "recipient": "yrlokdh@gmail.com"\n}'
+            '  "sender": "your-email@example.com",\n  "password": "앱 비밀번호 16자리",\n'
+            '  "recipient": "your-email@example.com"\n}'
         )
     return json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
 

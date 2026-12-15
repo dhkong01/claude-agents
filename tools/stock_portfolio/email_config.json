@@ -1,7 +1,7 @@
 {
   "smtp_server": "smtp.gmail.com",
   "smtp_port": 587,
-  "sender": "yrlokdh@gmail.com",
+  "sender": "your-email@example.com",
   "password": "여기에_구글_앱_비밀번호_16자리_입력",
-  "recipient": "yrlokdh@naver.com"
+  "recipient": "your-email@example.com"
 }

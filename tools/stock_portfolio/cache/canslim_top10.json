@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "analyzed": 139,
   "top10": [
     {
@@ -16,30 +16,48 @@
       },
       "sector": "Technology",
       "industry": "Software - Application",
-      "market_cap": 219416330240,
-      "price": 170.55,
+      "market_cap": 216804687872,
+      "price": 168.52,
       "rs_rating": 94.2
     },
     {
-      "ticker": "REGN",
-      "canslim_score": 61,
+      "ticker": "CSCO",
+      "canslim_score": 64,
       "scores": {
         "C": 10,
         "A": 10,
-        "N": 10,
-        "S": 4,
+        "N": 7,
+        "S": 10,
         "L": 10,
         "I": 10,
         "M": 7
       },
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "market_cap": 106204741632,
-      "price": 1026.65,
-      "rs_rating": 95.5
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "market_cap": 466943574016,
+      "price": 118.44,
+      "rs_rating": 91.4
     },
     {
-      "ticker": "CSCO",
+      "ticker": "FTNT",
+      "canslim_score": 61,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 4,
+        "S": 10,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "market_cap": 126076198912,
+      "price": 171.6,
+      "rs_rating": 96.9
+    },
+    {
+      "ticker": "REGN",
       "canslim_score": 61,
       "scores": {
         "C": 10,
@@ -50,11 +68,29 @@
         "I": 10,
         "M": 7
       },
-      "sector": "Technology",
-      "industry": "Communication Equipment",
-      "market_cap": 471989878784,
-      "price": 119.72,
-      "rs_rating": 91.4
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "market_cap": 104529920000,
+      "price": 1010.46,
+      "rs_rating": 95.5
+    },
+    {
+      "ticker": "ABNB",
+      "canslim_score": 61,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 7,
+        "S": 7,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "market_cap": 107485200384,
+      "price": 180.12,
+      "rs_rating": 90.0
     },
     {
       "ticker": "PANW",
@@ -70,45 +106,9 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 362882007040,
-      "price": 442.0,
+      "market_cap": 360944467968,
+      "price": 439.64,
       "rs_rating": 99.0
-    },
-    {
-      "ticker": "FTNT",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 4,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "market_cap": 126300282880,
-      "price": 171.905,
-      "rs_rating": 96.9
-    },
-    {
-      "ticker": "ABNB",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 7,
-        "S": 4,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Consumer Cyclical",
-      "industry": "Travel Services",
-      "market_cap": 109335109632,
-      "price": 183.22,
-      "rs_rating": 90.0
     },
     {
       "ticker": "MU",
@@ -124,27 +124,27 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 878257569792,
-      "price": 773.84,
+      "market_cap": 843551277056,
+      "price": 743.26,
       "rs_rating": 97.6
     },
     {
-      "ticker": "AMGN",
+      "ticker": "ANET",
       "canslim_score": 55,
       "scores": {
-        "C": 7,
-        "A": 7,
-        "N": 10,
-        "S": 4,
-        "L": 10,
+        "C": 10,
+        "A": 10,
+        "N": 4,
+        "S": 7,
+        "L": 7,
         "I": 10,
         "M": 7
       },
-      "sector": "Healthcare",
-      "industry": "Drug Manufacturers - General",
-      "market_cap": 253325066240,
-      "price": 468.43,
-      "rs_rating": 94.8
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "market_cap": 240652877824,
+      "price": 190.48,
+      "rs_rating": 87.2
     },
     {
       "ticker": "COST",
@@ -160,8 +160,8 @@
       },
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
-      "market_cap": 453189599232,
-      "price": 1021.155,
+      "market_cap": 449042284544,
+      "price": 1011.81,
       "rs_rating": 83.1
     },
     {
@@ -178,8 +178,8 @@
       },
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
-      "market_cap": 118490587136,
-      "price": 103.93,
+      "market_cap": 117316288512,
+      "price": 102.9,
       "rs_rating": 81.0
     }
   ]

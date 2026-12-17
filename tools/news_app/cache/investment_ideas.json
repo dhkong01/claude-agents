@@ -1,143 +1,132 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "horizons": {
     "1w": [
       {
-        "theme": "유럽 자동차 규제 완화 및 자율주행 승인 모멘텀",
+        "theme": "AI 버블 우려 완화와 테크 단기 랠리",
         "sectors": [
-          "Consumer Discretionary"
+          "Technology",
+          "Semiconductors"
         ],
         "tickers": [
-          "TSLA"
+          "JBL",
+          "TSM"
         ],
-        "rationale": "유럽의회의 내연기관 판매 금지 조치 완화 합의와 테슬라 자율주행 시스템의 EU 27개국 승인 획득으로 자동차 섹터 단기 모멘텀 형성.",
-        "risk": "유럽 내 완성차 업체 간 가격 경쟁 심화 및 승인 이행 지연",
+        "rationale": "주요 기술 딜 타결과 Jabil의 AI 관련 매출 92% 성장 전망으로 AI 버블 우려가 완화되며 단기 기술주 모멘텀 지속 기대.",
+        "risk": "엔비디아의 미 규제 및 경영진 이슈로 인한 종목별 단기 변동성 확대",
         "conviction": "high"
       },
       {
-        "theme": "오라클 실적과 AI 인프라 단기 변동성",
+        "theme": "카타르 LNG 재개에 따른 천연가스 변동성 완화",
         "sectors": [
-          "Technology"
+          "Energy"
         ],
         "tickers": [
-          "ORCL",
-          "NVDA",
-          "QQQ"
+          "SHEL",
+          "TTE"
         ],
-        "rationale": "오라클 호실적으로 AI 수요 기대감이 높으나 미국 PPI 고물가 압력 및 CAPEX 한계 경고로 단기 변동성 확대 경계.",
-        "risk": "미국 도매물가 지속 상승에 따른 거시 투자심리 급냉",
+        "rationale": "카타르의 LNG 수출 유닛 가동 재개 소식으로 공급난 우려가 해소되어 단기 에너지 가격 하락 압력으로 작용.",
+        "risk": "호르무즈 해협 지정학 리스크 재부각에 따른 가스 가격 재급등",
         "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "에너지 자산 재편 및 자본 효율화",
+        "theme": "아시아 금융 섹터 NIM 축소 및 신용 리스크",
         "sectors": [
-          "Energy"
+          "Financials"
         ],
         "tickers": [
-          "BP",
-          "SHEL"
+          "055550.KS",
+          "105560.KS"
         ],
-        "rationale": "BP의 북해 사업부 매각 등 유럽 에너지 기업들의 비핵심 자산 매각과 포트폴리오 효율화 모멘텀 지속.",
-        "risk": "국제 유가 급락 및 지정학적 리스크 변화",
-        "conviction": "high"
+        "rationale": "중국 10년물 국채 금리 사상 최저치 경신으로 인한 NIM 축소 압력과 한국 시중은행 가계 마이너스통장 소진율 급증에 따른 단기 자금 경색 부담.",
+        "risk": "중국 정부의 기습적 부양책으로 인한 국채 금리 반등 가능성",
+        "conviction": "medium"
       },
       {
-        "theme": "도매 물가 상승에 따른 산업재 부담",
+        "theme": "글로벌 AI 인프라 부품 공급망 모멘텀",
         "sectors": [
-          "Industrials"
+          "Technology"
         ],
         "tickers": [
-          "CAT",
-          "GE"
+          "JBL",
+          "6981.T"
         ],
-        "rationale": "미국 도매물가 보고서상 산업 장비 및 자본재 부문 인플레이션 압력이 지속되어 단기 마진 압박 요인으로 작용.",
-        "risk": "인프라 자본 지출 연기 및 투자 철회",
-        "conviction": "medium"
+        "rationale": "중국의 AI 투자 4배 급증 및 일본 전자부품 기업들의 AI 에이전트 수혜로 AI 하드웨어 자금 유입 가속화.",
+        "risk": "글로벌 빅테크 기업들의 CAPEX 집행 속도 조절",
+        "conviction": "high"
       }
     ],
     "3m": [
       {
-        "theme": "AI 인프라 투자 지속성 및 반도체 실적 검증",
+        "theme": "EU-인도 무역 협정에 따른 유럽 산업재 수혜",
         "sectors": [
-          "Technology"
+          "Industrials"
         ],
         "tickers": [
-          "TSM",
-          "NVDA"
+          "SIE.DE",
+          "AIR.PA"
         ],
-        "rationale": "TSMC 실적 호조에도 아시아 시장의 AI 회의론 고조 등 온도차가 존재하며, 분기 실적 시즌을 통해 AI CAPEX 지속 가능성 검증 진행.",
-        "risk": "빅테크 기업들의 AI 관련 설비투자 하향 조정",
-        "conviction": "medium"
+        "rationale": "EU와 인도의 역사적 FTA 체결로 수입품 96.6% 관세 제거 및 연간 40억 유로 관세 절감이 유럽 주요 제조·산업재 실적에 유의미한 모멘텀 제공.",
+        "risk": "FTA 최종 비준 지연 및 글로벌 무역 분쟁 재발",
+        "conviction": "high"
       },
       {
-        "theme": "고물가 지속에 따른 부동산 투자 심리 위축",
+        "theme": "유럽 완성차 및 공급망 자금 경색 위험",
         "sectors": [
-          "Real Estate"
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "VNQ"
+          "STLA"
         ],
-        "rationale": "미국 고물가 압력 장기화와 내수 경기 둔화 우려, 보유세 부담 가시화 등으로 부동산 섹터 내 자금 유입 약세 지속.",
-        "risk": "중앙은행의 예상을 상회하는 빠른 금리 인하",
-        "conviction": "high"
+        "rationale": "스텔란티스의 공장 생산 중단 및 부품사 대금 지불 연기 이슈가 분기 실적 악화 및 관련 공급망 전반의 리퀴디티 리스크로 발전.",
+        "risk": "유럽연합 차원의 완성차 산업 구제책 발표",
+        "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "글로벌 반도체 공급망 재편 및 아시아 수출 방어",
+        "theme": "반도체 대미 팹 투자를 통한 글로벌 공급망 재편",
         "sectors": [
-          "Technology"
+          "Semiconductors"
         ],
         "tickers": [
-          "TSM"
+          "TSM",
+          "005930.KS"
         ],
-        "rationale": "미-중 갈등과 반도체 주도권 방어를 위한 각국의 경쟁 속에 아시아 주요 반도체 수출 공급망의 구조적 재편 가속화.",
-        "risk": "글로벌 IT 수요 둔화 및 추가 지정학적 규제",
+        "rationale": "TSMC와 삼성전자의 미국 텍사스 첨단 팹 및 패키징 대규모 투자로 중장기 구조적 설비 확장과 대미 공급망 안착 가속화.",
+        "risk": "미국 텍사스 팹 가동 시점 지연 및 높은 인건비 부담",
         "conviction": "high"
-      },
-      {
-        "theme": "에너지 기업 포트폴리오 최적화 및 구조적 체질 개선",
-        "sectors": [
-          "Energy"
-        ],
-        "tickers": [
-          "BP",
-          "SHEL"
-        ],
-        "rationale": "전통 에너지 자산 매각 및 고수익 중심 구조 개편이 6개월 이상 중기 관점에서 자본 수익률 개선을 견인.",
-        "risk": "친환경 전환 규제 강화에 따른 비용 증가",
-        "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "자율주행 및 모빌리티 규제 패러다임 전환",
+        "theme": "AI 기술 패러다임 전환과 첨단 기술 인프라 확장",
         "sectors": [
-          "Consumer Discretionary",
-          "Technology"
+          "Technology",
+          "Semiconductors"
         ],
         "tickers": [
-          "TSLA",
-          "QQQ"
+          "NVDA",
+          "TSM",
+          "JBL"
         ],
-        "rationale": "유럽 등 주요 지역의 규제 유연화 및 자율주행 승인을 시작으로 글로벌 모빌리티 산업의 거시적 패러다임 전환 가속.",
-        "risk": "자율주행 기술 관련 안전성 이슈 및 상용화 법안 지연",
+        "rationale": "거시적 AI 기술 전환 국면에서 규제 리스크를 극복하고 글로벌 첨단 반도체 및 AI 인프라 투자의 장기 구조적 성장세 지속.",
+        "risk": "미·중 기술 안보 갈등 심화 및 거시 경제 침체에 따른 IT CAPEX 축소",
         "conviction": "high"
       },
       {
-        "theme": "고물가·고금리 고착화에 따른 산업 자본재 레짐 변화",
+        "theme": "중국 매크로 레짐 변화에 따른 금융 환경 재편",
         "sectors": [
-          "Industrials",
-          "Real Estate"
+          "Financials"
         ],
         "tickers": [
-          "CAT",
-          "VNQ"
+          "105560.KS",
+          "055550.KS"
         ],
-        "rationale": "지속적인 인플레이션 압력과 통화정책 고금리 유지 가능성이 기업 자본비용 평가 구조와 실물 자산 가치 산정 레짐의 근본적 변화 유발.",
-        "risk": "글로벌 경제의 급격한 리세션 돌입에 따른 정책 피벗",
+        "rationale": "중국의 사상 최저 금리 및 안전자산 선호 극단화가 장기화되면서 아시아 은행권의 수익성 모델 개편 필요성 증대.",
+        "risk": "중국 경제의 구조적 부양 성공으로 인한 금리 상승 사이클 전환",
         "conviction": "medium"
       }
     ]

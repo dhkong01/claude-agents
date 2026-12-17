@@ -1,93 +1,93 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "quarter": "2026-Q4",
   "q_start": "2026-10-01",
   "sectors": [
     {
       "sector": "Consumer Staples",
       "etf": "XLP",
-      "qtd": 10.86,
-      "week1": -3.19,
+      "qtd": 9.2,
+      "week1": -2.44,
       "rank": 1,
-      "status": "과열"
-    },
-    {
-      "sector": "Healthcare",
-      "etf": "XLV",
-      "qtd": 7.34,
-      "week1": -3.62,
-      "rank": 2,
       "status": "강세"
     },
     {
       "sector": "Real Estate",
       "etf": "XLRE",
-      "qtd": 7.03,
-      "week1": -1.2,
+      "qtd": 7.57,
+      "week1": 0.9,
+      "rank": 2,
+      "status": "강세"
+    },
+    {
+      "sector": "Healthcare",
+      "etf": "XLV",
+      "qtd": 6.1,
+      "week1": -1.84,
       "rank": 3,
       "status": "강세"
     },
     {
       "sector": "Utilities",
       "etf": "XLU",
-      "qtd": 6.22,
-      "week1": -3.59,
+      "qtd": 5.75,
+      "week1": -2.15,
       "rank": 4,
       "status": "강세"
     },
     {
       "sector": "Consumer Disc.",
       "etf": "XLY",
-      "qtd": 6.08,
-      "week1": -1.5,
+      "qtd": 4.15,
+      "week1": -0.9,
       "rank": 5,
       "status": "강세"
     },
     {
-      "sector": "Materials",
-      "etf": "XLB",
-      "qtd": 1.15,
-      "week1": -3.97,
-      "rank": 6,
-      "status": "중립"
-    },
-    {
       "sector": "Financials",
       "etf": "XLF",
-      "qtd": 0.37,
-      "week1": -4.81,
-      "rank": 7,
-      "status": "중립"
+      "qtd": -0.54,
+      "week1": -2.74,
+      "rank": 6,
+      "status": "약세"
     },
     {
       "sector": "Communication",
       "etf": "XLC",
-      "qtd": -0.99,
-      "week1": -2.61,
+      "qtd": -1.04,
+      "week1": -0.67,
+      "rank": 7,
+      "status": "약세"
+    },
+    {
+      "sector": "Materials",
+      "etf": "XLB",
+      "qtd": -1.24,
+      "week1": -3.64,
       "rank": 8,
       "status": "약세"
     },
     {
       "sector": "Industrials",
       "etf": "XLI",
-      "qtd": -3.85,
-      "week1": -2.77,
+      "qtd": -5.05,
+      "week1": -1.44,
       "rank": 9,
       "status": "약세"
     },
     {
       "sector": "Energy",
       "etf": "XLE",
-      "qtd": -7.05,
-      "week1": -6.99,
+      "qtd": -8.79,
+      "week1": -7.44,
       "rank": 10,
       "status": "약세"
     },
     {
       "sector": "Technology",
       "etf": "XLK",
-      "qtd": -22.56,
-      "week1": -3.99,
+      "qtd": -20.86,
+      "week1": 1.52,
       "rank": 11,
       "status": "약세"
     }
@@ -164,8 +164,8 @@
   },
   "macro": {
     "phase": "RISK_OFF",
-    "vix": 24.25,
-    "yield10y": 4.86,
+    "vix": 23.77,
+    "yield10y": 4.89,
     "rec_sectors": [
       "Utilities",
       "Consumer Staples",

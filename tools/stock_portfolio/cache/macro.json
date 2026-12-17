@@ -4,16 +4,16 @@
   "m_score": 2,
   "signals": {
     "market_trend": "BEAR",
-    "market_ret3m": NaN,
-    "vix_level": 24.25,
+    "market_ret3m": -0.0884,
+    "vix_level": 23.77,
     "volatility": "NORMAL",
-    "yield10y": 4.86,
+    "yield10y": 4.89,
     "rate_env": "HIGH",
-    "yield30y": 5.24,
-    "yield2y": 4.72,
-    "fear_greed_score": 22.1,
+    "yield30y": 5.3,
+    "yield2y": 4.67,
+    "fear_greed_score": 22.6,
     "fear_greed_rating": "extreme fear",
-    "dollar_trend": "FLAT"
+    "dollar_trend": "STRENGTHENING"
   },
   "recommended_sectors": [
     "Utilities",

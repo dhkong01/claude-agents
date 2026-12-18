@@ -1,133 +1,135 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "horizons": {
     "1w": [
       {
-        "theme": "AI 버블 우려 완화와 테크 단기 랠리",
+        "theme": "엔비디아 AI 생태계 확장 및 대형 계약 모멘텀",
         "sectors": [
-          "Technology",
           "Semiconductors"
         ],
         "tickers": [
-          "JBL",
-          "TSM"
+          "NVDA",
+          "MU"
         ],
-        "rationale": "주요 기술 딜 타결과 Jabil의 AI 관련 매출 92% 성장 전망으로 AI 버블 우려가 완화되며 단기 기술주 모멘텀 지속 기대.",
-        "risk": "엔비디아의 미 규제 및 경영진 이슈로 인한 종목별 단기 변동성 확대",
+        "rationale": "엔비디아의 신규 클라우드 제휴 및 130억 달러 규모 허깅페이스 계약 발표로 AI 반도체 단기 투심 급반등.",
+        "risk": "마이크론의 향후 실적 가이던스 우려로 인한 매물 소화 진통.",
         "conviction": "high"
       },
       {
-        "theme": "카타르 LNG 재개에 따른 천연가스 변동성 완화",
+        "theme": "중동 지정학 리스크에 따른 에너지 단기 반등",
         "sectors": [
           "Energy"
         ],
         "tickers": [
-          "SHEL",
-          "TTE"
+          "XOM",
+          "SHEL"
         ],
-        "rationale": "카타르의 LNG 수출 유닛 가동 재개 소식으로 공급난 우려가 해소되어 단기 에너지 가격 하락 압력으로 작용.",
-        "risk": "호르무즈 해협 지정학 리스크 재부각에 따른 가스 가격 재급등",
+        "rationale": "이란 전쟁 여파에 따른 지정학적 공급 불안과 에너지 쇼크 우려로 유가 상방 압력 강화.",
+        "risk": "외교적 타결 가능성 및 단기 시세 분출 후 이익 실현 매물.",
         "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "아시아 금융 섹터 NIM 축소 및 신용 리스크",
+        "theme": "유럽 빅테크 규제 파장과 소셜 미디어 둔화",
         "sectors": [
-          "Financials"
+          "Communication Services"
         ],
         "tickers": [
-          "055550.KS",
-          "105560.KS"
+          "META",
+          "SNAP"
         ],
-        "rationale": "중국 10년물 국채 금리 사상 최저치 경신으로 인한 NIM 축소 압력과 한국 시중은행 가계 마이너스통장 소진율 급증에 따른 단기 자금 경색 부담.",
-        "risk": "중국 정부의 기습적 부양책으로 인한 국채 금리 반등 가능성",
-        "conviction": "medium"
+        "rationale": "EU 집행위의 틱톡 19억 유로 역대 최대 벌금 부과 및 중독성 기능 제한 조치로 플랫폼 전반 규제 리스크 확산.",
+        "risk": "플랫폼 기업들의 개별 호실적 발표 및 규제 대응책 마련.",
+        "conviction": "high"
       },
       {
-        "theme": "글로벌 AI 인프라 부품 공급망 모멘텀",
+        "theme": "글로벌 완성차 및 서플라이체인 단기 악재 중첩",
         "sectors": [
-          "Technology"
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "JBL",
-          "6981.T"
+          "STLA",
+          "TSLA",
+          "TM"
         ],
-        "rationale": "중국의 AI 투자 4배 급증 및 일본 전자부품 기업들의 AI 에이전트 수혜로 AI 하드웨어 자금 유입 가속화.",
-        "risk": "글로벌 빅테크 기업들의 CAPEX 집행 속도 조절",
+        "rationale": "스텔란티스의 납품 연기 사태, 미 대중 커넥티드카 규제, 일본 친환경차 고율 과세 검토 등 악재 누적.",
+        "risk": "주요국 자동차 보조금 정책 변화 또는 실적 반등 촉매.",
         "conviction": "high"
       }
     ],
     "3m": [
       {
-        "theme": "EU-인도 무역 협정에 따른 유럽 산업재 수혜",
+        "theme": "TSMC 중심 첨단 반도체 파운드리 공급망 확장",
         "sectors": [
-          "Industrials"
+          "Semiconductors"
         ],
         "tickers": [
-          "SIE.DE",
-          "AIR.PA"
+          "TSM",
+          "NVDA"
         ],
-        "rationale": "EU와 인도의 역사적 FTA 체결로 수입품 96.6% 관세 제거 및 연간 40억 유로 관세 절감이 유럽 주요 제조·산업재 실적에 유의미한 모멘텀 제공.",
-        "risk": "FTA 최종 비준 지연 및 글로벌 무역 분쟁 재발",
+        "rationale": "TSMC의 미국 내 2나노 공장 건립 가속화와 아시아 AI 인프라 재편에 따른 분기 수주 모멘텀 지속.",
+        "risk": "미국 내 팹 건설 비용 증가 및 미·중 지정학적 갈등 재점화.",
         "conviction": "high"
       },
       {
-        "theme": "유럽 완성차 및 공급망 자금 경색 위험",
+        "theme": "ECB 금리 인상 기조와 유럽 금융권 NII 차별화",
         "sectors": [
-          "Consumer Discretionary"
+          "Financials"
         ],
         "tickers": [
-          "STLA"
+          "SHEL",
+          "TTE"
         ],
-        "rationale": "스텔란티스의 공장 생산 중단 및 부품사 대금 지불 연기 이슈가 분기 실적 악화 및 관련 공급망 전반의 리퀴디티 리스크로 발전.",
-        "risk": "유럽연합 차원의 완성차 산업 구제책 발표",
+        "rationale": "유럽 ECB의 금리 추가 인상 기조로 이자이익(NII) 개선 기대가 지속되는 반면 경기 침체 우려 상충.",
+        "risk": "유럽 실물 경기 침체 장기화에 따른 대손충당금 확대.",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "반도체 대미 팹 투자를 통한 글로벌 공급망 재편",
+        "theme": "EU-인도 FTA 체결에 따른 무역 지형 재편",
         "sectors": [
-          "Semiconductors"
+          "Industrials",
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "TSM",
-          "005930.KS"
+          "SHEL",
+          "STLA"
         ],
-        "rationale": "TSMC와 삼성전자의 미국 텍사스 첨단 팹 및 패키징 대규모 투자로 중장기 구조적 설비 확장과 대미 공급망 안착 가속화.",
-        "risk": "미국 텍사스 팹 가동 시점 지연 및 높은 인건비 부담",
-        "conviction": "high"
+        "rationale": "20억 인구 규모의 역사적 무역협정 체결로 유럽-인도 간 신규 거시 공급망 및 투자 활성화.",
+        "risk": "각국 의회 비준 지연 및 세부 관세 협정 마찰.",
+        "conviction": "medium"
+      },
+      {
+        "theme": "전기차 전환 진통 및 보호무역주의 구조화",
+        "sectors": [
+          "Consumer Discretionary"
+        ],
+        "tickers": [
+          "STLA",
+          "TM"
+        ],
+        "rationale": "독일 완성차의 EV 전환 지연, 커넥티드카 금지법 등 보호무역 조치에 따른 내연기관·EV 공급망 구조조정.",
+        "risk": "차세대 배터리 기술 혁신 및 보호무역 규제 완화.",
+        "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "AI 기술 패러다임 전환과 첨단 기술 인프라 확장",
+        "theme": "AI 패러다임 전환과 인프라 재편의 장기 구조적 수혜",
         "sectors": [
-          "Technology",
-          "Semiconductors"
+          "Semiconductors",
+          "Real Estate"
         ],
         "tickers": [
           "NVDA",
           "TSM",
-          "JBL"
+          "EQIX"
         ],
-        "rationale": "거시적 AI 기술 전환 국면에서 규제 리스크를 극복하고 글로벌 첨단 반도체 및 AI 인프라 투자의 장기 구조적 성장세 지속.",
-        "risk": "미·중 기술 안보 갈등 심화 및 거시 경제 침체에 따른 IT CAPEX 축소",
+        "rationale": "빅테크 및 아시아 주요국의 AI 데이터센터 규제/재편 움직임 속에서 핵심 AI 반도체와 데이터센터 인프라의 장기 우상향 레짐 확립.",
+        "risk": "글로벌 전력 부족 병목 현상 및 AI 투자 ROI 검증 논란.",
         "conviction": "high"
-      },
-      {
-        "theme": "중국 매크로 레짐 변화에 따른 금융 환경 재편",
-        "sectors": [
-          "Financials"
-        ],
-        "tickers": [
-          "105560.KS",
-          "055550.KS"
-        ],
-        "rationale": "중국의 사상 최저 금리 및 안전자산 선호 극단화가 장기화되면서 아시아 은행권의 수익성 모델 개편 필요성 증대.",
-        "risk": "중국 경제의 구조적 부양 성공으로 인한 금리 상승 사이클 전환",
-        "conviction": "medium"
       }
     ]
   }

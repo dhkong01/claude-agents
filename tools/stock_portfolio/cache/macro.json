@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "phase": "RISK_OFF",
   "m_score": 2,
   "signals": {
     "market_trend": "BEAR",
-    "market_ret3m": -0.0884,
-    "vix_level": 23.77,
+    "market_ret3m": -0.0732,
+    "vix_level": 20.38,
     "volatility": "NORMAL",
-    "yield10y": 4.89,
+    "yield10y": 4.97,
     "rate_env": "HIGH",
-    "yield30y": 5.3,
-    "yield2y": 4.67,
-    "fear_greed_score": 22.6,
-    "fear_greed_rating": "extreme fear",
-    "dollar_trend": "STRENGTHENING"
+    "yield30y": 5.36,
+    "yield2y": 4.71,
+    "fear_greed_score": 32.0,
+    "fear_greed_rating": "fear",
+    "dollar_trend": "FLAT"
   },
   "recommended_sectors": [
     "Utilities",

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "quarter": "2026-Q4",
   "q_start": "2026-10-01",
   "sectors": [
@@ -95,40 +95,40 @@
   "us_by_sector": {
     "Technology": [
       {
-        "ticker": "SHOP",
-        "rs": 94.2,
-        "canslim": 64,
-        "price": 168.52
-      },
-      {
         "ticker": "CSCO",
         "rs": 91.4,
-        "canslim": 64,
-        "price": 118.44
+        "canslim": 67,
+        "price": 125.22
       },
       {
-        "ticker": "FTNT",
-        "rs": 96.9,
-        "canslim": 61,
-        "price": 171.6
+        "ticker": "SHOP",
+        "rs": 92.8,
+        "canslim": 64,
+        "price": 166.63
       },
       {
         "ticker": "PANW",
         "rs": 99.0,
-        "canslim": 58,
-        "price": 439.64
+        "canslim": 61,
+        "price": 465.99
       },
       {
-        "ticker": "MU",
+        "ticker": "FTNT",
         "rs": 97.6,
-        "canslim": 55,
-        "price": 743.26
+        "canslim": 61,
+        "price": 179.48
       },
       {
         "ticker": "ANET",
-        "rs": 87.2,
+        "rs": 90.7,
+        "canslim": 61,
+        "price": 219.67
+      },
+      {
+        "ticker": "MU",
+        "rs": 96.2,
         "canslim": 55,
-        "price": 190.48
+        "price": 859.81
       }
     ],
     "Healthcare": [
@@ -136,21 +136,21 @@
         "ticker": "REGN",
         "rs": 95.5,
         "canslim": 61,
-        "price": 1010.46
+        "price": 1023.72
+      },
+      {
+        "ticker": "AMGN",
+        "rs": 93.5,
+        "canslim": 55,
+        "price": 471.95
       }
     ],
     "Consumer Cyclical": [
       {
         "ticker": "ABNB",
-        "rs": 90.0,
-        "canslim": 61,
-        "price": 180.12
-      },
-      {
-        "ticker": "SBUX",
-        "rs": 81.0,
+        "rs": 89.3,
         "canslim": 55,
-        "price": 102.9
+        "price": 182.45
       }
     ],
     "Consumer Defensive": [
@@ -158,14 +158,14 @@
         "ticker": "COST",
         "rs": 83.1,
         "canslim": 55,
-        "price": 1011.81
+        "price": 1019.7
       }
     ]
   },
   "macro": {
     "phase": "RISK_OFF",
-    "vix": 23.77,
-    "yield10y": 4.89,
+    "vix": 20.38,
+    "yield10y": 4.97,
     "rec_sectors": [
       "Utilities",
       "Consumer Staples",
@@ -174,7 +174,7 @@
     ]
   },
   "geo_risk": {
-    "risk_score": 10.0,
+    "risk_score": 8.0,
     "risk_level": "HIGH",
     "market_bias": "RISK_OFF"
   }

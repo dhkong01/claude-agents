@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "gates": [
     {
       "id": "T1",
@@ -11,7 +11,7 @@
       "value": "+72%",
       "note": "M7 4사 연간 캐펙스 합산 $409B YoY +72% -- 정상 (임계 +15% 미달) (실제 지출 기준, 가이던스 아님)",
       "auto": true,
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "T2",
@@ -23,7 +23,7 @@
       "value": "1.03% (d3M:+26bp)",
       "note": "ICE BofA IG OAS 1.03% -- 3개월 변화 +26bp (여유 24bp)",
       "auto": true,
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "T3",
@@ -35,7 +35,7 @@
       "value": "4.28%",
       "note": "단기금리(^IRX) 4.28% -- WARNING: 4.25% 임계 도달",
       "auto": true,
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "T4",
@@ -59,7 +59,7 @@
       "value": "DIO 132d(18.8wk) YoY+10d",
       "note": "MU DIO 132일(18.8주) YoY+10d -- 정상 (D램 재고 대리지표)",
       "auto": true,
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "T6",
@@ -71,7 +71,7 @@
       "value": "경고 1사",
       "note": "M7 D&A/OI -- WARNING: META(+31pp) | AMZN:75% | MSFT:26% | GOOGL:21% | META:55%",
       "auto": true,
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "T7",
@@ -81,9 +81,9 @@
       "threshold": "-15% 분기",
       "status": false,
       "value": "$2.69/hr (d90:+0%)",
-      "note": "H100 렌탈 단가 $2.69/GPU-hr -- 90일 전(2026-09-17: $2.69) 대비 +0% (여유 -15%p)",
+      "note": "H100 렌탈 단가 $2.69/GPU-hr -- 90일 전(2026-09-19: $2.69) 대비 +0% (여유 -15%p)",
       "auto": true,
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "T8",
@@ -92,10 +92,10 @@
       "desc": "어센드 960 정상 출시·양산 확인 or CXMT HBM3E 양산 개시",
       "threshold": "이벤트 발생",
       "status": true,
-      "value": "3건 감지",
-      "note": "뉴스 감지 -- [Ascend960] Huawei Speeds Up Its Ascend 960 AI Chip Launch to Take On Nvidia in Ch | [CXMT-HBM3E] CXMT's HBM3E Mass-Production Yield Hits 40%, Adding to 'Peak-Out' Warn",
+      "value": "2건 감지",
+      "note": "뉴스 감지 -- [CXMT-HBM3E] Weekly news roundup: Weekly news roundup: Arizona chips cost twice Tai | [CXMT-HBM3E] CXMT to Start HBM3E Mass Production by the End of 2026 - TechPowerUp",
       "auto": true,
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     }
   ],
   "lit_count": 3,

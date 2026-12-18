@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "indices": {
     "nasdaq": {
-      "price": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48,
+      "price": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 47916.42,
-      "change": 202.91,
-      "change_pct": 0.43,
+      "price": 48973.79,
+      "change": 1057.37,
+      "change_pct": 2.21,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 6974.08,
-      "change": 80.62,
-      "change_pct": 1.17,
+      "price": 7196.6,
+      "change": 222.52,
+      "change_pct": 3.19,
       "label": "S&P500",
       "region": "US"
     },
     "kospi": {
-      "price": 5146.54,
-      "change": 106.85,
-      "change_pct": 2.12,
+      "price": 5187.85,
+      "change": 148.16,
+      "change_pct": 2.94,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 741.21,
-      "change": 8.69,
-      "change_pct": 1.19,
+      "price": 751.57,
+      "change": 19.05,
+      "change_pct": 2.6,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 59549.36,
-      "change": 1516.25,
-      "change_pct": 2.61,
+      "price": 60465.08,
+      "change": 2431.97,
+      "change_pct": 4.19,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3626.51,
-      "change": 4.37,
-      "change_pct": 0.12,
+      "price": 3622.14,
+      "change": -5.43,
+      "change_pct": -0.15,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10927.44,
-      "change": 121.25,
-      "change_pct": 1.12,
+      "price": 10806.19,
+      "change": 34.32,
+      "change_pct": 0.32,
       "label": "심천성분",
       "region": "ASIA"
     }
@@ -73,19 +73,19 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 23.77,
+    "vix": 20.38,
     "volatility": "NORMAL",
-    "fear_greed": 22.6,
-    "fear_greed_rating": "extreme fear",
-    "yield2y": 4.67,
-    "yield10y": 4.89,
-    "yield30y": 5.3,
+    "fear_greed": 32.0,
+    "fear_greed_rating": "fear",
+    "yield2y": 4.71,
+    "yield10y": 4.97,
+    "yield30y": 5.36,
     "rate_env": "HIGH",
-    "dollar_trend": "STRENGTHENING",
+    "dollar_trend": "FLAT",
     "market_trend": "BEAR",
-    "mfi": 39.0,
+    "mfi": 35.3,
     "mfi_signal": "중립"
   },
   "guru_insights": [],
-  "guru_date": "2026-12-17"
+  "guru_date": "2026-12-18"
 }

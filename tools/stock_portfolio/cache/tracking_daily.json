@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "data": [
     {
       "ticker": "ANET",
@@ -32,16 +32,6 @@
       "channel_width_pct": 18.9
     },
     {
-      "ticker": "SHOP",
-      "current": 168.26,
-      "donchian_upper": 168.52,
-      "donchian_lower": 140.92,
-      "signal": "HOLD",
-      "dist_to_upper_pct": 0.2,
-      "dist_to_lower_pct": 16.2,
-      "channel_width_pct": 19.6
-    },
-    {
       "ticker": "PANW",
       "current": 455.27,
       "donchian_upper": 471.11,
@@ -50,6 +40,16 @@
       "dist_to_upper_pct": 3.5,
       "dist_to_lower_pct": 11.1,
       "channel_width_pct": 16.4
+    },
+    {
+      "ticker": "SHOP",
+      "current": 168.26,
+      "donchian_upper": 168.52,
+      "donchian_lower": 140.92,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 0.2,
+      "dist_to_lower_pct": 16.2,
+      "channel_width_pct": 19.6
     },
     {
       "ticker": "ZS",

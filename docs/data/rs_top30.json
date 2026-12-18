@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "rs90_count": 13,
   "stocks": [
     {
@@ -43,7 +43,7 @@
       "rs_rating": 92.8
     },
     {
-      "ticker": "ANET",
+      "ticker": "ADP",
       "rs_rating": 92.1
     },
     {
@@ -51,7 +51,7 @@
       "rs_rating": 91.4
     },
     {
-      "ticker": "ADP",
+      "ticker": "ANET",
       "rs_rating": 90.7
     },
     {
@@ -79,11 +79,11 @@
       "rs_rating": 85.8
     },
     {
-      "ticker": "MAR",
+      "ticker": "CTAS",
       "rs_rating": 85.2
     },
     {
-      "ticker": "CTAS",
+      "ticker": "MAR",
       "rs_rating": 84.5
     },
     {
@@ -103,11 +103,11 @@
       "rs_rating": 81.7
     },
     {
-      "ticker": "PLTR",
+      "ticker": "FAST",
       "rs_rating": 81.0
     },
     {
-      "ticker": "FAST",
+      "ticker": "PLTR",
       "rs_rating": 80.3
     },
     {
@@ -126,9 +126,9 @@
   "portfolio_rs": {
     "VKTX": 90.0,
     "MRVL": 74.8,
-    "CRDO": 18.7,
-    "NBIS": 26.3,
-    "RDDT": 23.5,
-    "VRT": 30.5
+    "CRDO": 12.5,
+    "NBIS": 24.2,
+    "RDDT": 24.9,
+    "VRT": 29.8
   }
 }

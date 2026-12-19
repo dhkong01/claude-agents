@@ -1,149 +1,155 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "region": "ASIA",
   "countries": {
     "KR": {
       "headlines": [
         {
-          "title": "자동 거래는 규제 제외... 디파이 어디까지 허용되나[디지털자산법 대해부·끝]",
+          "title": "\"저희 이케아에서 만났어요\"…가구 매장이 '소개팅' 여는 이유 [박수림의 요즘 여기]",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612164232i",
+          "link": "https://www.hankyung.com/article/202612190405g",
           "source": "한국경제"
         },
         {
-          "title": "[단독] AI 대응 예산 3.5배로 늘렸는데…해킹에 뚫린 금융보안원",
-          "summary": "늘어난 예산 43% AI에 배정 정작 내부 보안 전담은 6명뿐금융회사의 보안 취약점을 찾아내고 사이버 공격을 방어하는 금융보안원이 올해 인공지능(AI) 대응 예산을 전년 대비 25..",
-          "link": "https://www.mk.co.kr/news/economy/12238293",
+          "title": "“귀찮아서 AI한테 맡겼다가 사고쳤습니다”…거짓 판례 내놓자 법조계 ‘골머리’",
+          "summary": "국내 법관 80% “허위판례 인용경험 있어” 美선 AI 실수 배상책임보험 가입 기업 등장 기존보험서 대상 제외하려는 보험사도 있어변호사가 인공지능(AI)이 작성한 서면을 법원에 제..",
+          "link": "https://www.mk.co.kr/news/economy/12238470",
           "source": "매일경제"
         },
         {
-          "title": "\"이 동네 곧 뜹니다\"…남들보다 먼저 움직인 '핫플 감별사'",
+          "title": "아버지 정년 연장에 자녀는 취업 절벽…'세대 충돌' 대책은",
           "summary": "",
-          "link": "https://www.hankyung.com/article/2026121894491",
+          "link": "https://www.hankyung.com/article/2026122006147",
           "source": "한국경제"
         },
         {
-          "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”",
-          "summary": "미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 데 대해 “행정기관과 공공기관의 지방 이전은 국토 균형발전이라는 국가 백년대계를 ..",
-          "link": "https://www.mk.co.kr/news/economy/12238243",
+          "title": "“양이 농민을 몰아냈다” … 사유재산권과 임금 노동자를 낳은 ‘인클로저 운동’",
+          "summary": "인클로저 운동으로 토지 이용 효율성 급등 자급자족 농촌경제에서 이윤추구 경제로 전환 계기 영세 소작농 도시 유입돼 임금 노동자 계층 형성시장경제가 원활하게 작동하기 위한 가장 핵..",
+          "link": "https://www.mk.co.kr/news/economy/12237875",
           "source": "매일경제"
         },
         {
-          "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
+          "title": "은행 대출 빗장 풀리나…새해 대출 한도 리셋 실수요자 '숨통'",
           "summary": "",
-          "link": "https://www.hankyung.com/article/2026121892196",
+          "link": "https://www.hankyung.com/article/2026122006017",
           "source": "한국경제"
         },
         {
-          "title": "“갑자기 통장에 49만원 들어왔어요”…110만가구 받았다는 ‘이 지원금’",
-          "summary": "국세청이 올해의 상반기분 근로장려금을 조기에 지급했다. 근로장려금은 소득·재산이 기준 이하인 가구에 제공하는 지원금이다. 근로자의 의욕을 높이고 저소득 가구의 실질 소득을 보전하려..",
-          "link": "https://www.mk.co.kr/news/economy/12238079",
+          "title": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유",
+          "summary": "주식 거래 권리를 보유하는 주식워런트증권(ELW)지난 [최병일의 금융 리터러시 2.0] 시리즈에는 인공지능(AI)을 활용해 옵션의 기본 원리와 기초자산의 가격 변화에 따른 손익 구..",
+          "link": "https://www.mk.co.kr/news/economy/12237893",
           "source": "매일경제"
         },
         {
-          "title": "\"푹 쉬고 싶어서 10억 썼다\"…30대 청년이 목욕탕 차린 이유 [권용훈의 직업불만족(族)]",
+          "title": "카다시안 자매에 BTS 뷔까지…K뷰티 '쩐의 전쟁' 터졌다 [권용훈의 트렌드워치]",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612040702i",
+          "link": "https://www.hankyung.com/article/202612152011i",
           "source": "한국경제"
         },
         {
-          "title": "나랏빚 1년새 156조 급증…부채비율도 53% ‘역대 최고’",
-          "summary": "작년 국고채 발행 113조 증가지난해 정부가 진 빚이 156조원 넘게 불어나면서 국내총생산(GDP) 대비 일반정부 부채비율이 53.3%로 역대 최고치를 기록했다. 경기 둔화에 대응..",
-          "link": "https://www.mk.co.kr/news/economy/12238065",
+          "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
+          "summary": "무탄소발전 연계 국비 차등 검토 재생에너지 호남이 영남의 1.7배 원전 포함시 영남이 호남의 2.3배정부가 내년부터 재생에너지 생산이 많은 지역에 전기차 구매 보조금을 더 주기로 ..",
+          "link": "https://www.mk.co.kr/news/economy/12238413",
           "source": "매일경제"
         },
         {
-          "title": "산타랠리 복병 마이크론…'네 마녀의 날' 운명은?[박신영의 개장전 요것만]",
+          "title": "\"승객에게 정수리까지 보여줬다\"…파라타항공의 새로운 실험",
           "summary": "",
-          "link": "https://www.hankyung.com/article/202612199821i",
+          "link": "https://www.hankyung.com/article/202612177496g",
           "source": "한국경제"
         },
         {
-          "title": "나랏빚 156조 급증 … 부채비율 53% '역대 최고'",
-          "summary": "지난해 정부가 진 빚이 156조원 넘게 불어나면서 국내총생산(GDP) 대비 일반정부 부채비율이 53.3%로 역대 최고치를 기록했다. 경기 둔화에 대응해 두 차례 추가경정예산을 편성..",
-          "link": "https://www.mk.co.kr/news/economy/12238051",
+          "title": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
+          "summary": "[금융라운지] AI전화 한달새 2천건↑ AI콜봇 기술개발 나서 신한銀 상담시간 제한 자체 가이드라인 마련은행 콜센터에 인공지능(AI) 비서가 대신 걸어오는 전화가 쏟아지면서 금융권..",
+          "link": "https://www.mk.co.kr/news/economy/12238404",
           "source": "매일경제"
         }
       ],
-      "summary": "역대 최고 수준으로 불어난 국가채무 부담과 마이크론 실적 경계감이 맞물리며 국내 금융시장의 위험관리가 강조되는 모습입니다."
+      "summary": "한국은 신년 대출 한도 리셋을 앞두고 실수요자 중심의 자금 숨통이 트일 것으로 기대되는 한편, AI의 급격한 도입에 따른 법적·금융적 오류(허위 판례 인용 및 AI 비서 콜센터 폭증) 리스크가 산업 전반의 과제로 대두되고 있습니다."
     },
     "JP": {
       "headlines": [
+        {
+          "title": "A slow cruise up the Mekong through Laos",
+          "summary": "",
+          "link": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Bali must put limits on its tourism boom",
+          "summary": "",
+          "link": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Japanese companies issue record $160bn in foreign-currency bonds",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Kashmir's iconic chinar trees threatened by development boom",
+          "summary": "",
+          "link": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Japan's Aeon to install perovskite solar cells on shopping centers",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Trump hints at possible meeting with North Korea's Kim next year",
+          "summary": "",
+          "link": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year",
+          "source": "Nikkei Asia"
+        },
+        {
+          "title": "Myanmar's mushrooming private schools face tighter regulations",
+          "summary": "",
+          "link": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations",
+          "source": "Nikkei Asia"
+        },
         {
           "title": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
           "summary": "",
           "link": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss",
           "source": "Nikkei Asia"
-        },
-        {
-          "title": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
-          "summary": "",
-          "link": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-          "summary": "",
-          "link": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
-          "summary": "",
-          "link": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Japan to boost offshore wind power with financial support",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
-          "source": "Nikkei Asia"
-        },
-        {
-          "title": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
-          "summary": "",
-          "link": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
-          "source": "Nikkei Asia"
         }
       ],
-      "summary": "르네사스의 대규모 미국 칩 소프트웨어 기업 인수와 토요타 노조의 임금 인상 요구 등 기술 투자와 임금 상승 모멘텀이 돋보입니다."
+      "summary": "일본 기업들은 사상 최대 규모인 160억 달러의 외화표시 채권을 발행하며 글로벌 자금 조달에 적극 나섰고, 도쿄 증권거래소에서는 신흥 기업 상장 수가 감소세를 보이는 등 양극화 양상이 나타나고 있습니다."
     },
     "TW": {
       "headlines": [
         {
-          "title": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
+          "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMERVbDRwck1rc3RRa0dzLWtSVHo2MXNTTnFaY042bjlzbUtkSnd6emlGc003dDJpWWVVNHhsVHkwakFEcmFNeURNcjFHNlNEOUgxTm5ndjFKdURPY1ZKY2JVbW9qdWhBOXBWSkozUENOQ2ppTGxUbTBpOEkwNE85aDhibUdFbGlxVVRySmY0NDRMSENULV95Zw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFl3QzRrUF9ZTHVvY0VIYTRVYmQtT0JuTmc3WHhmTFVoU2J4Q1NGOXRZSzlkLTZNQnpTSmFhYXZnT2ZMdzJIbHVDdXlvV3g4X1A1VTVuMTBxQmVDUUNvRURVRFdRTXA5S2JGZU9WMWxDSW5NQlpMTEktMWZPc3h0eUVCWUtOaEY5OGdaaWRzaC05UmJlazNJLWhyTGkyaUtWSXZfZ1ZMbkVkT3F3M1hlMVZRaGRNZWd2d3luRXJn?oc=5",
           "source": "Google News"
         },
         {
-          "title": "3G Capital, Co-Founded by Billionaire Jorge Paulo Lemann, Tripled Its Taiwan Semiconductor Stake and Bought Amazon, Nu Holdings and Coupang",
+          "title": "How TSMC is turning Phoenix into nation's microchip capital",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPamg3Qy1hWEZCRzQ3UjhuYk1uM3liWEJjQUhHNDJxU01oVGhZbHZ3WXB6ZHo5LUpUb0ZLWHZWVWVaai1DanJ6RWVxcW5za0J4cEEzOEU3V2xheF9iTkhBQjEtenh1Sk1UQzA5aVBhdG9hS0wwc2VHbjJuNk1SaW8zakZPbmpLeFRyYVdLWURKVG56TWFPVm9aT2FGZXBiV2tZNkFiOHBTSGdiMm1LbHIwZkM0SnUxamktUkZMemFkWF9MekNTcC1vRlYtU2RHUFJuSmpQU2tVYWtCOGtEeVRMcTF4TTczY2UwNzE4cUZpRGZhdHMwck1aSjhBS3A3aUJrZkJxaG9sei1XR0o4?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Taiwan Semiconductor Manufacturing Co Ltd (Derivatives) Analytics",
+          "summary": "",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDN2Ml92VE5HOUhSMWlGZktaenNHdE4zY21NWDM1ZG8xaEk1NWVEOHUxeG1Idzl5OWh0ei1KZVZEV2NaejduMXVHYnFiSmpiX2ktaFFLZkNtTGt6M2RZeGtzOHpOTzlZeHZCY3MzU3RRc1JqUXVVVkp1a1JOUkEwcENSWGpjYXhUQjNZUTlSbDJQbHBNeWc?oc=5",
           "source": "Google News"
         },
         {
@@ -153,9 +159,9 @@
           "source": "Google News"
         },
         {
-          "title": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+          "title": "Saxony Forms Taiwan Center to Deepen Semiconductor and Talent Ties",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5QWU9NeW4tZEV5aGhUcGoyTms2TUYzMUhtanhqb1hTMUlVTVNNNWZmX0h0cHE4c2hQWmRvT25PUEV3X2tkNEF3MTFsVXBrem4xVHVOOUxhWXhJcGdReWxaVjZBVUVxT05kNU5Jd056eUdlTjNmLU5Yel9yV3c2d3ByX1FYcUhUNHc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93aWUtMzRmTThVRXVJVndmNU1ld0VreG5PYkNWeV8taHVHZkhkTFJ4cHVJa250a2RUWVl0UFM1V3A2bmMwZV9lMmdvUDdWT2Q4bXZpeFJMNlFleC10LWxpeGxjRXBoODdTOVJaZGFob2VEXzdsTEVmcURndkxLZ2c?oc=5",
           "source": "Google News"
         },
         {
@@ -165,40 +171,46 @@
           "source": "Google News"
         },
         {
-          "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
-          "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXg5QW1PWUFWNDVEdWJnU0NFcGZMYkZYeVVMbS11ZDJxRTd5TEJCZFp0Ukk5b2IwemJGT2hhSmVMd3VQNHFaX3VRN0ZhVnJBUV9TcS1NNk1URElkZFJELUxUcmpUQW1zNmhyTUtiTmV4enRqYmlwa2txX3ZZQkpTM25sTXAxaFJJQnVUTUZja0FFX09WMzJiWTVjaTNBMFZWSlhlTGdObmtiWXZIb2JhSUNHM3g?oc=5",
-          "source": "Google News"
-        },
-        {
           "title": "The path to reshoring semiconductor manufacturing is bumpy",
           "summary": "",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUtuZldpbk0zd3A0NlpoR3pTNEhhLVg5UDR4V2dxUXlJVGQtUThMME96aDFmb21LZFI5cl9DUnRlUDBBbnZZY3hpeDFVZVJ3RzAwUzVFY2dUblI3QXJScEtyVk1RdU9MNE9CdzZ6LTZfeXA4MzlCUHZvczM3anh1ZHVEMUpTUUw5N3Noa1o0ZXFacWxhbmpPOUg0V2M3SWctcUJzcllR?oc=5",
           "source": "Google News"
         },
         {
-          "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+          "title": "TSMC makes another massive US investment with $22.6 billion move",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFRSNTNKaDRLUmxOMFpmdm01TW9XMnRWWjJ0X2l0R3ZfOUQ0NnlZR2ZQeWxZSE9zbmhaSndVeTdqWHRJUXd5SExkdkZ1Ty05emRZRXFvblFFM2lfZV9uRXMxcjljTnJkcmI3d1lwbTdReUs2VXN1V0lhLTFtVjY4eFlVbGJfM3dhSlU5bWtBY2pjdw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcy00N0x4Y1ZDMkN0dDR4MmN3dFdHQl84aUt6OHg1RnBFYXdWSkh3UUd1VTd0b1JyS3FNVlBfY0g5RV9rd0dhNWdTdnAwRWRqWmxYcU1OZk80YlZUcy01NG1WNllNeW5QRm8xTlpEeldPSUxYNUgtdHhlLWZhVmlBYXlxOWxSaFVaQUE?oc=5",
           "source": "Google News"
         },
         {
-          "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+          "title": "Taiwan suppliers face shipment delays, rising costs amid tighter U.S. scrutiny",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSG1Sa2J3T2NOa1RhbEh1Nm5NNlBTaUVaTEZ6VzE5cWw4enRidVRMVHJXUlkxZS1EVDhOTWhCLXREYVlYSDYtVGhSYTFiQnZVNng0cDJ5a3F1cGJtZG1md1FYZTB4YklyeFRqcFR2YVlGSzFTRE53eERZSk9KSndBb3lyaFNqOHgycUpfUk01WmhINkRxMjBuZk9PZEZYT3hURUNXWnZSSGtvMm5CRXc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZZTJucC1ucFpWbXJRVDlhMzlRNmJIVWhOdkJBa1gzTHhyYUh0MmVDaFRxN2sxQkcyck5GU3lyRVBnZW9FaDNhb1NmNXhITG1VS1liNUJUZw?oc=5",
           "source": "Google News"
         },
         {
-          "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+          "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
           "summary": "",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXg5QW1PWUFWNDVEdWJnU0NFcGZMYkZYeVVMbS11ZDJxRTd5TEJCZFp0Ukk5b2IwemJGT2hhSmVMd3VQNHFaX3VRN0ZhVnJBUV9TcS1NNk1URElkZFJELUxUcmpUQW1zNmhyTUtiTmV4enRqYmlwa2txX3ZZQkpTM25sTXAxaFJJQnVUTUZja0FFX09WMzJiWTVjaTNBMFZWSlhlTGdObmtiWXZIb2JhSUNHM3g?oc=5",
           "source": "Google News"
         }
       ],
-      "summary": "TSMC가 200억 달러를 상회하는 텍사스 신규 팹 투자를 공식화하며 대만 반도체 공급망의 미국 리쇼어링 가속화가 핵심 이슈로 부각되었습니다."
+      "summary": "대만은 TSMC가 텍사스주에 226억 달러 규모의 신규 공장 건설을 확정하고 미국 내 마이크로칩 거점 확장을 가속화하는 가운데, 글로벌 공급망 재편에 따른 장비 반입 지연 및 비용 상승 압박이 지속되고 있습니다."
     },
     "CN": {
       "headlines": [
+        {
+          "title": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
+          "summary": "A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is offering just 99 of its Zeekr 009 Guanghui Dunhuang multipurpo",
+          "link": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
+          "source": "SCMP Business"
+        },
+        {
+          "title": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+          "summary": "Hong Kong-based investment firm PAG has emerged as one of the most active buyers in mainland China’s distressed property sector, snapping up income-generating businesses from cash-strapped developers. Over the past three years, the alternative asset manager has struck control deals tied to two of th",
+          "link": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+          "source": "SCMP Business"
+        },
         {
           "title": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
           "summary": "Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been selected as one of three official mascots for the 2027 Spring Festival Gala – the annual variety spectacle that offers a rare nationwide marketing platform similar to the US Super Bowl. The collaboration highlights China’",
@@ -246,32 +258,21 @@
           "summary": "Shanghai’s new party chief has visited semiconductor foundry Hua Hong less than two weeks after taking office, signalling continuity in the city’s commitment to its technology sector despite a leadership reshuffle. Vice-Premier Zhang Guoqing, who took over as Shanghai Communist Party secretary on De",
           "link": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
           "source": "SCMP Business"
-        },
-        {
-          "title": "Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows",
-          "summary": "Hong Kong saw more locally domiciled funds and capital inflows in the third quarter, but combined assets under management (AUM) fell as rising bond yields and mixed equity market performance weighed on valuations, according to Securities and Futures Commission (SFC) data. The number of Hong Kong-dom",
-          "link": "https://www.scmp.com/business/banking-finance/article/3378590/hong-kong-fund-assets-fall-23-despite-us47-billion-net-inflows",
-          "source": "SCMP Business"
-        },
-        {
-          "title": "Nomura out to capitalise on Hong Kong IPO rebound by hiring BNP Paribas’ Parekh: sources",
-          "summary": "Nomura Holdings has hired a senior investment banker to lead its equity capital markets (ECM) business in Asia, as Japan’s largest brokerage moves to rebuild its Hong Kong team to capture a rebound in initial public offerings, sources said. Mrinal Parekh, formerly a managing director and head of Asi",
-          "link": "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources",
-          "source": "SCMP Business"
         }
       ],
-      "summary": "상하이 당서기의 화홍 반도체 시찰 등 기술 자립 기조 지속과 함께, AIIB의 대규모 차입 계획 등 정책적 대응이 교차하고 있습니다."
+      "summary": "중국은 부동산 부실 자산에 대한 글로벌 자본의 구조조정 투자가 이어지는 한편, BYD의 영국 법원 제소와 지커의 럭셔리 EV 출시 등 중국 자동차 브랜드의 글로벌 영토 확장과 지식재산권 공방이 치열해지고 있습니다."
     }
   },
-  "trend_headline": "글로벌 공급망 재편 속 반도체·기술 투자 가속",
-  "summary": "오늘 아시아 시장은 대만 TSMC의 대규모 미국 텍사스 투자 확정 및 일본 르네사스의 M&A 등 반도체 및 첨단 기술 중심의 글로벌 투자 재편이 핵심 화두로 떠올랐습니다. 이와 함께 각국은 재정 건전성 관리와 공급망 리스크 대응에 주력하는 모습입니다.",
+  "trend_headline": "글로벌 공급망 재편 가속과 AI·신기술 리스크 대두",
+  "summary": "오늘 아시아 시장은 대만 TSMC의 대규모 미국 투자 확정과 중국 전기차 업체의 글로벌 법적 공방 등 공급망 및 영토 확장 움직임이 두드러졌습니다. 이와 함께 한국과 홍콩 등지에서는 AI 도입에 따른 부작용과 사이버 보안 강화 등 기술 고도화의 이면에 숨은 리스크 관리가 핵심 화두로 떠올랐습니다.",
   "cross_country_themes": [
-    "반도체 공급망 리쇼어링 및 대미 투자",
-    "기술 섹터 투자 및 M&A 확대"
+    "Semiconductor Supply Chain",
+    "EV Global Expansion",
+    "AI & Cybersecurity Risk"
   ],
   "sector_hints": [
     "Semiconductors",
     "Automotive",
-    "Financials"
+    "Banking & Finance"
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-20",
   "sectors": [
     {
       "name": "Semiconductors",
-      "direction": "positive",
-      "score": 8.0,
-      "rationale": "엔비디아의 AI 신규 제휴 모멘텀과 대만 TSMC의 미국 내 2나노 공장 건립 가속화 등 글로벌 첨단 반도체 및 AI 인프라 투자가 강한 긍정적 모멘텀을 형성하고 있습니다.",
+      "direction": "neutral",
+      "score": -1.5,
+      "rationale": "미국 시장에서 AI 밸류에이션 고점 논란과 마이크론의 호실적 뒤 차익실현 매물이 출회되며 하락 압력을 받았으나, 아시아에서는 TSMC의 226억 달러 규모 미국 공장 신설 등 공격적인 설비 투자가 진행되고 있어 상쇄 흐름을 보입니다.",
       "related_tickers": [
-        "NVDA",
+        "MU",
         "TSM",
-        "MU"
+        "NVDA"
       ],
       "source_regions": [
         "US",
@@ -19,12 +19,25 @@
     {
       "name": "Consumer Discretionary",
       "direction": "negative",
-      "score": -7.5,
-      "rationale": "유럽 스텔란티스의 생산 중단 및 대금 지급 연기 사태, 일본의 친환경차 고율 과세 검토, 미국의 대중국 커넥티드카 규제 강화 등 완성차 및 관련 공급망 전반에 악재가 중첩되었습니다.",
+      "score": -5.0,
+      "rationale": "미국 나이키의 전 주요 시장 매출 감소 및 어닝 미스로 인한 소비 둔화 우려가 시장을 압박하고 있습니다. 중국 EV 업체들의 글로벌 확장 시도가 이어지고 있으나 IP 분쟁 등 리스크가 공존합니다.",
       "related_tickers": [
-        "STLA",
-        "TSLA",
-        "TM"
+        "NKE",
+        "BYD"
+      ],
+      "source_regions": [
+        "US",
+        "ASIA"
+      ]
+    },
+    {
+      "name": "Financials",
+      "direction": "positive",
+      "score": 6.0,
+      "rationale": "유럽중앙은행(ECB)의 기준금리 인상으로 인한 예대마진 환경 개선, 한국의 신년 대출 한도 리셋에 따른 자금 집행 재개, 일본 기업들의 사상 최대 외화채 발행 등 글로벌 금융 시장 내 자금 조달 및 대출 모멘텀이 긍정적입니다.",
+      "related_tickers": [
+        "JPM",
+        "BNP"
       ],
       "source_regions": [
         "US",
@@ -33,50 +46,27 @@
       ]
     },
     {
-      "name": "Communication Services",
-      "direction": "negative",
-      "score": -6.0,
-      "rationale": "EU 집행위가 틱톡에 19억 유로의 역대 최대 벌금을 부과하고 중독성 기능을 제한함에 따라 소셜 미디어 및 플랫폼 기업들에 대한 글로벌 규제 리스크가 심화되었습니다.",
-      "related_tickers": [
-        "META",
-        "SNAP"
-      ],
-      "source_regions": [
-        "EU"
-      ]
-    },
-    {
       "name": "Energy",
       "direction": "positive",
-      "score": 6.5,
-      "rationale": "이란 전쟁 지정학적 여파로 인한 공급 불안과 에너지 쇼크 우려가 제기되며 단기 유가 상승 및 원자재 가격 상방 압력을 자극하고 있습니다.",
+      "score": 4.5,
+      "rationale": "이란 사태 등 중동 지정학적 리스크 심화로 인한 에너지 인플레이션 압박으로 유가 상승 모멘텀이 지속되고 있습니다. 다만 폴란드 오를렌의 가스 거래 중단과 같은 인프라 사이버 공격 리스크가 수반됩니다.",
       "related_tickers": [
         "XOM",
-        "SHEL",
-        "TTE"
+        "SHEL"
       ],
       "source_regions": [
         "EU"
-      ]
-    },
-    {
-      "name": "Real Estate",
-      "direction": "negative",
-      "score": -6.0,
-      "rationale": "한국의 강남발 부동산 한파와 건설업 실적 부진 장기화 등 아시아 주요국의 실물 부동산 경기 둔화세가 뚜렷합니다.",
-      "related_tickers": [
-        "PLD",
-        "EQIX"
-      ],
-      "source_regions": [
-        "ASIA"
       ]
     }
   ],
   "conflicting_signals": [
     {
-      "sector": "Financials",
-      "note": "유럽은 ECB의 기준금리 추가 인상으로 은행권 수익성(NII) 개선 기대가 존재하는 반면, 아시아는 중국 증시 부진 및 외화 펀드 손실, 한국 증시 부양책 기대감이 상충하고 있습니다."
+      "sector": "Semiconductors",
+      "note": "미국은 AI 밸류에이션 부담과 부채 증가 우려로 둔화(부정적) 양상인 반면, 아시아는 TSMC의 대규모 투자 확정 등 공급망 확장(긍정적) 소식이 교차하고 있습니다."
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "note": "미국은 나이키 어닝 미스로 대표되는 전반적인 경기소비재 둔화(부정적) 신호가 강한 반면, 아시아는 전기차(EV) 브랜드를 중심으로 한 글로벌 영토 확장(긍정적) 움직임이 대조를 이룹니다."
     }
   ]
 }

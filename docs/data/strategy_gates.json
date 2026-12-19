@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "gates": [
     {
       "id": "T1",
@@ -11,7 +11,7 @@
       "value": "+72%",
       "note": "M7 4사 연간 캐펙스 합산 $409B YoY +72% -- 정상 (임계 +15% 미달) (실제 지출 기준, 가이던스 아님)",
       "auto": true,
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "id": "T2",
@@ -32,10 +32,10 @@
       "desc": "^IRX(13주 T-bill) 4.25% 초과 -- 연준 기준금리 근사",
       "threshold": ">= 4.25%",
       "status": true,
-      "value": "4.28%",
-      "note": "단기금리(^IRX) 4.28% -- WARNING: 4.25% 임계 도달",
+      "value": "4.29%",
+      "note": "단기금리(^IRX) 4.29% -- WARNING: 4.25% 임계 도달",
       "auto": true,
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "id": "T4",
@@ -59,7 +59,7 @@
       "value": "DIO 132d(18.8wk) YoY+10d",
       "note": "MU DIO 132일(18.8주) YoY+10d -- 정상 (D램 재고 대리지표)",
       "auto": true,
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "id": "T6",
@@ -71,7 +71,7 @@
       "value": "경고 1사",
       "note": "M7 D&A/OI -- WARNING: META(+31pp) | AMZN:75% | MSFT:26% | GOOGL:21% | META:55%",
       "auto": true,
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "id": "T7",
@@ -80,10 +80,10 @@
       "desc": "H100 GPU 렌탈 단가($/GPU-hour) 분기 -15% 이상 하락 (RunPod/Vast.ai)",
       "threshold": "-15% 분기",
       "status": false,
-      "value": "$2.69/hr (d90:+0%)",
-      "note": "H100 렌탈 단가 $2.69/GPU-hr -- 90일 전(2026-09-19: $2.69) 대비 +0% (여유 -15%p)",
+      "value": "$2.69/hr (d90:+4%)",
+      "note": "H100 렌탈 단가 $2.69/GPU-hr -- 90일 전(2026-09-20: $2.59) 대비 +4% (여유 -19%p)",
       "auto": true,
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "id": "T8",
@@ -92,10 +92,10 @@
       "desc": "어센드 960 정상 출시·양산 확인 or CXMT HBM3E 양산 개시",
       "threshold": "이벤트 발생",
       "status": true,
-      "value": "2건 감지",
-      "note": "뉴스 감지 -- [CXMT-HBM3E] Weekly news roundup: Weekly news roundup: Arizona chips cost twice Tai | [CXMT-HBM3E] CXMT to Start HBM3E Mass Production by the End of 2026 - TechPowerUp",
+      "value": "1건 감지",
+      "note": "뉴스 감지 -- [CXMT-HBM3E] CXMT to Start HBM3E Mass Production by the End of 2026 - TechPowerUp",
       "auto": true,
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     }
   ],
   "lit_count": 3,

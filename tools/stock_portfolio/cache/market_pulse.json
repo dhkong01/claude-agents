@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "indices": {
     "nasdaq": {
-      "price": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14,
+      "price": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 48973.79,
-      "change": 1057.37,
-      "change_pct": 2.21,
+      "price": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7196.6,
-      "change": 222.52,
-      "change_pct": 3.19,
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
       "label": "S&P500",
       "region": "US"
     },
     "kospi": {
-      "price": 5187.85,
-      "change": 148.16,
-      "change_pct": 2.94,
+      "price": 5153.66,
+      "change": 113.97,
+      "change_pct": 2.26,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 751.57,
-      "change": 19.05,
-      "change_pct": 2.6,
+      "price": 743.46,
+      "change": 10.94,
+      "change_pct": 1.49,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60465.08,
-      "change": 2431.97,
-      "change_pct": 4.19,
+      "price": 59765.96,
+      "change": 1732.85,
+      "change_pct": 2.99,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3622.14,
-      "change": -5.43,
-      "change_pct": -0.15,
+      "price": 3616.04,
+      "change": -6.1,
+      "change_pct": -0.17,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10806.19,
-      "change": 34.32,
-      "change_pct": 0.32,
+      "price": 10813.23,
+      "change": 7.04,
+      "change_pct": 0.07,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
     "total": 515,
-    "advancers": 310,
-    "decliners": 203,
-    "unchanged": 2,
-    "adv_pct": 60.2,
+    "advancers": 423,
+    "decliners": 91,
+    "unchanged": 1,
+    "adv_pct": 82.1,
     "coverage": 99.6,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,17 +73,17 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 20.38,
+    "vix": 17.39,
     "volatility": "NORMAL",
-    "fear_greed": 32.0,
+    "fear_greed": 40.4,
     "fear_greed_rating": "fear",
-    "yield2y": 4.71,
-    "yield10y": 4.97,
-    "yield30y": 5.36,
+    "yield2y": 4.81,
+    "yield10y": 4.98,
+    "yield30y": 5.37,
     "rate_env": "HIGH",
     "dollar_trend": "FLAT",
     "market_trend": "BEAR",
-    "mfi": 35.3,
+    "mfi": 36.7,
     "mfi_signal": "중립"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "indices": {
     "nasdaq": {
       "price": 24888.18,
@@ -23,49 +23,49 @@
       "region": "US"
     },
     "kospi": {
-      "price": 5153.66,
-      "change": 113.97,
-      "change_pct": 2.26,
+      "price": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 743.46,
-      "change": 10.94,
-      "change_pct": 1.49,
+      "price": 746.92,
+      "change": 3.46,
+      "change_pct": 0.47,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 59765.96,
-      "change": 1732.85,
-      "change_pct": 2.99,
+      "price": 60482.35,
+      "change": 716.39,
+      "change_pct": 1.2,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3616.04,
-      "change": -6.1,
-      "change_pct": -0.17,
+      "price": 3619.74,
+      "change": 3.7,
+      "change_pct": 0.1,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10813.23,
-      "change": 7.04,
-      "change_pct": 0.07,
+      "price": 10722.55,
+      "change": -90.68,
+      "change_pct": -0.84,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
     "total": 515,
-    "advancers": 423,
-    "decliners": 91,
+    "advancers": 415,
+    "decliners": 99,
     "unchanged": 1,
-    "adv_pct": 82.1,
+    "adv_pct": 80.6,
     "coverage": 99.6,
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -81,18 +81,18 @@
     "yield10y": 4.98,
     "yield30y": 5.37,
     "rate_env": "HIGH",
-    "dollar_trend": "FLAT",
+    "dollar_trend": "STRENGTHENING",
     "market_trend": "BEAR",
-    "mfi": 36.7,
+    "mfi": 45.0,
     "mfi_signal": "중립"
   },
   "guru_insights": [
     {
       "name": "Warren Buffett",
-      "insight": "Warren Buffett의 유언장 내용과 투명성에 대한 정보가 상속 계획 수립에 주는 시사점을 다루고 있다.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories"
+      "insight": "버핏 룰(Buffett Rule)을 AI에 적용해 종목을 선정하는 방식에 대한 Barron's의 분석 기사입니다.",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVVvR1Z5OEhXU0V2RlpOX1hhUXF1MkdBRUs1Znd0OGFjTnlKMktFWE5HbnVpSVd1U01VcW1sRkswZGN1cXJqQ0hmUDEyTzF4SE9qSFV6SkRocXJRdmQzRmRmZlo5YXMzMDJsdXlCTnBkNUl0S0wxMEJHRFF5bGN5NzZsS2ozb2hPb3ZR?oc=5"
     }
   ],
-  "guru_date": "2026-12-19"
+  "guru_date": "2026-12-20"
 }

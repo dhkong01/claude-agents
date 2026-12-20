@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "analyzed": 138,
   "top10": [
     {
@@ -18,7 +18,7 @@
       "industry": "Software - Infrastructure",
       "market_cap": 139462606848,
       "price": 189.82,
-      "rs_rating": 96.9
+      "rs_rating": 97.6
     },
     {
       "ticker": "CSCO",
@@ -36,25 +36,7 @@
       "industry": "Communication Equipment",
       "market_cap": 516342448128,
       "price": 130.97,
-      "rs_rating": 92.1
-    },
-    {
-      "ticker": "REGN",
-      "canslim_score": 64,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 10,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "market_cap": 106540949504,
-      "price": 1029.9,
-      "rs_rating": 94.8
+      "rs_rating": 93.5
     },
     {
       "ticker": "ANET",
@@ -72,25 +54,25 @@
       "industry": "Computer Hardware",
       "market_cap": 285781622784,
       "price": 226.2,
-      "rs_rating": 93.5
+      "rs_rating": 94.8
     },
     {
-      "ticker": "SHOP",
+      "ticker": "REGN",
       "canslim_score": 64,
       "scores": {
         "C": 10,
         "A": 10,
-        "N": 7,
-        "S": 10,
+        "N": 10,
+        "S": 7,
         "L": 10,
         "I": 10,
         "M": 7
       },
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "market_cap": 213189574656,
-      "price": 165.71,
-      "rs_rating": 90.0
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "market_cap": 106540949504,
+      "price": 1029.9,
+      "rs_rating": 94.2
     },
     {
       "ticker": "PANW",
@@ -111,6 +93,24 @@
       "rs_rating": 99.0
     },
     {
+      "ticker": "SHOP",
+      "canslim_score": 61,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 7,
+        "S": 10,
+        "L": 7,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "market_cap": 213189574656,
+      "price": 165.71,
+      "rs_rating": 85.2
+    },
+    {
       "ticker": "MU",
       "canslim_score": 58,
       "scores": {
@@ -124,9 +124,9 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 915176947712,
+      "market_cap": 911726346240,
       "price": 806.37,
-      "rs_rating": 96.2
+      "rs_rating": 95.5
     },
     {
       "ticker": "AMGN",
@@ -144,7 +144,25 @@
       "industry": "Drug Manufacturers - General",
       "market_cap": 257225048064,
       "price": 475.54,
-      "rs_rating": 92.8
+      "rs_rating": 92.1
+    },
+    {
+      "ticker": "TXN",
+      "canslim_score": 58,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 4,
+        "S": 7,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "market_cap": 274039701504,
+      "price": 299.9,
+      "rs_rating": 91.4
     },
     {
       "ticker": "ABNB",
@@ -162,25 +180,7 @@
       "industry": "Travel Services",
       "market_cap": 110021361664,
       "price": 184.37,
-      "rs_rating": 87.9
-    },
-    {
-      "ticker": "PLTR",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 10,
-        "S": 4,
-        "L": 7,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "market_cap": 492163956736,
-      "price": 204.26,
-      "rs_rating": 84.5
+      "rs_rating": 89.3
     }
   ]
 }

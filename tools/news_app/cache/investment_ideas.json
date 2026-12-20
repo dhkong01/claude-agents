@@ -1,9 +1,23 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "horizons": {
     "1w": [
       {
-        "theme": "지정학 충격 및 에너지 인프라 차질 단기 모멘텀",
+        "theme": "ECB 금리 인상 직후 유럽 은행주 NIM 개선 모멘텀",
+        "sectors": [
+          "Financials"
+        ],
+        "tickers": [
+          "BNP",
+          "DB",
+          "ING"
+        ],
+        "rationale": "ECB의 기준금리 추가 인상 결정으로 유럽 주요 은행들의 순이자마진(NIM) 단기 개선 모멘텀이 즉각 반영될 가능성이 높습니다.",
+        "risk": "유럽 경기 둔화 우려 및 신용 리스크 증가 가능성",
+        "conviction": "high"
+      },
+      {
+        "theme": "중동·흑해 지정학 충돌에 따른 단기 유가 상승 수혜",
         "sectors": [
           "Energy"
         ],
@@ -11,132 +25,122 @@
           "XOM",
           "SHEL"
         ],
-        "rationale": "이란 사태 장기화 우려와 폴란드 오를렌 가스 거래 중단 소식이 단기 유가 및 에너지 변동성을 자극하며 상승 모멘텀 제공",
-        "risk": "사이버 공격 사태의 조기 해결 및 중동 지정학적 긴장 완화",
+        "rationale": "미·이란 충돌과 흑해 드론 피격 등 지정학적 불안 요인으로 단기 원자재 가격 상승 압력이 고조되고 있습니다.",
+        "risk": "지정학적 긴장 완화시 유가 급반락 가능성",
         "conviction": "high"
-      },
-      {
-        "theme": "AI 반도체 밸류에이션 부담 및 실적 후 차익실현",
-        "sectors": [
-          "Semiconductors"
-        ],
-        "tickers": [
-          "MU",
-          "NVDA"
-        ],
-        "rationale": "마이크론의 호실적에도 불구하고 인프라 투자용 부채 우려와 AI 밸류에이션 고점 논란으로 인한 단기 차익실현 매물 출회",
-        "risk": "AI 인프라 추가 수주 소식 및 반도체 매수세 재유입",
-        "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "ECB 금리 인상 수혜 유럽 은행주 단기 자금 유입",
-        "sectors": [
-          "Financials"
-        ],
-        "tickers": [
-          "BNP",
-          "JPM"
-        ],
-        "rationale": "ECB의 2026년 3번째 기준금리 인상으로 예대마진 개선 기대감이 고조되며 유로존 금융주 중심의 자금 유입 모멘텀 형성",
-        "risk": "금리 인상에 따른 경기 침체 및 대출 부실화 가능성",
-        "conviction": "high"
-      },
-      {
-        "theme": "글로벌 경기소비재 실적 둔화 우려",
-        "sectors": [
-          "Consumer Discretionary"
-        ],
-        "tickers": [
-          "NKE"
-        ],
-        "rationale": "나이키의 주요 시장 매출 감소 및 어닝 미스로 대표되는 글로벌 소비 심리 위축이 단기 섹터 약세 압력으로 작용",
-        "risk": "중국 등 신흥국 시장에서의 소비 회복 신호",
-        "conviction": "medium"
-      }
-    ],
-    "3m": [
-      {
-        "theme": "국가 인프라 및 AI 기술 고도화에 따른 사이버 보안 수요",
+        "theme": "미국 핵심 반도체 기업 견조한 실적 랠리",
         "sectors": [
           "Technology"
-        ],
-        "tickers": [
-          "CRWD",
-          "PANW"
-        ],
-        "rationale": "유럽 에너지 인프라 사이버 공격과 아시아권 AI 도입 부작용 리스크가 부각됨에 따라 기업 및 정부의 보안 투자 확대",
-        "risk": "IT 예산 감축 및 보안 솔루션 도입 지연",
-        "conviction": "high"
-      },
-      {
-        "theme": "통화정책 긴축 지속 및 자금 조달 모멘텀",
-        "sectors": [
-          "Financials"
-        ],
-        "tickers": [
-          "BNP",
-          "JPM"
-        ],
-        "rationale": "ECB 긴축 기조 및 아시아 지역 신년 대출 한도 리셋, 기업 외화채 발행 증가로 대출 및 자금 조달 관련 실적 개선 모멘텀 지속",
-        "risk": "신용 리스크 확대 및 기업 채무 불이행 위험",
-        "conviction": "medium"
-      }
-    ],
-    "6m": [
-      {
-        "theme": "반도체 공급망 재편 및 미국 현지 투자 가속화",
-        "sectors": [
-          "Semiconductors"
-        ],
-        "tickers": [
-          "TSM",
-          "NVDA"
-        ],
-        "rationale": "TSMC의 226억 달러 규모 미국 공장 신설 등 아시아 반도체 기업들의 공급망 현지화 투자에 따른 밸류체인 수혜",
-        "risk": "미국 공장 건설 지연, 공정 수율 문제 및 비용 증가",
-        "conviction": "high"
-      },
-      {
-        "theme": "신흥 EV 업체의 글로벌 시장 침투 및 통상 분쟁",
-        "sectors": [
-          "Consumer Discretionary"
-        ],
-        "tickers": [
-          "BYD"
-        ],
-        "rationale": "중국 전기차 업체의 해외 영토 확장이 본격화되는 가운데 공급망 확장과 시장 점유율 상승 모멘텀 유지",
-        "risk": "글로벌 특허/IP 분쟁 심화 및 선진국 무역 규제 강화",
-        "conviction": "medium"
-      }
-    ],
-    "1y": [
-      {
-        "theme": "지정학 구조 변화와 지속적 에너지 인플레이션 레짐",
-        "sectors": [
-          "Energy"
-        ],
-        "tickers": [
-          "XOM",
-          "SHEL"
-        ],
-        "rationale": "중동 지정학적 불안 장기화와 에너지 인프라 안보 우려가 고착화되면서 고유가 레짐 지속 및 에너지 기업 수익성 유지",
-        "risk": "글로벌 경기 침체로 인한 원유 수요 급감 및 친환경 에너지 전환 가속화",
-        "conviction": "high"
-      },
-      {
-        "theme": "AI 인프라 투자 구조조정과 재무 건전성 재평가",
-        "sectors": [
-          "Technology",
-          "Semiconductors"
         ],
         "tickers": [
           "NVDA",
           "MU"
         ],
-        "rationale": "천문학적인 AI 투자와 부채 부담에 따라 단순 기대감을 넘어 선별적 수익성 및 재무 건전성에 기반한 빅테크 레짐 전환",
-        "risk": "AI 킬러 앱 등장에 따른 2차 랠리 폭발 및 투자비용 상쇄",
+        "rationale": "마이크론과 엔비디아를 필두로 S&P 500 내 핵심 이익 창출력이 검증되며 미국 기술주 중심의 자금 유입이 지속되고 있습니다.",
+        "risk": "아시아(TSMC) 관련 대외 지정학적 압박 및 정치적 불확실성",
+        "conviction": "high"
+      },
+      {
+        "theme": "실적 쇼크 및 리콜 악재로 인한 경기소비재 단기 약세",
+        "sectors": [
+          "Consumer Discretionary"
+        ],
+        "tickers": [
+          "NKE",
+          "TSLA"
+        ],
+        "rationale": "나이키의 매출 부진과 중국 내 프리미엄 EV 리콜 사태가 단기 자금 유출 요인으로 작용하고 있습니다.",
+        "risk": "중국 시장 소비 심리 반등 또는 정책 지원책 발표 가능성",
+        "conviction": "medium"
+      }
+    ],
+    "3m": [
+      {
+        "theme": "ECB 통화 긴축 기조 장기화 및 금리 인상 파급 효과",
+        "sectors": [
+          "Financials"
+        ],
+        "tickers": [
+          "BNP",
+          "ING"
+        ],
+        "rationale": "분기 기준 ECB의 연속 금리 인상 기조가 유럽 금융권의 실적 개선으로 연결되며 중기 수혜가 지속될 전망입니다.",
+        "risk": "역내 인플레이션 지속에 따른 경기 침체 전환 위험",
+        "conviction": "medium"
+      },
+      {
+        "theme": "아시아 부동산 구조조정 및 세제 압박 하방 리스크",
+        "sectors": [
+          "Real Estate"
+        ],
+        "tickers": [
+          "0016.HK",
+          "1113.HK"
+        ],
+        "rationale": "홍콩의 부실 자산 구조조정과 아시아 주요국의 보유세 부담 증가 등 정책적/구조적 리스크가 1분기 내내 섹터를 압박할 가능성이 큽니다.",
+        "risk": "아시아 각국 정부의 부동산 시장 경기 부양책 시행",
+        "conviction": "medium"
+      }
+    ],
+    "6m": [
+      {
+        "theme": "유럽 에너지 공급망 차질 및 인프라 안보 강화 수혜",
+        "sectors": [
+          "Energy"
+        ],
+        "tickers": [
+          "SHEL",
+          "TTE",
+          "XOM"
+        ],
+        "rationale": "오를렌 사이버 공격 등 유럽 가스 공급망 위협과 인프라 안보 우려로 인해 글로벌 메이저 에너지 기업들의 수급적 우위가 유지될 것입니다.",
+        "risk": "글로벌 경기 둔화에 따른 원유·가스 수요 감소",
+        "conviction": "high"
+      },
+      {
+        "theme": "미 대만 압박 및 공급망 재편에 따른 반도체 양극화",
+        "sectors": [
+          "Technology"
+        ],
+        "tickers": [
+          "MU",
+          "NVDA"
+        ],
+        "rationale": "미국의 대만 반도체 공급망 압박 등 지정학적 리스크 속에 미국 내 거점을 둔 반도체 우량주의 중장기 반사이익이 기대됩니다.",
+        "risk": "글로벌 공급망 분절화에 따른 생산 비용 대폭 증가",
+        "conviction": "medium"
+      }
+    ],
+    "1y": [
+      {
+        "theme": "AI 기술 패러다임 전환과 메모리 패밀리 수익성 격차 확대",
+        "sectors": [
+          "Technology"
+        ],
+        "tickers": [
+          "NVDA",
+          "MU",
+          "MSFT"
+        ],
+        "rationale": "장기적으로 AI 생태계 확장과 고성능 메모리 수요가 구조적 랠리를 이끌며 거시적 변동성을 극복할 핵심 동력으로 작동합니다.",
+        "risk": "AI 투자 회수 기간 연장 및 거시 경제 냉각",
+        "conviction": "high"
+      },
+      {
+        "theme": "지정학 리스크 구조화 및 에너시 안보 패러다임의 고착화",
+        "sectors": [
+          "Energy"
+        ],
+        "tickers": [
+          "TTE",
+          "SHEL"
+        ],
+        "rationale": "미·중 지정학적 갈등과 중동 불안이 정례화됨에 따라 에너지 자원 안보의 가치 상승이 연간 단위 테마로 고착화될 전망입니다.",
+        "risk": "탈탄소 친환경 정책 속도 가속화 및 신재생 에너지 대체",
         "conviction": "medium"
       }
     ]

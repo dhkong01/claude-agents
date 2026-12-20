@@ -1,29 +1,28 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sectors": [
     {
-      "name": "Semiconductors",
-      "direction": "neutral",
-      "score": -1.5,
-      "rationale": "미국 시장에서 AI 밸류에이션 고점 논란과 마이크론의 호실적 뒤 차익실현 매물이 출회되며 하락 압력을 받았으나, 아시아에서는 TSMC의 226억 달러 규모 미국 공장 신설 등 공격적인 설비 투자가 진행되고 있어 상쇄 흐름을 보입니다.",
+      "name": "Technology",
+      "direction": "positive",
+      "score": 7.5,
+      "rationale": "미국 증시의 강한 랠리 속에 마이크론과 엔비디아를 필두로 한 핵심 기술주들의 영업이익 모멘텀이 시장 전반의 상승세를 견인하고 있습니다.",
       "related_tickers": [
+        "NVDA",
         "MU",
-        "TSM",
-        "NVDA"
+        "MSFT"
       ],
       "source_regions": [
-        "US",
-        "ASIA"
+        "US"
       ]
     },
     {
       "name": "Consumer Discretionary",
       "direction": "negative",
-      "score": -5.0,
-      "rationale": "미국 나이키의 전 주요 시장 매출 감소 및 어닝 미스로 인한 소비 둔화 우려가 시장을 압박하고 있습니다. 중국 EV 업체들의 글로벌 확장 시도가 이어지고 있으나 IP 분쟁 등 리스크가 공존합니다.",
+      "score": -6.5,
+      "rationale": "미국 나이키의 실적 쇼크 및 주요 시장 매출 부진과 함께 아시아(중국) 내 프리미엄 전기차 리콜 사태가 발생하며 경기소비재 섹터 전반에 부담으로 작용하고 있습니다.",
       "related_tickers": [
         "NKE",
-        "BYD"
+        "TSLA"
       ],
       "source_regions": [
         "US",
@@ -31,42 +30,51 @@
       ]
     },
     {
-      "name": "Financials",
+      "name": "Energy",
       "direction": "positive",
-      "score": 6.0,
-      "rationale": "유럽중앙은행(ECB)의 기준금리 인상으로 인한 예대마진 환경 개선, 한국의 신년 대출 한도 리셋에 따른 자금 집행 재개, 일본 기업들의 사상 최대 외화채 발행 등 글로벌 금융 시장 내 자금 조달 및 대출 모멘텀이 긍정적입니다.",
+      "score": 6.8,
+      "rationale": "미·이란 지정학적 충돌과 흑해 해상 드론 피격, 유럽 가스 공급망 차질(오를렌 사이버 공격) 등으로 인해 에너지 원자재 가격 상승 압력이 고조되고 있습니다.",
       "related_tickers": [
-        "JPM",
-        "BNP"
+        "SHEL",
+        "TTE",
+        "XOM"
       ],
       "source_regions": [
-        "US",
-        "ASIA",
         "EU"
       ]
     },
     {
-      "name": "Energy",
+      "name": "Financials",
       "direction": "positive",
-      "score": 4.5,
-      "rationale": "이란 사태 등 중동 지정학적 리스크 심화로 인한 에너지 인플레이션 압박으로 유가 상승 모멘텀이 지속되고 있습니다. 다만 폴란드 오를렌의 가스 거래 중단과 같은 인프라 사이버 공격 리스크가 수반됩니다.",
+      "score": 5.5,
+      "rationale": "유럽중앙은행(ECB)의 2026년 세 번째 기준금리 인상 단행으로 역내 은행권의 순이자마진(NIM) 수혜가 기대됩니다.",
       "related_tickers": [
-        "XOM",
-        "SHEL"
+        "BNP",
+        "ING",
+        "DB"
       ],
       "source_regions": [
         "EU"
+      ]
+    },
+    {
+      "name": "Real Estate",
+      "direction": "negative",
+      "score": -5.8,
+      "rationale": "홍콩 부동산 및 부실 자산 구조조정 리스크와 한국의 보유세 부담 증가 등 아시아 지역 내 부동산 시장 악재가 지속되고 있습니다.",
+      "related_tickers": [
+        "0016.HK",
+        "1113.HK"
+      ],
+      "source_regions": [
+        "ASIA"
       ]
     }
   ],
   "conflicting_signals": [
     {
       "sector": "Semiconductors",
-      "note": "미국은 AI 밸류에이션 부담과 부채 증가 우려로 둔화(부정적) 양상인 반면, 아시아는 TSMC의 대규모 투자 확정 등 공급망 확장(긍정적) 소식이 교차하고 있습니다."
-    },
-    {
-      "sector": "Consumer Discretionary",
-      "note": "미국은 나이키 어닝 미스로 대표되는 전반적인 경기소비재 둔화(부정적) 신호가 강한 반면, 아시아는 전기차(EV) 브랜드를 중심으로 한 글로벌 영토 확장(긍정적) 움직임이 대조를 이룹니다."
+      "note": "미국 시장은 마이크론의 이익 창출력 확대 등 실적 모멘텀이 매우 긍정적인 반면, 아시아 시장은 트럼프의 TSMC 관련 정치적 압박 및 공급망 재편 지정학 리스크로 부정적 우려가 교차하고 있습니다."
     }
   ]
 }

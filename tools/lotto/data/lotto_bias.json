@@ -1,18 +1,18 @@
 {
-  "evaluated_draw": 1254,
+  "evaluated_draw": 1255,
   "window": [
-    955,
-    1254
+    956,
+    1255
   ],
   "tests": {
     "chi2": {
-      "stat": 33.8,
-      "p": 0.7353,
+      "stat": 34.55,
+      "p": 0.7063,
       "threshold": 0.01
     },
     "persistence": {
-      "stat": 0.0612,
-      "p": 0.3347,
+      "stat": 0.09,
+      "p": 0.2597,
       "threshold": 0.05
     }
   },
@@ -144,6 +144,12 @@
       "detected": false,
       "p_chi2": 0.7353,
       "p_persist": 0.3347
+    },
+    {
+      "draw": 1255,
+      "detected": false,
+      "p_chi2": 0.7063,
+      "p_persist": 0.2597
     }
   ]
 }

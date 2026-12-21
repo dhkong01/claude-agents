@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "indices": {
     "nasdaq": {
       "price": 24888.18,
@@ -23,23 +23,23 @@
       "region": "US"
     },
     "kospi": {
-      "price": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06,
+      "price": 5179.68,
+      "change": 29.2,
+      "change_pct": 0.57,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 746.92,
-      "change": 3.46,
-      "change_pct": 0.47,
+      "price": 758.39,
+      "change": 11.47,
+      "change_pct": 1.54,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60482.35,
-      "change": 716.39,
-      "change_pct": 1.2,
+      "price": 60999.76,
+      "change": 517.41,
+      "change_pct": 0.86,
       "label": "니케이225",
       "region": "ASIA"
     },

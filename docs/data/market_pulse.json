@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "indices": {
     "nasdaq": {
       "price": 24888.18,
@@ -23,23 +23,23 @@
       "region": "US"
     },
     "kospi": {
-      "price": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06,
+      "price": 5179.68,
+      "change": 29.2,
+      "change_pct": 0.57,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 746.92,
-      "change": 3.46,
-      "change_pct": 0.47,
+      "price": 758.39,
+      "change": 11.47,
+      "change_pct": 1.54,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60482.35,
-      "change": 716.39,
-      "change_pct": 1.2,
+      "price": 60999.76,
+      "change": 517.41,
+      "change_pct": 0.86,
       "label": "니케이225",
       "region": "ASIA"
     },
@@ -89,10 +89,10 @@
   "guru_insights": [
     {
       "name": "Warren Buffett",
-      "insight": "버핏 룰(Buffett Rule)을 AI에 적용해 종목을 선정하는 방식에 대한 Barron's의 분석 기사입니다.",
+      "insight": "버크셔 해서웨이의 델타항공 지분율이 10%를 넘어섰다.",
       "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVVvR1Z5OEhXU0V2RlpOX1hhUXF1MkdBRUs1Znd0OGFjTnlKMktFWE5HbnVpSVd1U01VcW1sRkswZGN1cXJqQ0hmUDEyTzF4SE9qSFV6SkRocXJRdmQzRmRmZlo5YXMzMDJsdXlCTnBkNUl0S0wxMEJHRFF5bGN5NzZsS2ozb2hPb3ZR?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2drZGZfUnVzX0pyZGR6SHhtUEJTRWFqd3FLdlEwaEMtVVdIeE80Q0pNS1R6SFdkaVdoa2szOVhPMzBMZmQyWDBmblhONmtseC0zUFdnM1BVdEJSX2d1OGtYaEhzSTFicTNNWW9IWHZlVjVCZEI4cF9nTERHS2lxS2RwTlZVMTRWZmc?oc=5"
     }
   ],
-  "guru_date": "2026-12-20"
+  "guru_date": "2026-12-21"
 }

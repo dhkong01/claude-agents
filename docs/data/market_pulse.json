@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "indices": {
     "nasdaq": {
-      "price": 24888.18,
-      "change": 468.0,
-      "change_pct": 1.92,
+      "price": 25017.28,
+      "change": 129.1,
+      "change_pct": 0.52,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 49574.63,
-      "change": 600.84,
-      "change_pct": 1.23,
+      "price": 49799.83,
+      "change": 225.2,
+      "change_pct": 0.45,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7301.33,
-      "change": 104.73,
-      "change_pct": 1.46,
+      "price": 7349.16,
+      "change": 47.83,
+      "change_pct": 0.66,
       "label": "S&P500",
       "region": "US"
     },
     "kospi": {
-      "price": 5179.68,
-      "change": 29.2,
-      "change_pct": 0.57,
+      "price": 5190.5,
+      "change": -99.84,
+      "change_pct": -1.89,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 758.39,
-      "change": 11.47,
-      "change_pct": 1.54,
+      "price": 746.69,
+      "change": -12.5,
+      "change_pct": -1.65,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60999.76,
-      "change": 517.41,
-      "change_pct": 0.86,
+      "price": 61489.32,
+      "change": 50.56,
+      "change_pct": 0.08,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3619.74,
-      "change": 3.7,
-      "change_pct": 0.1,
+      "price": 3610.84,
+      "change": -13.42,
+      "change_pct": -0.37,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10722.55,
-      "change": -90.68,
-      "change_pct": -0.84,
+      "price": 10719.79,
+      "change": -113.24,
+      "change_pct": -1.05,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
     "total": 515,
-    "advancers": 415,
-    "decliners": 99,
+    "advancers": 312,
+    "decliners": 202,
     "unchanged": 1,
-    "adv_pct": 80.6,
+    "adv_pct": 60.6,
     "coverage": 99.6,
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,26 +73,19 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 17.39,
+    "vix": 17.0,
     "volatility": "NORMAL",
-    "fear_greed": 40.4,
+    "fear_greed": 40.1,
     "fear_greed_rating": "fear",
     "yield2y": 4.81,
-    "yield10y": 4.98,
-    "yield30y": 5.37,
+    "yield10y": 5.01,
+    "yield30y": 5.4,
     "rate_env": "HIGH",
-    "dollar_trend": "STRENGTHENING",
+    "dollar_trend": "FLAT",
     "market_trend": "BEAR",
-    "mfi": 45.0,
+    "mfi": 45.5,
     "mfi_signal": "중립"
   },
-  "guru_insights": [
-    {
-      "name": "Warren Buffett",
-      "insight": "버크셔 해서웨이의 델타항공 지분율이 10%를 넘어섰다.",
-      "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2drZGZfUnVzX0pyZGR6SHhtUEJTRWFqd3FLdlEwaEMtVVdIeE80Q0pNS1R6SFdkaVdoa2szOVhPMzBMZmQyWDBmblhONmtseC0zUFdnM1BVdEJSX2d1OGtYaEhzSTFicTNNWW9IWHZlVjVCZEI4cF9nTERHS2lxS2RwTlZVMTRWZmc?oc=5"
-    }
-  ],
-  "guru_date": "2026-12-21"
+  "guru_insights": [],
+  "guru_date": "2026-12-22"
 }

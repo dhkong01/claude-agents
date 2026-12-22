@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "rs90_count": 14,
   "stocks": [
     {
@@ -7,11 +7,11 @@
       "rs_rating": 99.0
     },
     {
-      "ticker": "CRWD",
+      "ticker": "FTNT",
       "rs_rating": 98.3
     },
     {
-      "ticker": "FTNT",
+      "ticker": "CRWD",
       "rs_rating": 97.6
     },
     {
@@ -23,19 +23,19 @@
       "rs_rating": 96.2
     },
     {
-      "ticker": "MU",
+      "ticker": "ANET",
       "rs_rating": 95.5
     },
     {
-      "ticker": "ANET",
+      "ticker": "MU",
       "rs_rating": 94.8
     },
     {
-      "ticker": "REGN",
+      "ticker": "CSCO",
       "rs_rating": 94.2
     },
     {
-      "ticker": "CSCO",
+      "ticker": "REGN",
       "rs_rating": 93.5
     },
     {
@@ -43,23 +43,23 @@
       "rs_rating": 92.8
     },
     {
-      "ticker": "AMGN",
+      "ticker": "ABNB",
       "rs_rating": 92.1
     },
     {
-      "ticker": "TXN",
+      "ticker": "ADP",
       "rs_rating": 91.4
     },
     {
-      "ticker": "ADP",
+      "ticker": "AMGN",
       "rs_rating": 90.7
     },
     {
-      "ticker": "MPWR",
+      "ticker": "TXN",
       "rs_rating": 90.0
     },
     {
-      "ticker": "ABNB",
+      "ticker": "SHOP",
       "rs_rating": 89.3
     },
     {
@@ -71,64 +71,64 @@
       "rs_rating": 87.9
     },
     {
-      "ticker": "CHTR",
+      "ticker": "MPWR",
       "rs_rating": 87.2
     },
     {
-      "ticker": "ROP",
+      "ticker": "TLN",
       "rs_rating": 86.5
     },
     {
-      "ticker": "TLN",
+      "ticker": "ROP",
       "rs_rating": 85.8
     },
     {
-      "ticker": "SHOP",
+      "ticker": "CTAS",
       "rs_rating": 85.2
     },
     {
-      "ticker": "CCEP",
+      "ticker": "APP",
       "rs_rating": 84.5
     },
     {
-      "ticker": "CTAS",
+      "ticker": "CCEP",
       "rs_rating": 83.8
     },
     {
-      "ticker": "MRVL",
+      "ticker": "CHTR",
       "rs_rating": 83.1
     },
     {
-      "ticker": "MAR",
+      "ticker": "NXPI",
       "rs_rating": 82.4
     },
     {
-      "ticker": "NXPI",
+      "ticker": "MRVL",
       "rs_rating": 81.7
     },
     {
-      "ticker": "COST",
+      "ticker": "MAR",
       "rs_rating": 81.0
     },
     {
-      "ticker": "APP",
+      "ticker": "AAPL",
       "rs_rating": 80.3
     },
     {
-      "ticker": "GILD",
+      "ticker": "AEHR",
       "rs_rating": 79.6
     },
     {
-      "ticker": "AEHR",
+      "ticker": "COST",
       "rs_rating": 78.9
     }
   ],
   "portfolio_rs": {
-    "VKTX": 63.0,
-    "MRVL": 83.1,
-    "CRDO": 18.0,
-    "NBIS": 25.6,
-    "RDDT": 24.2,
-    "VRT": 29.8
+    "VKTX": 29.1,
+    "MRVL": 81.7,
+    "CRDO": 18.7,
+    "NBIS": 24.9,
+    "RDDT": 26.3,
+    "VRT": 31.8
   }
 }

@@ -1,16 +1,18 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "risk_score": 10.0,
   "risk_level": "HIGH",
   "market_bias": "RISK_OFF",
-  "high_risk_signals": 2,
-  "medium_risk_signals": 4,
+  "high_risk_signals": 3,
+  "medium_risk_signals": 3,
   "sector_impacts": {
     "Energy": "ELEVATED",
     "Semiconductors": "WATCH",
     "Defense": "ELEVATED"
   },
   "top_risk_events": [
+    "Iran\u2019S Military Has Seized The Country\u2019S Oil Wealth To Fund A War Machine",
+    "U.K. Police Warn Of \u2018Global Threat\u2019 Of Drug Rape Networks",
     "A Mine Blast That Killed Dozens, After Weeks Of Warnings From Workers"
   ],
   "recommendation": "\uace0\uc704\ud5d8 \uad6d\uba74 (Energy, Defense \ube44\uc911 \ucd95\uc18c). \ud3ec\uc9c0\uc158 \ucd95\uc18c \ubc0f \ud604\uae08 \ube44\uc911 \ud655\ub300 \uad8c\uc7a5.",

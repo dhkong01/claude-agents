@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "analyzed": 138,
   "top10": [
     {
@@ -16,9 +16,9 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 139462606848,
-      "price": 189.82,
-      "rs_rating": 97.6
+      "market_cap": 143363915776,
+      "price": 195.13,
+      "rs_rating": 98.3
     },
     {
       "ticker": "CSCO",
@@ -34,9 +34,9 @@
       },
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "market_cap": 516342448128,
-      "price": 130.97,
-      "rs_rating": 93.5
+      "market_cap": 518431932416,
+      "price": 131.5,
+      "rs_rating": 94.2
     },
     {
       "ticker": "ANET",
@@ -52,27 +52,27 @@
       },
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "market_cap": 285781622784,
-      "price": 226.2,
-      "rs_rating": 94.8
+      "market_cap": 291429023744,
+      "price": 230.67,
+      "rs_rating": 95.5
     },
     {
-      "ticker": "REGN",
+      "ticker": "SHOP",
       "canslim_score": 64,
       "scores": {
         "C": 10,
         "A": 10,
         "N": 10,
-        "S": 7,
-        "L": 10,
+        "S": 10,
+        "L": 7,
         "I": 10,
         "M": 7
       },
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "market_cap": 106540949504,
-      "price": 1029.9,
-      "rs_rating": 94.2
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "market_cap": 223404539904,
+      "price": 173.65,
+      "rs_rating": 89.3
     },
     {
       "ticker": "PANW",
@@ -88,27 +88,45 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 400196468736,
-      "price": 487.45,
+      "market_cap": 404966473728,
+      "price": 493.26,
       "rs_rating": 99.0
     },
     {
-      "ticker": "SHOP",
+      "ticker": "REGN",
+      "canslim_score": 61,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 10,
+        "S": 4,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "market_cap": 106536804352,
+      "price": 1029.86,
+      "rs_rating": 93.5
+    },
+    {
+      "ticker": "ABNB",
       "canslim_score": 61,
       "scores": {
         "C": 10,
         "A": 10,
         "N": 7,
-        "S": 10,
-        "L": 7,
+        "S": 7,
+        "L": 10,
         "I": 10,
         "M": 7
       },
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "market_cap": 213189574656,
-      "price": 165.71,
-      "rs_rating": 85.2
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "market_cap": 110504714240,
+      "price": 185.18,
+      "rs_rating": 92.1
     },
     {
       "ticker": "MU",
@@ -124,9 +142,9 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 911726346240,
-      "price": 806.37,
-      "rs_rating": 95.5
+      "market_cap": 904524070912,
+      "price": 800.0,
+      "rs_rating": 94.8
     },
     {
       "ticker": "AMGN",
@@ -142,9 +160,9 @@
       },
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "market_cap": 257225048064,
-      "price": 475.54,
-      "rs_rating": 92.1
+      "market_cap": 254298718208,
+      "price": 470.13,
+      "rs_rating": 90.7
     },
     {
       "ticker": "TXN",
@@ -160,27 +178,9 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 274039701504,
-      "price": 299.9,
-      "rs_rating": 91.4
-    },
-    {
-      "ticker": "ABNB",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 7,
-        "S": 7,
-        "L": 7,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Consumer Cyclical",
-      "industry": "Travel Services",
-      "market_cap": 110021361664,
-      "price": 184.37,
-      "rs_rating": 89.3
+      "market_cap": 273244733440,
+      "price": 299.03,
+      "rs_rating": 90.0
     }
   ]
 }

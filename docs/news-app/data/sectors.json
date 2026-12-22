@@ -1,28 +1,14 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "sectors": [
     {
-      "name": "Technology",
-      "direction": "positive",
-      "score": 7.5,
-      "rationale": "미국 증시의 강한 랠리 속에 마이크론과 엔비디아를 필두로 한 핵심 기술주들의 영업이익 모멘텀이 시장 전반의 상승세를 견인하고 있습니다.",
+      "name": "Semiconductors",
+      "direction": "negative",
+      "score": -8.0,
+      "rationale": "미 상·하원의 대중국 AI 반도체 수출 통제 법안 통과 및 트럼프의 TSMC 발언 여파로 엔비디아, TSMC 등 주요 반도체 기업들의 규제 리스크와 주가 하방 압력이 확대됨.",
       "related_tickers": [
         "NVDA",
-        "MU",
-        "MSFT"
-      ],
-      "source_regions": [
-        "US"
-      ]
-    },
-    {
-      "name": "Consumer Discretionary",
-      "direction": "negative",
-      "score": -6.5,
-      "rationale": "미국 나이키의 실적 쇼크 및 주요 시장 매출 부진과 함께 아시아(중국) 내 프리미엄 전기차 리콜 사태가 발생하며 경기소비재 섹터 전반에 부담으로 작용하고 있습니다.",
-      "related_tickers": [
-        "NKE",
-        "TSLA"
+        "TSM"
       ],
       "source_regions": [
         "US",
@@ -30,51 +16,74 @@
       ]
     },
     {
-      "name": "Energy",
-      "direction": "positive",
-      "score": 6.8,
-      "rationale": "미·이란 지정학적 충돌과 흑해 해상 드론 피격, 유럽 가스 공급망 차질(오를렌 사이버 공격) 등으로 인해 에너지 원자재 가격 상승 압력이 고조되고 있습니다.",
+      "name": "Technology",
+      "direction": "negative",
+      "score": -7.0,
+      "rationale": "중국 기업의 미국 클라우드 접근 차단 법안 승인 및 상무부의 후속 규제 착수로 빅테크 클라우드 및 AI 관련 기술주의 지정학적 불확실성이 고조됨.",
       "related_tickers": [
-        "SHEL",
-        "TTE",
-        "XOM"
+        "MSFT",
+        "AMZN"
       ],
       "source_regions": [
-        "EU"
+        "US",
+        "ASIA"
+      ]
+    },
+    {
+      "name": "Consumer Discretionary",
+      "direction": "positive",
+      "score": 6.5,
+      "rationale": "영국과 EU의 극적인 양자 합의로 70% 수준의 양방향 전기차(EV) 무역 관세 위험이 해소되며 유럽 완제차 및 자동차 섹터 전반의 불확실성이 완화됨.",
+      "related_tickers": [
+        "STLA",
+        "VWAGY",
+        "TM"
+      ],
+      "source_regions": [
+        "EUROPE",
+        "ASIA"
+      ]
+    },
+    {
+      "name": "Energy",
+      "direction": "negative",
+      "score": -6.0,
+      "rationale": "폴란드 국영 에너지 기업 오를렌(Orlen)이 대규모 사이버 공격을 받아 폴란드·리투아니아·체코 내 가스 거래 및 운영 차질을 빚는 등 동유럽 에너지 인프라 보안 위험이 부각됨.",
+      "related_tickers": [
+        "SHEL",
+        "TTE"
+      ],
+      "source_regions": [
+        "EUROPE"
+      ]
+    },
+    {
+      "name": "Industrials",
+      "direction": "positive",
+      "score": 5.5,
+      "rationale": "벨기에의 미국산 전투기 구매 보류에도 불구하고 독일, 발트 3국, 영국 중심의 다자간 방산 조달 협력 메커니즘 구축이 추진되며 방산 재조달 모멘텀 유지.",
+      "related_tickers": [
+        "RHM.DE",
+        "LMT",
+        "BA"
+      ],
+      "source_regions": [
+        "EUROPE"
       ]
     },
     {
       "name": "Financials",
       "direction": "positive",
-      "score": 5.5,
-      "rationale": "유럽중앙은행(ECB)의 2026년 세 번째 기준금리 인상 단행으로 역내 은행권의 순이자마진(NIM) 수혜가 기대됩니다.",
+      "score": 4.5,
+      "rationale": "중국 증권당국의 시장 안정화 및 국가대표 매수세 유입, 홍콩-인도네시아 통화 다변화(위안-루피아 직거래) 도입 등 아시아 금융 시장 내 유동성 지원 호재 작용.",
       "related_tickers": [
-        "BNP",
-        "ING",
-        "DB"
-      ],
-      "source_regions": [
-        "EU"
-      ]
-    },
-    {
-      "name": "Real Estate",
-      "direction": "negative",
-      "score": -5.8,
-      "rationale": "홍콩 부동산 및 부실 자산 구조조정 리스크와 한국의 보유세 부담 증가 등 아시아 지역 내 부동산 시장 악재가 지속되고 있습니다.",
-      "related_tickers": [
-        "0016.HK",
-        "1113.HK"
+        "0939.HK",
+        "HSBC"
       ],
       "source_regions": [
         "ASIA"
       ]
     }
   ],
-  "conflicting_signals": [
-    {
-      "sector": "Semiconductors",
-      "note": "미국 시장은 마이크론의 이익 창출력 확대 등 실적 모멘텀이 매우 긍정적인 반면, 아시아 시장은 트럼프의 TSMC 관련 정치적 압박 및 공급망 재편 지정학 리스크로 부정적 우려가 교차하고 있습니다."
-    }
-  ]
+  "conflicting_signals": []
 }

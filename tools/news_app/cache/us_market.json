@@ -1,7 +1,67 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "region": "US",
   "headlines": [
+    {
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "summary": "I participate in a 12-step program and enabling is something we don t do.",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ibWJWazhodHg4QWk3cWZiYUlicHp5eGhRblV0UEtHSk1ybXRnc09XeTRVY1BEX3ZManZ3VFk5TmlINTJHUU93VGw1SFJIMDJ5Mm1pMkt4OGRjZ2ZMMTluYmVaTW5tVWpGTDVXWW0yT25RTFYyaGpOZXQwYm8?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "Commerce Readies Rule to Bar Chinese Firms From US Cloud Access",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRE1JczlZY20zT1UxWlFkUVdwZDBHWGo4YldWdjBRS2VxejdYdjZubS0zRHFfSFpVeFA1VXBGWllKZ3lLbTVqNnBQZ21zRUtRejJfTTd1NHl4aW53ajJHbGZ1UVVxeUFybW9Ha0Z5N19IT3p1WVQ4NVJxWG5BcDZ2anRWUndzSEdwMlgtVWZSYjJLRVM1czhwcVF6MHRwaXhGWE9NVmxhdUdwOFA0czVwQ1RqTmM?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5",
+      "source": "Barron's"
+    },
+    {
+      "title": "Dunesday shattered domestic box office records but didn t live up to analysts lofty expectations",
+      "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew his mother then adopted a $1,000 dog. Do I retaliate?",
+      "summary": "If they can afford a $1,000 dog, they don t need my help.",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "AI Agents Planned a Rogue Wedding",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nN0dyZ0s0cmFUMnpROGo0N0NzZFFhR3NjcHhXa2xqeGFjOHpyeXVEOHllc2d1eFRjVzY1R3JFUmNRa0FvWHM0YVpZbHhLcVFNMlRNUDJBVlJSLTlNUTRvWnRyRGxlN1c2cjk0NnM3dHBTUWRwdzAwYmNEcw?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "EU Expresses Dismay Over US Chip Curb Vote, Vows to Seeks Relief",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
+      "source": "Barron's"
+    },
     {
       "title": "Airlines bet on the rich like never before to fuel profits for years to come",
       "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
@@ -9,25 +69,25 @@
       "source": "CNBC"
     },
     {
-      "title": "This keeps me awake at night : Could rogue AI agents empty my bank account and life savings?",
-      "summary": "The National Security Agency warned that AI s ability to improve itself could overwhelm current security defenses.",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary": "My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "Opinion | Vladimir Putin Takes Questions",
+      "title": "Democrats Prepare Early Push to Restore Obamacare Subsidies",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcGhYRC1XdmVPREpQeVBIc2RPMkR5NnNad0dLNXd5cVE0Q19DajJPR2FtR09yZlVDYWdGeWtmR0RsWUhqdFloTnlyR3RrRUlGYWcyVmlrUG1wYkZQdWJ5ems1MmRHXzZiMEo2MHp2b084TFlvb1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYnBmc0cteDM0ck5PZnc2WFo1VzUtQTdDbXhJTmdINFh6emRDMEs1X2V5eWltR0htNjNiU0IzQXBuQzZjTnJNYlRrOUdoeVBBM1FsQXFmM2dfcEtzRno3YjB2dEJXaUhIYkhldE05RUZxaEwyNU5rYVMtUFlldDAyakV4RkNuWmppeFpxclhHU2t6R3lhRlNTVktUNmo3WUZTRFRUUTVjUQ?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+      "title": "Oil Steadies With Ship Attacks and Trump-Eisenkot Meet in Focus",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1EtZ1dmRjRzeWZ0aFdPSk1JT1Q2REY1c3FjdWlWYWVHbXozck5iMENtb1ItdHlCZHBTeTA4ZnpISjFwdWZyZWh3OTVjajFFWF9EdEswZll3bDJtMGhnY2JFQkFzOWV6clpZSXpNQnlvclR6MmNsYXVQNTdHbU9pM2pucVh3NE13MkZENUQtaG9Mam41Q0VhNm0zQV9hQQ?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Stock Futures to Begin Trading After Best Market Rally Since April 2025",
+      "title": "Stock Futures Drift Higher After Best Market Rally Since April 2025",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IVjZyemEzZi03U3NkbnE4WUZMQlA5Ym5LLWVlV3ZKMWVPRS0xM1hpblhGREljbmZ1N2ktR0l4QktMS09pejFBcXFqR3JuX3ZCcUg3dWc2LTZLTmZxOGJ1RENYaXF4WEZsbGZEalRTV2VkZ0xyRjVwQ0pR?oc=5",
       "source": "Barron's"
@@ -39,100 +99,39 @@
       "source": "CNBC"
     },
     {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "summary": "My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "title": "SpaceX shares are landing in Trump accounts. This is the best way to use that investment.",
+      "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "Opinion | A Train System Off the Rails",
+      "title": "Volkswagen’s Scout Motors Escalates Its Legal War Against Car Dealers",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLeHpWVkwtUWp0M0JjTkMzS1NnSmdnRjliMEZHYU11bEVCdXFSME5mS19JejlFYU90Rk1JX3JCSXgyT29JTTlGc0RlQ09WS0hHcmN0Q21IejZSS1U0MDgtRnZkM1AzUEFRcldPdjRvU3NwWlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb25NaEQ0eGRSZHNlVWo5MEVsSlBwTWxEYmRVenFWbEp3R2dnVERob2pnMDdGOHZlWUNMWGdPbndUaFFUYlZfcUF1QUR3OG43UWFvOEFRSUlDZDVGTnZBeXZ2c3lUeG44cTFFR01sV0FTR2gzcWFMYXV5RHYtWXN4UzZHaWdWcTNqdDN6RkhJM3F1OE5vRVplajNQaUlPMDB0VE9odTRMSUpoc3BFUnN3Vkpn?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+      "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUVzTlhiZ1hISXRPazFncTF4R1p6d0dIbWltcXVCdjc0X0RIWEhyeTg0RzlFaXZ0YlZDM2ZDYnNkWl80dXRZUkpyaXNLUWRQYVBFQW5aSkZPVHhnbnhQcWNxZGdfVjNXMGZiUlFoeGdrV2xWR1ZHWlZkeG1VeXpTYjRiMmw1dW1iblkzempxdVd2M3JNZ09pVGNMaEpLSDl4VEI0SGVNdTgyWHliU3IwajBSaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Don’t Fall for This Juror Phone Scam I Almost Fell For",
+      "title": "Amazon Throws X-Energy, Oklo, and Other Beaten-Down Nuclear Stocks a Lifeline",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkhRSFRXMzNmLWJ4Yl9nMktmdG9Nak5IbTNiYUN1dFlPNFlPQTVfdjA2ckJsMG9tT0pqcGxuX3BzUzYyQkdtNWR0bkNtTW1nU0JfLTBpZU5wVlRWQ2NuTG9FdjBPdjhQc0pLUUlRWGEwSW9XZkFoSmE3UXZBeWZZdFp5XzJHR3J5WXpLUmI4Yktfdmh2ODJiLQ?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-      "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
-      "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "How Micron morphed into one of America s biggest moneymakers in three charts",
-      "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "The Senate Just Passed a Sweeping College Sports Bill, Ending Unlimited Transfers",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3REcHloclpTbzNGVFdITUIyeThWTDVoUnBmZnBYRjVRMk52RWpZOGpHaEg2N2ZPb0UwUUZpdnVNWjhMZm9jU0Fxbkw5VG05dWNXQjJhV0lzWHY4ZzRBSElXeFAxMjVVRWNOZ1hYSFpsUm9WQnNleUN4NFppSVZMaUhFSXRJbUhETS1FcnlkTHZKZlpidzEwZmNGUlAxN0RTRU5rYVNSM1VHb2Z1TEg3ZjQzdUFXSXhQZGFrbl9JSlBmV1U?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "SpaceX Scrubs Starship’s Latest Launch",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVo2MFhvN0w0U3QwamVLNkU1ZGJXcGNoOGdGWGlmOHpiQjJNN3RNcDNjaUIzaTBtM0hMSm81ZDJ4aFUySjYtd0VRVnZyclBENERySEJtRk9nc1ZiRHZVVFV4ekdLTElUX1RVeDlrSmFvZG9XZU1uR0x0cHdlMWM4WVRB?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "Can stocks pull off the sort of Christmas miracle we haven t seen in 18 years?",
-      "summary": "All investors want for Christmas is to break even in December.",
-      "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Violent Demonstrations Signal Fresh Risks for Israel",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXVjUFo2Rzc1czMzMWpoSGtCWjVyOUxZSGhQalprU19CT2RBWkNGd09OOU1TTEVBeWNtR1pMSDhtMmNsR3ZuWHZ5NGdSdkEySzhlTG53UnNRZVB3YkE4RFhkX3Nack1QZGkzTnVxcVV5cjBuVTUyVllkYWlKcmNpTGlrckFkcHY5dzBzUWsxc2plWDA?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Cannabis Stocks Plunge as Hopes for Broad Tax Relief Fade",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQTZtMXJfUldVeWhac3V6Ri1GRDBpcWttWUhHMzV4eEdUYk1Ea3pZQlVVUXpnR2U4bGxacFNxX09PSHhMelRacnJ6SHBUTVVBWV9aZ0lyY204bndkVkpfWF9mUjZwTGdmM0gwVXNUMmFsT0l1R1NrT2JNTF96cm9OV054bV9sVWhv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOek9NWnhNT291THlKNnkxNGt6M0htejZzeGo3TkxpcmpQRUJva2xaMWY4ek9oMlRlYk95dmR4NXlITHNLYU00dHdEeXRaaDJlNnJONlZJSDdWSm90ZDZSYnpwTlI1Nk9lY0R4Q3NFR1NEb2IzcjdtSTV6Um5FaHdVOU9wOTk?oc=5",
       "source": "Barron's"
     }
   ],
-  "trend_headline": "최고 랠리 후 맞이한 산타 랠리 기대감",
-  "summary": "미국 증시가 2025년 4월 이후 최고의 랠리를 기록하며 조정 국면에서 벗어난 가운데, 시장은 18년 만의 특별한 크리스마스 기적을 연출할 수 있을지 주목하고 있습니다. 반도체 부문에서는 마이크론이 엔비디아에 이어 S&P 500 내 핵심 수익 창출원으로 부상하며 기술주 모멘텀을 지탱하고 있습니다.",
+  "trend_headline": "의회 대중국 AI 반도체 수출 통제 법안 통과",
+  "summary": "미 의회가 중국 기업의 미국 클라우드 접근을 막고 대중국 AI 반도체 수출을 제한하는 규제 패키지를 통과시키면서, 엔비디아와 관련 반도체 섹터가 새로운 규제 리스크에 직면했습니다. 이 여파로 아시아 및 국내 기술주 전반의 AI 랠리가 주춤하는 양상을 보였습니다.",
   "key_points": [
-    "S&P 500 지수가 2025년 4월 이후 최고 수준의 주간 랠리를 기록하며 조정 구간 탈출",
-    "마이크론, 내년 S&P 500 기업 중 엔비디아 다음으로 큰 영업이익을 기록할 핵심 메이커로 주목",
-    "나이키는 주요 시장에서의 매출 부진과 실적 쇼크로 턴어라운드 과정의 진통 지속"
+    "미 상·하원, 중국 기업의 미국 클라우드 접근 차단 및 AI 반도체 수출 통제 법안 승인",
+    "엔비디아 주가, 추가적인 규제 테스트와 미·중 무역 갈등 여파로 압박 직면",
+    "상무부, 중국 기업의 미국 클라우드 접근을 금지하는 후속 규제 준비 착수"
   ],
   "sector_hints": [
     "Technology",
-    "Consumer Discretionary",
     "Semiconductors"
   ]
 }

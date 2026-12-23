@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "rs90_count": 14,
   "stocks": [
     {
@@ -107,19 +107,19 @@
       "rs_rating": 81.7
     },
     {
-      "ticker": "MAR",
+      "ticker": "AEHR",
       "rs_rating": 81.0
     },
     {
-      "ticker": "AAPL",
+      "ticker": "MAR",
       "rs_rating": 80.3
     },
     {
-      "ticker": "AEHR",
+      "ticker": "AAPL",
       "rs_rating": 79.6
     },
     {
-      "ticker": "COST",
+      "ticker": "AMZN",
       "rs_rating": 78.9
     }
   ],
@@ -127,7 +127,7 @@
     "VKTX": 29.1,
     "MRVL": 81.7,
     "CRDO": 18.7,
-    "NBIS": 24.9,
+    "NBIS": 21.5,
     "RDDT": 26.3,
     "VRT": 31.8
   }

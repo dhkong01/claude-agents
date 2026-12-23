@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "quarter": "2026-Q4",
   "q_start": "2026-10-01",
   "sectors": [
@@ -95,46 +95,46 @@
   "us_by_sector": {
     "Technology": [
       {
-        "ticker": "FTNT",
-        "rs": 98.3,
-        "canslim": 67,
-        "price": 195.13
-      },
-      {
         "ticker": "CSCO",
         "rs": 94.2,
         "canslim": 67,
-        "price": 131.5
+        "price": 130.62
+      },
+      {
+        "ticker": "FTNT",
+        "rs": 98.3,
+        "canslim": 64,
+        "price": 196.73
       },
       {
         "ticker": "ANET",
         "rs": 95.5,
         "canslim": 64,
-        "price": 230.67
+        "price": 226.3
       },
       {
         "ticker": "SHOP",
         "rs": 89.3,
         "canslim": 64,
-        "price": 173.65
+        "price": 176.01
       },
       {
         "ticker": "PANW",
         "rs": 99.0,
         "canslim": 61,
-        "price": 493.26
+        "price": 492.88
       },
       {
         "ticker": "MU",
         "rs": 94.8,
         "canslim": 58,
-        "price": 800.0
+        "price": 773.915
       },
       {
         "ticker": "TXN",
         "rs": 90.0,
         "canslim": 58,
-        "price": 299.03
+        "price": 291.86
       }
     ],
     "Healthcare": [
@@ -142,13 +142,13 @@
         "ticker": "REGN",
         "rs": 93.5,
         "canslim": 61,
-        "price": 1029.86
+        "price": 1032.19
       },
       {
         "ticker": "AMGN",
         "rs": 90.7,
         "canslim": 58,
-        "price": 470.13
+        "price": 466.96
       }
     ],
     "Consumer Cyclical": [
@@ -156,13 +156,13 @@
         "ticker": "ABNB",
         "rs": 92.1,
         "canslim": 61,
-        "price": 185.18
+        "price": 184.61
       }
     ]
   },
   "macro": {
     "phase": "RISK_OFF",
-    "vix": 17.0,
+    "vix": 17.35,
     "yield10y": 5.01,
     "rec_sectors": [
       "Utilities",

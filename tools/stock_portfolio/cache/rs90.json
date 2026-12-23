@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "universe": "NDX100+AI\uc6cc\uce58\ub9ac\uc2a4\ud2b8",
   "rs90_count": 14,
   "stocks": [
@@ -108,23 +108,23 @@
       "rs_rating": 81.7
     },
     {
-      "ticker": "MAR",
+      "ticker": "AEHR",
       "rs_rating": 81.0
     },
     {
-      "ticker": "AAPL",
+      "ticker": "MAR",
       "rs_rating": 80.3
     },
     {
-      "ticker": "AEHR",
+      "ticker": "AAPL",
       "rs_rating": 79.6
     },
     {
-      "ticker": "COST",
+      "ticker": "AMZN",
       "rs_rating": 78.9
     },
     {
-      "ticker": "AMZN",
+      "ticker": "COST",
       "rs_rating": 78.2
     },
     {
@@ -136,11 +136,11 @@
       "rs_rating": 76.8
     },
     {
-      "ticker": "CSX",
+      "ticker": "DDOG",
       "rs_rating": 76.2
     },
     {
-      "ticker": "DDOG",
+      "ticker": "CSX",
       "rs_rating": 75.5
     },
     {
@@ -168,11 +168,11 @@
       "rs_rating": 71.3
     },
     {
-      "ticker": "STX",
+      "ticker": "META",
       "rs_rating": 70.6
     },
     {
-      "ticker": "META",
+      "ticker": "STX",
       "rs_rating": 69.9
     },
     {
@@ -180,11 +180,11 @@
       "rs_rating": 69.2
     },
     {
-      "ticker": "VRTX",
+      "ticker": "SNPS",
       "rs_rating": 68.5
     },
     {
-      "ticker": "SNPS",
+      "ticker": "VRTX",
       "rs_rating": 67.8
     },
     {
@@ -216,19 +216,19 @@
       "rs_rating": 63.0
     },
     {
-      "ticker": "KHC",
+      "ticker": "XEL",
       "rs_rating": 62.3
     },
     {
-      "ticker": "XEL",
+      "ticker": "CPRT",
       "rs_rating": 61.6
     },
     {
-      "ticker": "CPRT",
+      "ticker": "MSFT",
       "rs_rating": 60.9
     },
     {
-      "ticker": "MSFT",
+      "ticker": "KHC",
       "rs_rating": 60.2
     },
     {
@@ -240,15 +240,15 @@
       "rs_rating": 58.8
     },
     {
-      "ticker": "SNDK",
+      "ticker": "MNST",
       "rs_rating": 58.2
     },
     {
-      "ticker": "MNST",
+      "ticker": "TRI",
       "rs_rating": 57.5
     },
     {
-      "ticker": "TRI",
+      "ticker": "SNDK",
       "rs_rating": 56.8
     },
     {
@@ -300,11 +300,11 @@
       "rs_rating": 48.5
     },
     {
-      "ticker": "LITE",
+      "ticker": "CEG",
       "rs_rating": 47.8
     },
     {
-      "ticker": "CEG",
+      "ticker": "LITE",
       "rs_rating": 47.1
     },
     {
@@ -404,11 +404,11 @@
       "rs_rating": 29.8
     },
     {
-      "ticker": "PATH",
+      "ticker": "LRCX",
       "rs_rating": 28.4
     },
     {
-      "ticker": "LRCX",
+      "ticker": "PATH",
       "rs_rating": 27.7
     },
     {
@@ -421,23 +421,23 @@
     },
     {
       "ticker": "ETHV",
-      "rs_rating": 24.2
+      "rs_rating": 24.9
     },
     {
       "ticker": "FETH",
-      "rs_rating": 23.5
+      "rs_rating": 24.2
     },
     {
       "ticker": "ETHA",
-      "rs_rating": 22.8
+      "rs_rating": 23.5
     },
     {
       "ticker": "EZET",
-      "rs_rating": 22.2
+      "rs_rating": 22.8
     },
     {
       "ticker": "QETH",
-      "rs_rating": 21.5
+      "rs_rating": 22.2
     },
     {
       "ticker": "ETHE",
@@ -464,11 +464,11 @@
       "rs_rating": 16.6
     },
     {
-      "ticker": "BITB",
+      "ticker": "BRRR",
       "rs_rating": 15.9
     },
     {
-      "ticker": "BRRR",
+      "ticker": "BITB",
       "rs_rating": 15.2
     },
     {
@@ -476,11 +476,11 @@
       "rs_rating": 14.5
     },
     {
-      "ticker": "FBTC",
+      "ticker": "HODL",
       "rs_rating": 13.8
     },
     {
-      "ticker": "HODL",
+      "ticker": "FBTC",
       "rs_rating": 13.2
     },
     {

@@ -1,25 +1,7 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "analyzed": 138,
   "top10": [
-    {
-      "ticker": "FTNT",
-      "canslim_score": 67,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 10,
-        "S": 10,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "market_cap": 143363915776,
-      "price": 195.13,
-      "rs_rating": 98.3
-    },
     {
       "ticker": "CSCO",
       "canslim_score": 67,
@@ -34,9 +16,27 @@
       },
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "market_cap": 518431932416,
-      "price": 131.5,
+      "market_cap": 514962554880,
+      "price": 130.62,
       "rs_rating": 94.2
+    },
+    {
+      "ticker": "FTNT",
+      "canslim_score": 64,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 10,
+        "S": 7,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "market_cap": 144539451392,
+      "price": 196.73,
+      "rs_rating": 98.3
     },
     {
       "ticker": "ANET",
@@ -52,8 +52,8 @@
       },
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "market_cap": 291429023744,
-      "price": 230.67,
+      "market_cap": 285907943424,
+      "price": 226.3,
       "rs_rating": 95.5
     },
     {
@@ -70,8 +70,8 @@
       },
       "sector": "Technology",
       "industry": "Software - Application",
-      "market_cap": 223404539904,
-      "price": 173.65,
+      "market_cap": 226440724480,
+      "price": 176.01,
       "rs_rating": 89.3
     },
     {
@@ -88,8 +88,8 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 404966473728,
-      "price": 493.26,
+      "market_cap": 404654489600,
+      "price": 492.88,
       "rs_rating": 99.0
     },
     {
@@ -106,8 +106,8 @@
       },
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "market_cap": 106536804352,
-      "price": 1029.86,
+      "market_cap": 106777837568,
+      "price": 1032.19,
       "rs_rating": 93.5
     },
     {
@@ -124,8 +124,8 @@
       },
       "sector": "Consumer Cyclical",
       "industry": "Travel Services",
-      "market_cap": 110504714240,
-      "price": 185.18,
+      "market_cap": 110164582400,
+      "price": 184.61,
       "rs_rating": 92.1
     },
     {
@@ -142,8 +142,8 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 904524070912,
-      "price": 800.0,
+      "market_cap": 875030904832,
+      "price": 773.915,
       "rs_rating": 94.8
     },
     {
@@ -160,8 +160,8 @@
       },
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "market_cap": 254298718208,
-      "price": 470.13,
+      "market_cap": 252584017920,
+      "price": 466.96,
       "rs_rating": 90.7
     },
     {
@@ -178,8 +178,8 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 273244733440,
-      "price": 299.03,
+      "market_cap": 266692984832,
+      "price": 291.86,
       "rs_rating": 90.0
     }
   ]

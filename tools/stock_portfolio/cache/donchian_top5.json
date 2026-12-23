@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "stocks": [
     {
       "ticker": "ANET",
@@ -16,7 +16,7 @@
       "pivot": 202.16,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 4.0
+      "allocation_pct": 3.0
     },
     {
       "ticker": "PANW",
@@ -33,24 +33,7 @@
       "pivot": 473.47,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 4.0
-    },
-    {
-      "ticker": "FTNT",
-      "final_score": 61.7,
-      "canslim_score": 67,
-      "rs_rating": 98.3,
-      "vcp_score": 53,
-      "donchian_signal": "BREAKOUT",
-      "current_price": 195.13,
-      "donchian_upper": 189.82,
-      "donchian_lower": 168.37,
-      "dist_to_upper_pct": -2.7,
-      "dist_to_lower_pct": 13.7,
-      "pivot": 185.48,
-      "sector": "Technology",
-      "in_both": true,
-      "allocation_pct": 4.0
+      "allocation_pct": 3.0
     },
     {
       "ticker": "CSCO",
@@ -67,7 +50,24 @@
       "pivot": 121.17,
       "sector": "Technology",
       "in_both": true,
-      "allocation_pct": 4.0
+      "allocation_pct": 3.0
+    },
+    {
+      "ticker": "FTNT",
+      "final_score": 60.8,
+      "canslim_score": 64,
+      "rs_rating": 98.3,
+      "vcp_score": 53,
+      "donchian_signal": "BREAKOUT",
+      "current_price": 195.13,
+      "donchian_upper": 189.82,
+      "donchian_lower": 168.37,
+      "dist_to_upper_pct": -2.7,
+      "dist_to_lower_pct": 13.7,
+      "pivot": 185.48,
+      "sector": "Technology",
+      "in_both": true,
+      "allocation_pct": 3.0
     },
     {
       "ticker": "TLN",
@@ -84,20 +84,21 @@
       "pivot": 400.26,
       "sector": "",
       "in_both": false,
-      "allocation_pct": 4.0
+      "allocation_pct": 3.0
     }
   ],
   "hedge": {
-    "long_pct": 20,
-    "sqqq_pct": 20,
+    "long_pct": 15,
+    "sqqq_pct": 25,
     "cash_pct": 60,
-    "per_stock_pct": 4.0,
+    "per_stock_pct": 3.0,
     "action": "MAX_DEFENSIVE",
     "sqqq_active": true,
     "elevated_sectors": [
       "Energy",
+      "Semiconductors",
       "Defense"
     ],
-    "reasoning": "Risk 10.0 \u2014 \uadf9\ub2e8 \ubc29\uc5b4. SQQQ 20% + \ud604\uae08 60%. \ub871 \ucd5c\uc18c\ud654. [Energy, Defense ELEVATED]"
+    "reasoning": "Risk 10.0 \u2014 \uadf9\ub2e8 \ubc29\uc5b4. SQQQ 25% + \ud604\uae08 60%. \ub871 \ucd5c\uc18c\ud654. [Energy, Semiconductors, Defense ELEVATED]"
   }
 }

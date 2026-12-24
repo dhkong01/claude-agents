@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "analyzed": 138,
   "top10": [
     {
@@ -16,8 +16,8 @@
       },
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "market_cap": 514962554880,
-      "price": 130.62,
+      "market_cap": 516815519744,
+      "price": 131.09,
       "rs_rating": 94.2
     },
     {
@@ -34,62 +34,8 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 144539451392,
-      "price": 196.73,
-      "rs_rating": 98.3
-    },
-    {
-      "ticker": "ANET",
-      "canslim_score": 64,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 10,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "market_cap": 285907943424,
-      "price": 226.3,
-      "rs_rating": 95.5
-    },
-    {
-      "ticker": "SHOP",
-      "canslim_score": 64,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 10,
-        "S": 10,
-        "L": 7,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "market_cap": 226440724480,
-      "price": 176.01,
-      "rs_rating": 89.3
-    },
-    {
-      "ticker": "PANW",
-      "canslim_score": 61,
-      "scores": {
-        "C": 10,
-        "A": 7,
-        "N": 10,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "market_cap": 404654489600,
-      "price": 492.88,
+      "market_cap": 146508480512,
+      "price": 199.41,
       "rs_rating": 99.0
     },
     {
@@ -106,45 +52,9 @@
       },
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "market_cap": 106777837568,
-      "price": 1032.19,
-      "rs_rating": 93.5
-    },
-    {
-      "ticker": "ABNB",
-      "canslim_score": 61,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 7,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Consumer Cyclical",
-      "industry": "Travel Services",
-      "market_cap": 110164582400,
-      "price": 184.61,
-      "rs_rating": 92.1
-    },
-    {
-      "ticker": "MU",
-      "canslim_score": 58,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 1,
-        "S": 10,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "market_cap": 875030904832,
-      "price": 773.915,
-      "rs_rating": 94.8
+      "market_cap": 107931279360,
+      "price": 1043.34,
+      "rs_rating": 96.6
     },
     {
       "ticker": "AMGN",
@@ -160,17 +70,53 @@
       },
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "market_cap": 252584017920,
-      "price": 466.96,
+      "market_cap": 256327139328,
+      "price": 473.88,
       "rs_rating": 90.7
     },
     {
-      "ticker": "TXN",
-      "canslim_score": 58,
+      "ticker": "MDLZ",
+      "canslim_score": 57,
       "scores": {
         "C": 10,
         "A": 10,
-        "N": 4,
+        "N": 7,
+        "S": 10,
+        "L": 3,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Consumer Defensive",
+      "industry": "Confectioners",
+      "market_cap": 80089595904,
+      "price": 63.27,
+      "rs_rating": 60.8
+    },
+    {
+      "ticker": "SHOP",
+      "canslim_score": 57,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 10,
+        "S": 10,
+        "L": 0,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "market_cap": 229618434048,
+      "price": 178.48,
+      "rs_rating": NaN
+    },
+    {
+      "ticker": "MU",
+      "canslim_score": 55,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 1,
         "S": 7,
         "L": 10,
         "I": 10,
@@ -178,9 +124,63 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 266692984832,
-      "price": 291.86,
-      "rs_rating": 90.0
+      "market_cap": 871769047040,
+      "price": 771.03,
+      "rs_rating": 95.4
+    },
+    {
+      "ticker": "TXN",
+      "canslim_score": 55,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 4,
+        "S": 7,
+        "L": 7,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "market_cap": 268374343680,
+      "price": 293.7,
+      "rs_rating": 88.3
+    },
+    {
+      "ticker": "MPWR",
+      "canslim_score": 55,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 4,
+        "S": 7,
+        "L": 7,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "market_cap": 70695067648,
+      "price": 1449.62,
+      "rs_rating": 85.9
+    },
+    {
+      "ticker": "COST",
+      "canslim_score": 54,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 7,
+        "S": 7,
+        "L": 3,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Consumer Defensive",
+      "industry": "Discount Stores",
+      "market_cap": 464439738368,
+      "price": 1046.57,
+      "rs_rating": 74.0
     }
   ]
 }

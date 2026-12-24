@@ -1,101 +1,11 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "region": "US",
   "headlines": [
     {
-      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-      "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
-      "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "summary": "I cannot get my head around spending.",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Exclusive | Trump Says He Plans to Use Red Cross Headquarters for White House Office Space",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0pBM2w4cVhCdTBxa0h3NmR3VjdqNzFzY0lpQ0oyY01SVUEwVkVxM1ZrOFI0TExmRUh1eXZ0VWpnRURXNlpzYXhUQmszc29WalZvaE80dHlCUS1sMkRWel9yV3loajJsTjJzVXdDR2VmY0pBaWMzdjRhN0lINzFuZW1EeGhtbXN4UWIzNzZqMWFwX3BBWC1YTzVzV1pnTVl2NWhubFdrSEw0UTZoUjRV?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "The Life and Death of Gwen Campbell",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON2FadEM3QmtBQ0F3VG51WFJLRmV5bjFMV29qLWM2TkplMkxPVk1XcU8xWmdkclh0N0loeWtJQ0xyWTZzNHhWMzk1cmRIdm5hMkRMaEZpVm85ZFk0RjJfSGJ1VmJraEl4YnVpeDlYczFrUDlmTENKcE5yel84NDMtNElGY05Vak5sX3c?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "My friend of 35 years is obsessed with other people s mortgages and homes. Should I end the friendship?",
-      "summary": "We re both married, and over the decades we ve raised children.",
-      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnM0aHNUZFJxaGx1Mk8tRDdHQmJTYkRwZUxSSy1HLVNiVHVqRUZrb2tCYko0TDlsenZmOTQ4clZUTzhOdGQwZ0ctZmVMZTRITXJuZ1VlSmw4cFpzcE8zU2RmWHNXRVh3dHN3eXFlZFpwZGJsU0hGLUxlN043eDA2MV9YVVkwSk9wQ2FqUnBfWTNpQXJjTmRvQ2NWa1g0RE1Vdm42SlVqUDlDZF9R?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "Dunesday shattered domestic box office records but didn t live up to analysts lofty expectations",
-      "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
-      "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew his mother then adopted a $1,000 dog. Do I retaliate?",
-      "summary": "If they can afford a $1,000 dog, they don t need my help.",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "U.S. Friends and Foes Align in Opposing Chip-Export Laws",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNTlrT20xSVh0Z2FudlZWRDZoc0Nmd3hvVXI5ckpacVhvckZ1clU3ZUt5SzBLR1FHNlJRMUZ6Zm5TdkJmdl9Fc0VJb3E0SmFsVUhPZUNJeWNzbk9KemNpaTBhR3VGOWNEZDhvZDZEX3c4dG1Idy1CUy1xaUJoS28wNjRxWFhVeWN1T1RiaENBcFRFYmZGWU1MZ0dLYllpdw?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "A Cyberattack Could Lock Americans Out of Their Financial Accounts. How to Prepare.",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFBQYmdtX1lralVhRnNHSmlLU3hYdjQ2ZkdOcGJMRm8xeFBBWENmQllxYzEzMnhnT1BQbFpYdHY0VE5pZWFXbzI2cUcxcmpycnRvZmNKaVM5b0paRDd4alhNMTZNajlxNUhmSWRia0FnTENkRXh2MEN5Z01mRmZSdThzeU1TN1I4c0NTWHIyQllER0FHSFJLOUtyT0QwaG5ieWpfR3NEdnFuOEtOS0tfN2h3alpHUGp0WEpsS3VWc1ZWRno1LXJzLUlwSQ?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-      "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+      "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+      "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
       "source": "CNBC"
     },
     {
@@ -105,34 +15,124 @@
       "source": "MarketWatch"
     },
     {
-      "title": "U.S. Stocks Fall as AI, War Worries Return",
+      "title": "SpaceX Confirms It Was Behind Starlink Slowdowns in Ukraine",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHFlMXMxb2FZTmFXZlJXNk1GQ2UtRnlpVlRpV2swcVlLQ0tRNUlJVUhyUXg2dV9HZjlPbWdkOHM5bWtMSUI2a3BZNzdteHBTOUgwRnhrMzAzSmw2cXB0Zm5rZU91azV1QnVCUkRWRzJXYUswODlSZlBiRjlCU1hYdk1FS3dCX3RRRlk2MDFyTHhma25WaWN4TlBvdHRIWVBqSGZMa0hRUQ?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Nike Weighed Cutting Ties With LeBron James Over Rival Youth Basketball League",
+      "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFBJNzRZeDJWNWd4ODNNSUVUMHI1bFI3X0xZMnRPQVF2ajJwbGxQb0hJSVl6LUNBSDBjTUxvYXNmdkhkeThKVUVBcllQSVRXVGRDcG5reFdCaWZhYXNSTkNCWWR2OFN3R09hMjhjdEUzY0h0MWxaSzBJeVJZTV85YlhPQkZMNXRsNG52ZHBUeHIzU1J6dEp6c2pNbUZkbFFaZ3pCMGZTN0hsMmMwOEx2eE85dDVqMUl0OUZub3paVDdVWE0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
+      "title": "Nvidia Buybacks Could Be the Most Generous of All Time, Beating Apple",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MeGpfLWJNd3BKdklxbzh0U0lqZnBXMHNQa0hDM3BIN0FfUVpoay1zSmU4WFktdXZWaDVqZnhBeHR0YmE4X0VfLTZwd2VLQXhZR2c1amd3NGZnTzlubk9jVm9vSm9QWkZPNnJkdDBmSnE1MVVHUE5uSA?oc=5",
+      "source": "Barron's"
+    },
+    {
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+      "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "I m no Warren Buffett : I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "I have no other income beyond Social Security, which I started receiving at 62.",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHlzSjVtR0EtU1c2TWJyN3pxeElXTU50T0ZsdUFxNEowZnY5ckttaEtMNC16NmowY09sWVJKV2lLLVh1M1dTVGVzRVB0RGFVamNoS20xMi0wbzYyUVZVdVhNVjhYM2RucUJsendGenA5LV9HblRKYkJiSmEtT2ZGTk9JT1hWZ3h6RjExcFhIZw?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEwxR3p2MFdZeXhnamRwSWRnejBoRFo4a19VcnhCVDNnQzh4RERuVncxa2lrT1dKN1pQVnhhZlAxT2dhUncwY2VlVmZfdmNCbFozaDdyVzM4UmMtanJhUXhlM1JjdWNkRDh5aFdhRE5aelprSkxLR2JCUnFhU29xUFlPdXd4djljemRYTEpGSFpiMHp6S0hya29jaG1aSklLZXczcU5kZHo?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Social Security Is Finally Speaking Plain English. Bye-Bye, ‘Full Retirement Age.’",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcmFld0dfMURUNzhBdTRMVEtPNThmRXh4anpSSWR3a2c0ODRoRGxTNFFiN2VGalB2eWV3UmJWMGNMUEZrNTllbHhwX3J4OUEwMDBRRlZJLTZCX2FVa0JnUnh3LS1JdHNDbi1DeFQ3cW9Pcl9veldsbW90eFJQbzh5SXg3OTRXS0k?oc=5",
+      "source": "Barron's"
+    },
+    {
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "As Trump signs farm bill into law, there s a boost in it for grocery stocks",
+      "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program s costs onto states.",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "What to Watch: The Best Clint Eastwood Movies",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeDhNQXY4RmdycWs0VzVBTDRrZi05dXB0LVNrM0xFRlFNRGFUX0s0dzBHS3dXSGYxSXJpaXlxUTJRXzRwU1dDcGJicU9IX0MyXzBDVjJJQnViUXJXRXJfRTc3SWw0NXVlY3JOaDh2NkNacHdQMXFfVllPQ0wzc2E3QjZ1RFdxZjB1NXFFUE5ILUthTzJyWmFxbGt1SXZvX0lEVVlLMg?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "US and China Agree to Extend Trade Truce by Another Six Months",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "6 AI Stocks to Buy for 2027, According to Citi: Amazon, Alphabet, Meta, 3 Surprises",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjhEZ216bzV5RlV4SS1GSHVfUUJqekc4MFRhMmNjQUFFVGhLS0JWWEFhV1dYa3lXTC1LWDkyYWplZDhwMWo5ZWV4QWJyQ05iWHQ0YTJ4a1VFVF8xWkdJMEp3UThNOG51blF2UGxUdFZJckM3YmFoamptS3BpLVVlYnFieVFPN0FVYTBHZ3hyeGUwYWVIazBYLWRYdGgzaHZkaTAtQkZB?oc=5",
+      "source": "Barron's"
+    },
+    {
+      "title": "Dunesday shattered domestic box office records but didn t live up to analysts lofty expectations",
+      "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington s move to restrict chip exports.",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Chip Stocks Swing On Trump Question",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkhnV1U4X24tNGo5TU9PUTh5dmhpdjlGNGVINGFiQ2h0Z1hSUjZiWXh5UWVmVDN2Z1I4amRsT3VvWG54R21KdUxQWVNibGdlSFFoLW1aamh1UzZEVm9IV2hYVklNb3JTNGlmejBDdW5Jc3BlUDJYd0xpV2QyY3ZjOGVRMjhNUQ?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "US Proposes Rule to Bar Some Imports of Power-Grid Components",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2t6SUdQQ3FBQVNQR0FRdDh2eDlTaGluRmY1NmNDMFhMOVV1aklKclhvRURlMkJEelVpb3FORWtLYUxmaXp2TTRaSG1DWU5qUXFYZEhzS2dKa2ZhV0E2X3VQSVByRThWVVNzRGZ4Ul9LblN5aXM4cTBtbVZVb3JsLXpoMDBuaGlKLTVZZmJxek5BRHFtZmVHX2VUVUtJZHc5SU5lc1JheUlfQU5KNkt3alBn?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "The Hackpocalypse is Here. Get Cash. Stock Water. Buy These Stocks.",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcjN6YXpsMXhBUnYtQTJacF9zM0pCaUNJN3ppUVptdUdDWUpRTDNZNXpJeUkzc3AtelVDRHVGZnBpTlJOUFozUDZ1OE5keUdIMXFfYkowcWlIcTdtZWNqb0d2a1RNdXdvNjNwUUJhSGhoLWlxX2wxcjZ6bGZOZFB0dnktSFkwRU45T00wVEhRQQ?oc=5",
       "source": "Barron's"
     }
   ],
-  "trend_headline": "신규 반도체 규제와 AI 안보 우려로 기술주 급락",
-  "summary": "미국 의회의 새로운 대중국 반도체 수출 통제 법안 통과 여파로 엔비디아를 비롯한 주요 반도체 및 AI 관련 주식들이 일제히 하락세를 보였다. 여기에 지정학적 리스크와 홍해 물류 차질에 따른 유가 상승 압력이 겹치며 전체적인 증시 하방 압력을 키웠다.",
+  "trend_headline": "미·중 무역휴전 연장과 AI 낙관론에 증시 상승",
+  "summary": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의하고 반도체 규제 관련 불확실성이 완화되면서 증시가 상승세로 돌아섰습니다. 특히 엔비디아의 대규모 자사주 매입 기대감과 Anthropic의 밸류에이션 회복 등 AI 섹터를 중심으로 투자 심리가 개선되었습니다.",
   "key_points": [
-    "미국 의회의 새로운 반도체 수출 통제 법안 통과로 엔비디아 및 AI 관련주 일제히 하락",
-    "중동 지역 선박 공격 여파로 국제 유가 상승세 유지",
-    "미국 최대 전력망 PJM의 전력 경매가 목표치 미달 기록"
+    "미국과 중국, 무역 휴전 6개월 연장 및 반도체·희토류 갈등 완화 조짐",
+    "엔비디아 역대급 자사주 매입 전망 및 Anthropic 2조 달러 밸류에이션 복귀",
+    "미·중 무역 협상 진전과 AI 섹터 반등에 힘입어 주요 지수 상승 마감"
   ],
   "sector_hints": [
     "Technology",
     "Semiconductors",
-    "Energy"
+    "Materials"
   ]
 }

@@ -1,98 +1,98 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "indices": {
     "nasdaq": {
-      "price": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14,
+      "price": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 50106.46,
-      "change": 325.23,
-      "change_pct": 0.65,
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7378.44,
-      "change": 60.37,
-      "change_pct": 0.82,
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
       "label": "S&P500",
       "region": "US"
     },
     "kospi": {
-      "price": 5251.84,
-      "change": 28.4,
-      "change_pct": 0.54,
+      "price": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 736.43,
-      "change": -7.84,
-      "change_pct": -1.05,
+      "price": 737.23,
+      "change": -3.3,
+      "change_pct": -0.45,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60517.11,
-      "change": 320.48,
-      "change_pct": 0.53,
+      "price": 60329.92,
+      "change": -285.47,
+      "change_pct": -0.47,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3570.89,
-      "change": -7.74,
-      "change_pct": -0.22,
+      "price": 3577.42,
+      "change": -6.31,
+      "change_pct": -0.18,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10483.45,
-      "change": 46.16,
-      "change_pct": 0.44,
+      "price": 10401.32,
+      "change": -76.74,
+      "change_pct": -0.73,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
-    "total": 437,
-    "advancers": 362,
-    "decliners": 75,
-    "unchanged": 0,
-    "adv_pct": 82.8,
-    "coverage": 84.5,
-    "as_of": "2026-12-23",
-    "attempts": 3,
-    "status": "partial",
+    "total": 515,
+    "advancers": 452,
+    "decliners": 62,
+    "unchanged": 1,
+    "adv_pct": 87.8,
+    "coverage": 99.6,
+    "as_of": "2026-12-24",
+    "attempts": 1,
+    "status": "ok",
     "universe": "S&P500+NASDAQ100"
   },
   "macro": {
-    "phase": "RISK_OFF",
-    "m_score": 2,
-    "vix": 15.68,
-    "volatility": "NORMAL",
-    "fear_greed": 48.7,
+    "phase": "RISK_ON",
+    "m_score": 10,
+    "vix": 14.82,
+    "volatility": "LOW",
+    "fear_greed": 54.3,
     "fear_greed_rating": "neutral",
     "yield2y": 4.85,
     "yield10y": 5.03,
     "yield30y": 5.43,
     "rate_env": "HIGH",
     "dollar_trend": "FLAT",
-    "market_trend": "BEAR",
-    "mfi": 45.2,
+    "market_trend": "BULL",
+    "mfi": 50.4,
     "mfi_signal": "중립"
   },
   "guru_insights": [
     {
-      "name": "Warren Buffett",
-      "insight": "한 투자자가 부동산 매각 후 연간 임대소득 대체 방법을 문의하며 자신을 워런 버핏에 비유한 내용이 언급되었다.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+      "name": "Michael Burry",
+      "insight": "마이클 버리가 영국 주택 시장에 베팅을 실시했습니다.",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVU3VlFDd3RLVXR1X0FDSkxNb3FVVVRtWmRBdDByWXdId1dNRm9XdHF1RmJuVkxWQkoyUlp6cmQ0OHIyV0kzdlU1YmNoTk52TFhIV2lnNUxpN1JqeWhMbUtYNGh4X0dkRmRybHphN2xjdVVDRXUyenBmM3VvMVFRcUpYVEdBY3h5d2dtcXBRcE5SNEJPcWRGWFpFeGtrZUppQ0w5dGU4RWhBMGd3WWN6dGFGYm10dw?oc=5"
     }
   ],
-  "guru_date": "2026-12-24"
+  "guru_date": "2026-12-25"
 }

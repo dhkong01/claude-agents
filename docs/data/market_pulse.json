@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "indices": {
     "nasdaq": {
       "price": 25187.15,
@@ -37,23 +37,23 @@
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60329.92,
-      "change": -285.47,
-      "change_pct": -0.47,
+      "price": 60245.04,
+      "change": -370.35,
+      "change_pct": -0.61,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3577.42,
-      "change": -6.31,
-      "change_pct": -0.18,
+      "price": 3557.74,
+      "change": -25.99,
+      "change_pct": -0.73,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10401.32,
-      "change": -76.74,
-      "change_pct": -0.73,
+      "price": 10310.05,
+      "change": -168.01,
+      "change_pct": -1.6,
       "label": "심천성분",
       "region": "ASIA"
     }
@@ -88,11 +88,11 @@
   },
   "guru_insights": [
     {
-      "name": "Michael Burry",
-      "insight": "마이클 버리가 영국 주택 시장에 베팅을 실시했습니다.",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVU3VlFDd3RLVXR1X0FDSkxNb3FVVVRtWmRBdDByWXdId1dNRm9XdHF1RmJuVkxWQkoyUlp6cmQ0OHIyV0kzdlU1YmNoTk52TFhIV2lnNUxpN1JqeWhMbUtYNGh4X0dkRmRybHphN2xjdVVDRXUyenBmM3VvMVFRcUpYVEdBY3h5d2dtcXBRcE5SNEJPcWRGWFpFeGtrZUppQ0w5dGU4RWhBMGd3WWN6dGFGYm10dw?oc=5"
+      "name": "Warren Buffett",
+      "insight": "한 투자자가 부동산 매각 후 임대 소득을 대체하는 방법에 대해 고민하며 자신을 워런 버핏이 아니라고 언급했다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
     }
   ],
-  "guru_date": "2026-12-25"
+  "guru_date": "2026-12-26"
 }

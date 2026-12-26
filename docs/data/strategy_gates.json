@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "gates": [
     {
       "id": "T1",
@@ -11,7 +11,7 @@
       "value": "+72%",
       "note": "M7 4사 연간 캐펙스 합산 $409B YoY +72% -- 정상 (임계 +15% 미달) (실제 지출 기준, 가이던스 아님)",
       "auto": true,
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "id": "T2",
@@ -23,7 +23,7 @@
       "value": "0.96% (d3M:+13bp)",
       "note": "ICE BofA IG OAS 0.96% -- 3개월 변화 +13bp (여유 37bp)",
       "auto": true,
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "id": "T3",
@@ -35,7 +35,7 @@
       "value": "4.33%",
       "note": "단기금리(^IRX) 4.33% -- WARNING: 4.25% 임계 도달",
       "auto": true,
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "id": "T4",
@@ -71,7 +71,7 @@
       "value": "경고 1사",
       "note": "M7 D&A/OI -- WARNING: META(+31pp) | AMZN:75% | MSFT:26% | GOOGL:21% | META:55%",
       "auto": true,
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "id": "T7",
@@ -80,10 +80,10 @@
       "desc": "H100 GPU 렌탈 단가($/GPU-hour) 분기 -15% 이상 하락 (RunPod/Vast.ai)",
       "threshold": "-15% 분기",
       "status": false,
-      "value": "$2.69/hr (d90:+0%)",
-      "note": "H100 렌탈 단가 $2.69/GPU-hr -- 90일 전(2026-09-26: $2.69) 대비 +0% (여유 -15%p)",
+      "value": "$2.59/hr (d90:-4%)",
+      "note": "H100 렌탈 단가 $2.59/GPU-hr -- 90일 전(2026-09-27: $2.69) 대비 -4% (여유 -11%p)",
       "auto": true,
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "id": "T8",
@@ -95,7 +95,7 @@
       "value": "2건 감지",
       "note": "뉴스 감지 -- [CXMT-HBM3E] CXMT's HBM3E Mass-Production Yield Hits 40%, Adding to 'Peak-Out' Warn | [CXMT-HBM3E] CXMT to Start HBM3E Mass Production by the End of 2026 - TechPowerUp",
       "auto": true,
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     }
   ],
   "lit_count": 3,

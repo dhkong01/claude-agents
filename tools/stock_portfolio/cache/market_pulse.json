@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "indices": {
     "nasdaq": {
       "price": 25187.15,
@@ -37,23 +37,23 @@
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60329.92,
-      "change": -285.47,
-      "change_pct": -0.47,
+      "price": 60245.04,
+      "change": -370.35,
+      "change_pct": -0.61,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3577.42,
-      "change": -6.31,
-      "change_pct": -0.18,
+      "price": 3557.74,
+      "change": -25.99,
+      "change_pct": -0.73,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10401.32,
-      "change": -76.74,
-      "change_pct": -0.73,
+      "price": 10310.05,
+      "change": -168.01,
+      "change_pct": -1.6,
       "label": "심천성분",
       "region": "ASIA"
     }

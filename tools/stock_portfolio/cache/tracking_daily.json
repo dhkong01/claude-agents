@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "data": [
     {
       "ticker": "ANET",
@@ -22,16 +22,6 @@
       "channel_width_pct": 15.5
     },
     {
-      "ticker": "CSCO",
-      "current": 133.23,
-      "donchian_upper": 131.5,
-      "donchian_lower": 116.08,
-      "signal": "BREAKOUT",
-      "dist_to_upper_pct": -1.3,
-      "dist_to_lower_pct": 12.9,
-      "channel_width_pct": 13.3
-    },
-    {
       "ticker": "FTNT",
       "current": 202.14,
       "donchian_upper": 199.41,
@@ -40,6 +30,16 @@
       "dist_to_upper_pct": -1.4,
       "dist_to_lower_pct": 16.7,
       "channel_width_pct": 18.4
+    },
+    {
+      "ticker": "CSCO",
+      "current": 133.23,
+      "donchian_upper": 131.5,
+      "donchian_lower": 116.08,
+      "signal": "BREAKOUT",
+      "dist_to_upper_pct": -1.3,
+      "dist_to_lower_pct": 12.9,
+      "channel_width_pct": 13.3
     },
     {
       "ticker": "PLTR",

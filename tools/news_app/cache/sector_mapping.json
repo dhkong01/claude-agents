@@ -1,99 +1,41 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "sectors": [
     {
       "name": "Semiconductors",
       "direction": "positive",
       "score": 8.5,
-      "rationale": "미·중 무역 휴전 연장 및 반도체 규제 완화 조짐과 더불어 엔비디아의 자사주 매입 기대감, SK하이닉스 및 TSMC의 대규모 미래 투자가 호재로 작용하고 있습니다.",
+      "rationale": "미국 연준의 금리 완화 기조와 주요 빅테크의 성장 기대감, 아시아 TSMC의 사상 최대 월간 매출 및 반도체 슈퍼사이클 펀더멘털이 하단을 견고하게 지지하고 있습니다.",
       "related_tickers": [
         "NVDA",
-        "TSM",
-        "000660.KS"
+        "TSM"
       ],
       "source_regions": [
         "US",
         "ASIA"
-      ]
-    },
-    {
-      "name": "Technology",
-      "direction": "positive",
-      "score": 7.5,
-      "rationale": "Anthropic의 밸류에이션 회복 등 AI 섹터 투자심리 개선과 함께 일본 증시로의 외국인 자금 유입 및 중국의 첨단 기술 민간 자본 참여 독려가 긍정적입니다.",
-      "related_tickers": [
-        "NVDA",
-        "MSFT"
-      ],
-      "source_regions": [
-        "US",
-        "ASIA"
-      ]
-    },
-    {
-      "name": "Materials",
-      "direction": "positive",
-      "score": 5.5,
-      "rationale": "미·중 간 희토류 및 반도체 분쟁 갈등 완화 조짐으로 원자재 및 소재 공급망 불확실성이 줄어들었습니다.",
-      "related_tickers": [
-        "MP",
-        "ALB"
-      ],
-      "source_regions": [
-        "US"
-      ]
-    },
-    {
-      "name": "Industrials",
-      "direction": "positive",
-      "score": 6.0,
-      "rationale": "독일 경제장관의 EU 과도한 규제 완화 촉구 및 방위산업과 원자력 분야 회귀 필요성 강조가 유럽 방산·산업재 기업에 모멘텀을 제공합니다.",
-      "related_tickers": [
-        "RHM.DE"
-      ],
-      "source_regions": [
-        "EUROPE"
       ]
     },
     {
       "name": "Consumer Discretionary",
       "direction": "negative",
-      "score": -6.5,
-      "rationale": "중국 내 럭셔리 소비 감소와 더불어 유럽 자동차 시장의 중국산 공세 및 전기차 전환 압박으로 인한 경쟁력 위기가 부담으로 작용하고 있습니다.",
+      "score": -4.5,
+      "rationale": "아시아 자동차 완성차 및 EV 업계가 중국 내 판매 부진, 투자 적자, 해상 물류 루트 다변화 등 구조적 마진 압박 및 공급망 재편 진통을 겪고 있습니다.",
       "related_tickers": [
-        "MC.PA",
-        "VOW3.DE"
-      ],
-      "source_regions": [
-        "ASIA",
-        "EUROPE"
-      ]
-    },
-    {
-      "name": "Real Estate",
-      "direction": "negative",
-      "score": -6.0,
-      "rationale": "홍콩의 고금리 부담과 중국 부동산 시장의 소비 둔화 여파가 지속되며 약세를 보이고 있습니다.",
-      "related_tickers": [
-        "1113.HK"
+        "7261.T"
       ],
       "source_regions": [
         "ASIA"
       ]
-    },
-    {
-      "name": "Financials",
-      "direction": "negative",
-      "score": -4.5,
-      "rationale": "유니크레디트의 코메르츠방크 인수 추진 과정에서 CEO 및 주요 이사진의 전격 사임으로 유럽 은행권의 지각변동 및 경영 불확실성이 확대되고 있습니다.",
-      "related_tickers": [
-        "UCG.MI",
-        "CBK.DE"
-      ],
-      "source_regions": [
-        "EUROPE"
-      ]
     }
   ],
-  "conflicting_signals": []
+  "conflicting_signals": [
+    {
+      "sector": "Technology",
+      "note": "미국은 연준 매파 인사 상실에 따른 금리 완화 기조와 빅테크(애플 등) 신제품 성장에 힘입어 긍정적인 반면, 유럽은 네덜란드 당국의 메타 스마트글래스 판매 금지 등 규제 리스크로 부정적 신호가 교차합니다."
+    },
+    {
+      "sector": "Financials",
+      "note": "중국/홍콩의 IPO 활성화 및 증시 안정화 정책은 긍정적이나, 한국 은행권의 예대금리차 축소/연체율 상승과 독일 코메르츠방크 인수 관련 경영진 사퇴 등 유럽 금융권의 지각변동 진통이 대립하고 있습니다."
+    }
+  ]
 }

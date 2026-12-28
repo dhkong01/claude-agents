@@ -1,142 +1,121 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "horizons": {
     "1w": [
       {
-        "theme": "미국 빅테크 단기 모멘텀 및 실적 이목",
+        "theme": "연말 AI·빅테크 주도주 모멘텀",
         "sectors": [
           "Technology",
           "Semiconductors"
         ],
         "tickers": [
           "NVDA",
-          "AAPL"
+          "TSM"
         ],
-        "rationale": "미 연준 매파 인사 교체에 따른 금리 완화 기조와 엔비디아·애플의 단기 신제품 및 실적 전망에 시장 이목 집중.",
-        "risk": "유럽 당국의 메타 등 빅테크 규제 이슈 확산으로 인한 심리 위축",
+        "rationale": "연말 거래 마감을 앞두고 증시 하락 압력 속에서도 AI 및 빅테크 관련 종목에 자금 쏠림과 주도권 지속.",
+        "risk": "미국 정부의 대중국 반도체 수출 규제 법제화 우려 가속화.",
         "conviction": "high"
       },
       {
-        "theme": "유럽 금융권 M&A 및 지각변동 이벤트",
+        "theme": "EU 규제에 따른 디바이스 단기 투심 악화",
         "sectors": [
-          "Financials"
+          "Consumer Discretionary",
+          "Technology"
         ],
         "tickers": [
-          "UCG.MI",
-          "CBK.DE"
+          "META"
         ],
-        "rationale": "UniCredit의 코메르츠방크 인수와 독일 금융권 경영진 사퇴 등 M&A 관련 단기 이벤트 드리븐 변동성 확대.",
-        "risk": "독일 내 정치적 반발 및 금융 당국의 인수 승인 차질",
+        "rationale": "네덜란드 당국의 메타 스마트글래스 판매 금지 처분으로 웨어러블 하드웨어 및 빅테크 종목의 단기 심리 악화.",
+        "risk": "유럽 타 국가로의 판매 금지 조치 확산 속도.",
         "conviction": "medium"
       }
     ],
     "1m": [
       {
-        "theme": "반도체 펀더멘털 호조 및 자금 유입",
+        "theme": "아시아 헬스케어 시장 GLP-1 침투 가속화",
         "sectors": [
-          "Semiconductors"
+          "Healthcare"
         ],
         "tickers": [
-          "TSM",
-          "NVDA"
+          "NVO",
+          "LLY"
         ],
-        "rationale": "TSMC의 사상 최대 월간 매출 등 아시아 반도체 섹터의 탄탄한 펀더멘털을 바탕으로 단기 섹터 매수세 집중.",
-        "risk": "글로벌 IT 전방 수요의 회복 속도 지연",
+        "rationale": "중국 등 아시아 주요 시장 내 GLP-1 비만치료제 점유율 경쟁 가열 및 바이오 섹터로의 선별적 자금 유입.",
+        "risk": "중국 내 약가 인하 압박 및 규제 승인 절차 지연.",
         "conviction": "high"
       },
       {
-        "theme": "EU 규제 리스크에 따른 빅테크 단기 약세",
+        "theme": "아시아 대형 금융사의 해외 자산 M&A 모멘텀",
         "sectors": [
-          "Technology"
+          "Financials"
         ],
         "tickers": [
-          "META"
+          "SMFG"
         ],
-        "rationale": "네덜란드의 메타 스마트글래스 판매 금지 조치 등 EU 규제 리스크가 단기 빅테크 투자심리에 부정적 요인으로 작용.",
-        "risk": "규제 당국과의 빠른 합의 및 제재 철회 가능성",
+        "rationale": "일본 SMFG의 인도 예스뱅크 인수 등 아시아 은행들의 적극적인 해외 시장 확장 전략이 수혜로 작용.",
+        "risk": "신흥국 금융 시장 변동성 확대 및 규제 당국의 M&A 승인 지연.",
         "conviction": "medium"
       }
     ],
     "3m": [
       {
-        "theme": "연준 완화 기조 및 기술주 밸류에이션 수혜",
+        "theme": "EU 디지털 규제 리스크의 빅테크 실적 파급",
         "sectors": [
-          "Technology"
+          "Technology",
+          "Consumer Discretionary"
         ],
         "tickers": [
-          "QQQ"
+          "META"
         ],
-        "rationale": "연준의 완화적 금리 기조 부각으로 분기 실적 시즌을 거치며 기술주 중심의 멀티플 확장 기대.",
-        "risk": "예상치 못한 인플레이션 재발로 인한 금리 완화 재검토",
-        "conviction": "high"
+        "rationale": "EU의 엄격한 개인정보 보호 규정(GDPR 등)이 빅테크 기업의 신규 AI 디바이스 출시 지연 및 분기 실적에 불확실성 부여.",
+        "risk": "빅테크 기업들의 빠르게 진행되는 규제 대응책 마련 및 소송 결과.",
+        "conviction": "medium"
       },
       {
-        "theme": "아시아 금융권 정책 수혜 및 예대마진 압박 분화",
+        "theme": "아시아 중앙은행 금리 압박과 금융사 이익 차별화",
         "sectors": [
           "Financials"
         ],
         "tickers": [
-          "0939.HK"
+          "SMFG"
         ],
-        "rationale": "중국/홍콩의 IPO 활성화 및 증시 안정화 정책이 한국 예대금리차 축소 등 마진 압박을 일부 상쇄하며 선별적 기회 제공.",
-        "risk": "아시아 지역 내 부동산 및 금융권 연체율 상승 압력",
+        "rationale": "한국 등 아시아 지역 내 지속되는 물가·금리 상승 압력이 대형 금융사들의 이자이익 개선 기대감 지원.",
+        "risk": "고금리 장기화에 따른 경기 둔화 및 대손충당금 부담 증가.",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "글로벌 반도체 슈퍼사이클 본격화",
+        "theme": "AI 반도체 공급망 독점력과 견조한 수급 선순환",
         "sectors": [
           "Semiconductors"
         ],
         "tickers": [
           "TSM",
-          "NVDA"
+          "NVDA",
+          "AMD",
+          "MU"
         ],
-        "rationale": "아시아 반도체 공급망을 기반으로 AI 및 차세대 반도체 슈퍼사이클의 중기 수급 우위 환경 지속.",
-        "risk": "지정학적 리스크 심화 및 기술 공급망 분절",
+        "rationale": "대만 TSMC의 파운드리 공급 독점력과 엔비디아·AMD 중심의 AI 수요가 미국 대중국 규제 법제화 악재를 상쇄하며 구조적 성장 견인.",
+        "risk": "미·중 지정학적 갈등 격화 및 반도체 수출 통제 조치 전면 강화.",
         "conviction": "high"
-      },
-      {
-        "theme": "완성차/EV 업계의 구조적 마진 압박 및 공급망 재편",
-        "sectors": [
-          "Consumer Discretionary"
-        ],
-        "tickers": [
-          "7261.T"
-        ],
-        "rationale": "아시아 자동차업계의 중국 내 판매 부진, EV 투자 적자, 해상 물류 루트 다변화 진통으로 중기 마진 훼손 우려.",
-        "risk": "글로벌 EV 보조금 정책 재개 및 물류비용 인하",
-        "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "금리 사이클 전환 및 장기 성장주 레짐 피벗",
+        "theme": "미·아시아 중심 AI 생태계와 유럽 규제 장벽 간 디커플링",
         "sectors": [
           "Technology",
           "Semiconductors"
         ],
         "tickers": [
-          "QQQ",
-          "NVDA"
-        ],
-        "rationale": "연준의 매파 비중 축소와 금리 완화 사이클 본격화로 1년 이상의 장기적 성장주 밸류에이션 재평가 진행.",
-        "risk": "글로벌 경기 침체 진입에 따른 실적 악화",
-        "conviction": "high"
-      },
-      {
-        "theme": "차세대 스마트 디바이스 패러다임과 규제 장벽 대립",
-        "sectors": [
-          "Technology"
-        ],
-        "tickers": [
-          "AAPL",
+          "NVDA",
+          "TSM",
           "META"
         ],
-        "rationale": "스마트글래스 등 AI 융합 디바이스로의 패러다임 전환과 주요국(EU 등) 규제 프레임 간 장기 주도권 다툼 본격화.",
-        "risk": "글로벌 빅테크 규제 법안의 과도한 강화로 시장 침체",
-        "conviction": "medium"
+        "rationale": "미국과 아시아 중심의 강한 AI 파운드리·하드웨어 주도권과 유럽의 고강도 디지털 프라이버시 규제 간 거시적 시장 분열 심화.",
+        "risk": "글로벌 기술 규제 표준의 단권화 및 통상 마찰 가능성.",
+        "conviction": "high"
       }
     ]
   }

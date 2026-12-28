@@ -1,12 +1,54 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "region": "US",
   "headlines": [
     {
-      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-      "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-      "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-      "source": "CNBC"
+      "title": "I m tired of being gouged : Buying an SUV could break my rate lock and double my $1,700 car insurance. What can I do?",
+      "summary": "We have been under a rate lock with a major car-insurance company for a couple of years.",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Alphabet Looks Like a Bargain—and You Can Buy It for 20% Less Than Berkshire Did",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRnVYUG9LUkxLc0pCQjlpVENnWFBpXzUtUXNvSzhhWUVsVzZxT0JEVDBGZjY2eFRPczdKY0d6Nm9QM1NJNUJ2Z1lvaGI0Y1BBc2Q1TXl2OHp5MlBxSF9Wdk9KcWV1THU2Q011UEpTdGxLaC1EUzdvVDJMOTNTcFN0SA?oc=5",
+      "source": "Barron's"
+    },
+    {
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Bar Exam Scandal Throws Arkansas Into Legal Chaos",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNW45eU5kVERLS2kxR1Z4TVRlZEZ4MDBBVzF0SEo0VEg3eWk3ZmNEVDRYa1RlbUZqQXRRa2dJR3ZMRm5OTjRjeHRlT21YQlAyeFRsTDJDcGMyNEg3NkZaam1udmxuc2lfRHZueTJNSHk0WFVvRGdXY3pHZVFCYTFiWXRWWG1TZHBmUkt1Y1NXZFdUZTNl?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Stock Futures Are Falling Heading Into Close of 2026",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sVXBHX2dXRTdiZGdmOGdfb01JTEcySnVkRUhobVl4cnU4eUNBTEpaWkdkcHlZa2RtV1M4d2J4SXBGdmNsNlN5R1JtRUI2U3FMUXVLbGdvbVBzeHY4VFBhbF96VlBCMnFQTkphN1c4MnE1MWFTa0pKMVBR?oc=5",
+      "source": "Barron's"
     },
     {
       "title": "The house feels hostile as we age : We spent $35,000 making our forever home safe for our retirement",
@@ -15,39 +57,15 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers",
+      "title": "The Massive Pay Cut Behind College Football’s Best Quarterback",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUZ1NFI2cFlob2tYdFRyaEdORUxSVlRDbXBxNm5MWHNrUUY4VzJ3SEFuOFl1ZWVHRkFISGNCTzc5R2RRbEwyZWRlWG9jdDlJTS1FR1VJNzNPUmlKS20xdnFUOWtYcWhnR0ZXRzJMdjh3UXV3NU1XdDNXWktFblZwZGRIbGw0eTdyUVY4VFJvTXg3WXJubkhXYUU5VWlBTzRYd2VLUFpfUklhVERxMmhpVEpn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRG5wSUMyTDYwdm5KbXUyMzZhdlpUSlB5cnpfWTkxS05FLXJzMmM2WUl2U21nSUROeDRKWkRlNDY1ckFWLXhGb1Z1UjZjM25PM0pNZXVvNEtjX2s1MFprN3R3ZnM4ekRwNW9CRTBrbEJZNF9RMkM1WGp4blowNUR0RnRCMV9pcGs?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
+      "title": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "This Asset Manager Has an 11% Dividend Yield—and Looks Like a Bargain",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazQxVDZ4MUJpcGdnOE5ZNm1hZXNHYmRVakxDaVJkc2ZUYmxPVlM1TkZaNTlUZ2ZJZVpYZ1JQSE0yajlQUUhKbWpsa3hWYl9yUjBRWDNEclVCNXNjeFNveVVqdjNYUmRaSGM3SFV1ZEJsbHVtRDFzdUVueUQ1R3ZYTE43VFpzV3c?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "My daughter, 39, earns $115,000, lives rent-free and has $30,000 for retirement. Is it too late to catch up?",
-      "summary": "Her employer does not offer any retirement plan.",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "News Quiz for Dec. 26, 2026",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoTjhZN1hFWkgyam5yZUVFVmdxU3o0dXhIdVg3V2R6VmF1VEpfcjNQTTl2T2pOV3JGVHU4cHZfWlJvRzM0dWNjaUFMUk9EcDVIM3FlamRsUVU1VUNLWUxZRDFxOFIyYlpNM0hBSTFWWWQ?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Trump Aide Waltz Says Cuba Is Shaky, Isolated as Pressure Grows",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzY4MXJkUFRwTVk2UE11cUt0a0JTdmVJbG1iV2tXY0ZpS2tZT0YwdjYyTEFFWkJWcmJuR1h3cFd1QW5uUl9ELXpCMHlfcDFTbXkzTnpDWHVLQ05yLWs3S25mUkdTZG5hQkJicW0yTjctancxLU92WGhmbk53eU1NdndRUVFVT2k1NnM5TWxpV1RJeDhidXN4RldfY3dhb3FQV1pYTklSajVDaG5NQTdheFhTbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
       "source": "Bloomberg"
     },
     {
@@ -57,81 +75,63 @@
       "source": "Barron's"
     },
     {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "summary": "I cannot get my head around spending.",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "title": "The stock market hasn t bottomed yet. Here s why I m buying anyway.",
+      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
+      "title": "Wealthy Buyers Are Finding Their ‘Spiritual Home’ in the Scottish Highlands",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTS1KRS1xbXNCUHhuX3c4VEtjcU5xSWpYVVBoZ3FTdHBFVHVFd2FpeVQ3dEFYSFpGWnNBc3ZvcUFCcGt1aURzVFhDcm5JRUpnQUZDazZYNWt2VTRGWUpmYUU2b094NnVvdERSOV9RLVlKTnRYYV9pRnBXZG1WTzIzUkJDQ2V4dnlnS3AxdzQzbHZwb3QxUUpkUlNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1Jfak1KTnRNZ3kxVHdQWnkwaUsydEhIVEFqWkN1bGw1TFBVdGtWMjFyYjdtemxvdlhCQ2I1cWxGdVdZMGVmNmkwWExVR3hMaG5SeGtuQVRaRlpFZV9LT09PVDNqRnNPRUd4M21GbDFpSnp6Tmh3R1ZNMDB6VmdqbFJtSy0tbGRDTlM0Rg?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+      "title": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkFQYUNSNEYyXzhnVHZTUVpNLXBIU2RKbi10UHRsWHZxSE44bWFlYUVlOG5iYkJaa1MwN1NYdUo5cnl0V0dGcW5KMjZyYVVaWWQtazZ2emFNb1h1czQtNkU1OHVCNk9CTmNXWjlmcEUwcUlpbWRaVnprWHd3RFJ2M21pRDFwNjZNSkdoRldoVjZXcEl0TkxDVEZJbmJsc0g0LS1iaFozS0g3N0FuOF9RUUwtYw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "12 Days of Christmas? 12 Stocks That Are Gifts for 2027.",
+      "title": "This Asset Manager Has an 11% Dividend Yield—and Looks Like a Bargain",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTdwbGNfSWVndkRKd004bG9ZNGRVdW9QRWNSTUEyZWFkeVlYSzZ2Y29DVWJyMDFWVDdyajN3QktuT3NzbVNrUjl4YkRQVmhRR1VSWl9rUEFra1g4TlN4UzhacUF2N2hScTdHSF9laDBBRk9NM2lyVUVJcTA0UHdTN093Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazQxVDZ4MUJpcGdnOE5ZNm1hZXNHYmRVakxDaVJkc2ZUYmxPVlM1TkZaNTlUZ2ZJZVpYZ1JQSE0yajlQUUhKbWpsa3hWYl9yUjBRWDNEclVCNXNjeFNveVVqdjNYUmRaSGM3SFV1ZEJsbHVtRDFzdUVueUQ1R3ZYTE43VFpzV3c?oc=5",
       "source": "Barron's"
     },
     {
-      "title": "This keeps me awake at night : Could rogue AI agents empty my bank account and life savings?",
-      "summary": "The National Security Agency warned that AI s ability to improve itself could overwhelm current security defenses.",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
+      "title": "Opinion | Rhode Island’s Pension Reform Success",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGFXaEdJVWtDaXYyVFYtT3JybWZhblNtUnVEaWFwVVdlSi1rMVVoanJ1ZWoxLWFRQ3dNOHJTTDZSVmZNTmh1a2pmQ3lJWV9Ld196ZnMtcjFGVlpGRlZpQlVTYjBWZDRjb3FkR25VWFZEUjhkV19zS2I0VGdobVIxOU1ORQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oSkJ3b2Z0dWFhLThPRmd4UjMzSWhEWjNpWXktWnRWSE5QRmZCUDVDbVhRUHFzUHZGYUtLVTBRREdkN2YxT3dOYjhtRUl3V2VSMzA5Y1NPbEQ2QXJfZm1HOUNTRl8yRXFFMkU1bHcxMDN2dw?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+      "title": "Trump Plans Ban on Transfer of ‘Looted’ Welfare Money to Somalia",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHc5alo5elllVnl5X0RPeDNLNlRDTUxydF9xUGlROU1rRWpnV1VHamhzOWxzakJTbmNPRnZmQVU1ZS1rY1lELUg3X0IzeENJdXIxY25GUUV3Z3RqRzQxWE9ubU5rLWJJcl81SW1rNThHVDJmQmc4Mzc0Mnl2TWNFeFkxQUJENW1NTGE5eWtxYlZWcjAwSF9jdmoydkJkMDB5akNKbmlRc01PM3JEOUZLNnNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlFzME45NDJnUzB0OC1BWUdmbldlcFpfUm40TWUwNlpUekQyTGl2d19ZMkJSRjRPOXNic0VoNGpNcHpsOTBpSm03RGtFQlpMZkdnTXBKaFo3bzA0eVExQVZpeFZVNVZXRXlhdXMxYTRveDlkQkxlbHZoNVN5WVhEeEJ0TmtueFA4d1pqZFVCQmlwSnBkWDNEX0pCNFg3TlcyWHNTUWxONkNfZXpmdlR1dTZ5UQ?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Big Problem for Consumer Brands in China—Luxury Isn’t Selling",
+      "title": "The Holiday Gift for Rich Kids That Keeps on Giving—Tax-Free",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY18xX2lZb09QX2V3cGg1bkNhVHBsOU9CUXN4b1FQLXdjdUVFNWt1T0FSd212WEhpWWlyTUZnMTNUOFItNGJpdkEzdV9WYzFkQlpNWGlpRGtvUzJSWFNWVGduOFM3YjJMdjVOM0Q1NHNuSlp4d1Z1ZFVSTDdqeXVpS01LLVZ3ODVsOGhHRkhwZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ldDlmYzNlMV9Ec2JtWnE5SHFxaWt2V3RiaFFCdWtsYVlZZmFTTXQxd3NfNFFkb1ZJcGxLeHJ1WWFQZ3RBZm10U09pTHNiU1JtWXZnYmdWNDZ6ZEZKZ2dmSlBVZERfYWw4RVN0SU05aWNaMHVkTXhpTlh4NA?oc=5",
       "source": "Barron's"
-    },
-    {
-      "title": "It pays to book your spring-break flight now yes, during the holidays if you use this travel hack",
-      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here s how to protect yourself if airfares drop.",
-      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VcVFLbk9BVFpUaXVTZDRWT2R0QTFseEwzcGJ6NHJMeWJZQS1YdmRWYXB3OHdaVGRXMFVvVGhtSk1xZTlRNGJhYTMwX2ZkR1pqNktDQlZMV2MzRGxVQmxLYTRGUFhDLTNWbW82a0Ywbjh1ZDRwTVh1eF9kVEVUQQ?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "This Is the Defining Economic Policy Debate of Our Time",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDE5d1pBQTFpanVuYnJLc01zWWxIVjg0OENxRWxNYlVndk1vSnlEaWZMM0U0cGVIT0JLQ1Z3SkRVT0xoMENHQzdtTWdnS1dXVzRNRktyNWo2MFB6SlRuQnNpejJKbmViQk9laXp6SU1kb25UejlXNEpVS3M0QkR5LWYtamdJNER6X2FNbUxTNzd0ekhudjZxUXl3YWlvX3kxM1FvN0RGM0VOenN2Vmc?oc=5",
-      "source": "Bloomberg"
     }
   ],
-  "trend_headline": "AI 보안 위협과 규제 리스크 부각",
-  "summary": "미국 국가안보국의 AI 보안 경고와 북한 해커들의 미 AI 악용 사례가 부각되면서 기술주의 사이버 보안 및 규제 리스크가 고조되었습니다. 이와 함께 중국의 AI 데이터 규칙 정비와 태양광·배터리 생산 통제 계획 등 글로벌 기술 및 에너지 정책 변화가 시장의 주목을 받았습니다.",
+  "trend_headline": "연말 차익실현과 대중 반도체 규제 우려 교차",
+  "summary": "연말 거래 마감을 앞두고 주가지수 선물 하락과 함께 대중국 반도체 규제 법화 움직임이 증시에 부담으로 작용하고 있습니다. 반면 빅테크 및 인공지능 관련 종목들은 연말 마지막 주 시장의 주도권을 유지하며 높은 관심을 받고 있습니다.",
   "key_points": [
-    "미 국가안보국(NSA), AI의 자체 개선 능력이 현재 보안 방어를 압도할 수 있다고 경고",
-    "북한 해커들이 미국산 AI를 악용하여 파일 및 암호화폐 탈취에 사용한 사실이 WSJ을 통해 보도",
-    "중국, 2027년 태양광 및 배터리 출력 용량 통제 계획과 AI 학습 지원 데이터 규정 가속화 추진"
+    "트럼프 당선인의 대중국 반도체 수출 규제 법제화 시그널 포착",
+    "연말 거래 마감 앞두고 미 주가지수 선물 하락세 기록",
+    "엔비디아·마이크론·앤트로픽 등 AI 및 반도체 섹터가 시장 핵심 화두로 부각"
   ],
   "sector_hints": [
     "Technology",
-    "Industrials"
+    "Semiconductors"
   ]
 }

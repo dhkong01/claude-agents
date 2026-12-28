@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "indices": {
     "nasdaq": {
       "price": 25187.15,
@@ -23,37 +23,37 @@
       "region": "US"
     },
     "kospi": {
-      "price": 5246.43,
-      "change": 22.99,
-      "change_pct": 0.44,
+      "price": 5190.59,
+      "change": -55.84,
+      "change_pct": -1.06,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 737.23,
-      "change": -3.3,
-      "change_pct": -0.45,
+      "price": 742.43,
+      "change": 5.2,
+      "change_pct": 0.71,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60245.04,
-      "change": -370.35,
-      "change_pct": -0.61,
+      "price": 60016.16,
+      "change": -228.88,
+      "change_pct": -0.38,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3557.74,
-      "change": -25.99,
-      "change_pct": -0.73,
+      "price": 3551.89,
+      "change": -5.84,
+      "change_pct": -0.16,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10310.05,
-      "change": -168.01,
-      "change_pct": -1.6,
+      "price": 10262.64,
+      "change": -47.41,
+      "change_pct": -0.46,
       "label": "심천성분",
       "region": "ASIA"
     }

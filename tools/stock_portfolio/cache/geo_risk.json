@@ -1,33 +1,31 @@
 {
-  "date": "2026-12-26",
-  "risk_score": 6.5,
+  "date": "2026-12-27",
+  "risk_score": 8.5,
   "risk_level": "HIGH",
   "market_bias": "RISK_OFF",
   "high_risk_signals": 1,
-  "medium_risk_signals": 3,
+  "medium_risk_signals": 4,
   "sector_impacts": {
     "Energy": "ELEVATED",
-    "Semiconductors": "ELEVATED",
     "Defense": "ELEVATED"
   },
   "top_risk_events": [
-    "Iran-Allied Militia Warns Residents Near U.S. Embassy In Iraq To Evacuate",
-    "In Russia, The Human Cost Of Putin\u2019S War Is Borne Far From Moscow",
-    "King Charles Warns Of A.I. Dangers In Christmas Address"
+    "Warm Weather Disrupt Peru\u2019S Potato Harvests, Forcing Restaurants To Ration",
+    "In Yemen, An Ancient Port City Girds For War",
+    "Iran-Allied Militia Warns Residents Near U.S. Embassy In Iraq To Evacuate"
   ],
-  "recommendation": "\uace0\uc704\ud5d8 \uad6d\uba74 (Energy, Semiconductors, Defense \ube44\uc911 \ucd95\uc18c). \ud3ec\uc9c0\uc158 \ucd95\uc18c \ubc0f \ud604\uae08 \ube44\uc911 \ud655\ub300 \uad8c\uc7a5.",
+  "recommendation": "\uace0\uc704\ud5d8 \uad6d\uba74 (Energy, Defense \ube44\uc911 \ucd95\uc18c). \ud3ec\uc9c0\uc158 \ucd95\uc18c \ubc0f \ud604\uae08 \ube44\uc911 \ud655\ub300 \uad8c\uc7a5.",
   "hedge": {
-    "long_pct": 55,
-    "sqqq_pct": 15,
-    "cash_pct": 30,
-    "per_stock_pct": 11.0,
-    "action": "MODERATE_HEDGE",
+    "long_pct": 20,
+    "sqqq_pct": 20,
+    "cash_pct": 60,
+    "per_stock_pct": 4.0,
+    "action": "MAX_DEFENSIVE",
     "sqqq_active": true,
     "elevated_sectors": [
       "Energy",
-      "Semiconductors",
       "Defense"
     ],
-    "reasoning": "Risk 6.5 \u2014 SQQQ 15% \uc911\ud615 \ud5e4\uc9c0, \ud604\uae08 30% \ubc29\uc5b4. [Energy, Semiconductors, Defense ELEVATED]"
+    "reasoning": "Risk 8.5 \u2014 \uadf9\ub2e8 \ubc29\uc5b4. SQQQ 20% + \ud604\uae08 60%. \ub871 \ucd5c\uc18c\ud654. [Energy, Defense ELEVATED]"
   }
 }

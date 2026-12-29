@@ -109,6 +109,20 @@ if (
   passed++;
 else failed++;
 
+if (
+  test('ignores the generated portfolio report only at the repo root', () => {
+    const root = makeTempRoot('ecc-unicode-report-');
+    fs.mkdirSync(path.join(root, 'guides'), { recursive: true });
+    fs.writeFileSync(path.join(root, 'latest_report.txt'), `${rocketEmoji} report\n`);
+    assert.strictEqual(runCheck(root).status, 0);
+
+    fs.writeFileSync(path.join(root, 'guides', 'latest_report.txt'), `${rocketEmoji} report\n`);
+    assert.notStrictEqual(runCheck(root).status, 0);
+  })
+)
+  passed++;
+else failed++;
+
 console.log(`\nPassed: ${passed}`);
 console.log(`Failed: ${failed}`);
 process.exit(failed > 0 ? 1 : 0);

@@ -12,8 +12,8 @@ Usage:
   stale   생성 실패 → 직전 정상 데이터로 화면 유지
   failed  생성 실패 + 직전 데이터도 없음
 
-종료 코드: 이번 실행에서 "생성이 필요했던" 단계가 있는데 하나도 성공하지 못했을 때만 1.
-(전부 cached 인 경우는 할 일이 없는 정상 상태이므로 0)
+종료 코드: 오늘자 결과(cached/fresh)가 하나도 없을 때만 1.
+(백업 실행에서 남은 단계만 실패한 경우는 경고를 남기고 0)
 """
 import argparse
 import sys
@@ -142,7 +142,7 @@ def run_pipeline(dry_run: bool = False) -> dict:
     if dry_run:
         return {"us": us, "asia": asia, "europe": europe, "sectors": sectors, "ideas": ideas}
 
-    if attempted > 0 and fresh_n == 0:
+    if attempted > 0 and fresh_n == 0 and CACHED not in statuses:
         print(
             f"[run_pipeline] 생성이 필요했던 {attempted}단계가 전부 실패했습니다.\n"
             "               (화면은 직전 데이터로 유지) GEMINI_API_KEY / 위 [gemini_client] 오류를 확인하세요.",

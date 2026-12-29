@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rs90_count": 14,
   "stocks": [
     {
@@ -39,47 +39,47 @@
       "rs_rating": 93.5
     },
     {
-      "ticker": "SHOP",
+      "ticker": "ADP",
       "rs_rating": 92.8
     },
     {
-      "ticker": "ADP",
+      "ticker": "INSM",
       "rs_rating": 92.1
     },
     {
-      "ticker": "INSM",
+      "ticker": "PLTR",
       "rs_rating": 91.4
     },
     {
-      "ticker": "PLTR",
+      "ticker": "TLN",
       "rs_rating": 90.7
     },
     {
-      "ticker": "IDXX",
+      "ticker": "SHOP",
       "rs_rating": 90.0
     },
     {
-      "ticker": "AMGN",
+      "ticker": "IDXX",
       "rs_rating": 89.3
     },
     {
-      "ticker": "TLN",
+      "ticker": "AMGN",
       "rs_rating": 88.6
     },
     {
-      "ticker": "ABNB",
+      "ticker": "TXN",
       "rs_rating": 87.9
     },
     {
-      "ticker": "TXN",
+      "ticker": "ABNB",
       "rs_rating": 87.2
     },
     {
-      "ticker": "APP",
+      "ticker": "CHTR",
       "rs_rating": 86.5
     },
     {
-      "ticker": "CHTR",
+      "ticker": "APP",
       "rs_rating": 85.8
     },
     {
@@ -95,15 +95,15 @@
       "rs_rating": 83.8
     },
     {
-      "ticker": "CCEP",
+      "ticker": "GILD",
       "rs_rating": 83.1
     },
     {
-      "ticker": "GILD",
+      "ticker": "CCEP",
       "rs_rating": 82.4
     },
     {
-      "ticker": "VRSK",
+      "ticker": "NXPI",
       "rs_rating": 81.7
     },
     {
@@ -111,24 +111,24 @@
       "rs_rating": 81.0
     },
     {
-      "ticker": "AMZN",
+      "ticker": "MAR",
       "rs_rating": 80.3
     },
     {
-      "ticker": "MAR",
+      "ticker": "VRSK",
       "rs_rating": 79.6
     },
     {
-      "ticker": "META",
+      "ticker": "AMZN",
       "rs_rating": 78.9
     }
   ],
   "portfolio_rs": {
-    "VKTX": 31.2,
-    "MRVL": 63.0,
+    "VKTX": 32.5,
+    "MRVL": 65.1,
     "CRDO": 11.8,
-    "NBIS": 12.5,
-    "RDDT": 28.4,
+    "NBIS": 13.2,
+    "RDDT": 25.6,
     "VRT": 29.8
   }
 }

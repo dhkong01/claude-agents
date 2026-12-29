@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "indices": {
     "nasdaq": {
-      "price": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63,
+      "price": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 50539.15,
-      "change": 432.69,
-      "change_pct": 0.86,
+      "price": 50481.92,
+      "change": -57.23,
+      "change_pct": -0.11,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7430.93,
-      "change": 52.49,
-      "change_pct": 0.71,
+      "price": 7418.97,
+      "change": -11.96,
+      "change_pct": -0.16,
       "label": "S&P500",
       "region": "US"
     },
     "kospi": {
-      "price": 5190.59,
-      "change": -55.84,
-      "change_pct": -1.06,
+      "price": 5213.81,
+      "change": 74.72,
+      "change_pct": 1.45,
       "label": "코스피",
       "region": "ASIA"
     },
     "kosdaq": {
-      "price": 742.43,
-      "change": 5.2,
-      "change_pct": 0.71,
+      "price": 753.27,
+      "change": 15.57,
+      "change_pct": 2.11,
       "label": "코스닥",
       "region": "ASIA"
     },
     "nikkei": {
-      "price": 60016.16,
-      "change": -228.88,
-      "change_pct": -0.38,
+      "price": 60536.95,
+      "change": 589.68,
+      "change_pct": 0.98,
       "label": "니케이225",
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3551.89,
-      "change": -5.84,
-      "change_pct": -0.16,
+      "price": 3562.14,
+      "change": 8.47,
+      "change_pct": 0.24,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10262.64,
-      "change": -47.41,
-      "change_pct": -0.46,
+      "price": 10346.06,
+      "change": 71.18,
+      "change_pct": 0.69,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
     "total": 515,
-    "advancers": 452,
-    "decliners": 62,
+    "advancers": 255,
+    "decliners": 259,
     "unchanged": 1,
-    "adv_pct": 87.8,
+    "adv_pct": 49.5,
     "coverage": 99.6,
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,26 +73,19 @@
   "macro": {
     "phase": "RISK_ON",
     "m_score": 10,
-    "vix": 14.82,
-    "volatility": "LOW",
-    "fear_greed": 54.3,
+    "vix": 15.43,
+    "volatility": "NORMAL",
+    "fear_greed": 52.3,
     "fear_greed_rating": "neutral",
     "yield2y": 4.85,
-    "yield10y": 5.03,
-    "yield30y": 5.43,
+    "yield10y": 5.04,
+    "yield30y": 5.44,
     "rate_env": "HIGH",
     "dollar_trend": "FLAT",
     "market_trend": "BULL",
-    "mfi": 50.4,
+    "mfi": 50.5,
     "mfi_signal": "중립"
   },
-  "guru_insights": [
-    {
-      "name": "Warren Buffett",
-      "insight": "알파벳 주식이 버크셔가 매입했던 가격보다 20% 낮은 수준에서 거래되어 매력적인 매수 기회로 보인다는 분석이다.",
-      "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRnVYUG9LUkxLc0pCQjlpVENnWFBpXzUtUXNvSzhhWUVsVzZxT0JEVDBGZjY2eFRPczdKY0d6Nm9QM1NJNUJ2Z1lvaGI0Y1BBc2Q1TXl2OHp5MlBxSF9Wdk9KcWV1THU2Q011UEpTdGxLaC1EUzdvVDJMOTNTcFN0SA?oc=5"
-    }
-  ],
-  "guru_date": "2026-12-28"
+  "guru_insights": [],
+  "guru_date": "2026-12-29"
 }

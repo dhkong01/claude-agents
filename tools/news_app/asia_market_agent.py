@@ -74,9 +74,15 @@ def analyze_asia_market(dry_run: bool = False) -> dict:
 
     parsed = call_gemini_json(SYSTEM_PROMPT, _build_user_prompt(country_items), model=MODEL_LIGHT)
     if parsed:
-        parsed_countries = parsed.get("countries", {})
+        parsed_countries = parsed.get("countries")
+        if not isinstance(parsed_countries, dict):
+            parsed_countries = {}
         for c in COUNTRIES:
-            result["countries"][c]["summary"] = parsed_countries.get(c, {}).get("summary", "")
+            # 모델이 {"summary": ...} 대신 문자열을 바로 주는 경우가 있다
+            entry = parsed_countries.get(c)
+            if isinstance(entry, dict):
+                entry = entry.get("summary", "")
+            result["countries"][c]["summary"] = entry if isinstance(entry, str) else ""
         result["trend_headline"] = parsed.get("trend_headline", "")
         result["summary"] = parsed.get("summary", "")
         result["cross_country_themes"] = parsed.get("cross_country_themes", [])

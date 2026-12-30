@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "analyzed": 138,
   "top10": [
     {
@@ -16,9 +16,9 @@
       },
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "market_cap": 521191620608,
-      "price": 132.2,
-      "rs_rating": 94.2
+      "market_cap": 532033372160,
+      "price": 134.95,
+      "rs_rating": 95.5
     },
     {
       "ticker": "FTNT",
@@ -34,27 +34,9 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 148991787008,
-      "price": 202.79,
+      "market_cap": 152826970112,
+      "price": 208.01,
       "rs_rating": 98.3
-    },
-    {
-      "ticker": "ANET",
-      "canslim_score": 64,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 10,
-        "S": 7,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "market_cap": 296507899904,
-      "price": 234.69,
-      "rs_rating": 96.2
     },
     {
       "ticker": "SHOP",
@@ -62,17 +44,35 @@
       "scores": {
         "C": 10,
         "A": 10,
-        "N": 7,
+        "N": 10,
         "S": 10,
-        "L": 10,
+        "L": 7,
         "I": 10,
         "M": 7
       },
       "sector": "Technology",
       "industry": "Software - Application",
-      "market_cap": 225231405056,
-      "price": 175.07,
-      "rs_rating": 90.0
+      "market_cap": 228074618880,
+      "price": 177.28,
+      "rs_rating": 88.6
+    },
+    {
+      "ticker": "ANET",
+      "canslim_score": 61,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 10,
+        "S": 4,
+        "L": 10,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "market_cap": 294019006464,
+      "price": 232.72,
+      "rs_rating": 96.2
     },
     {
       "ticker": "REGN",
@@ -88,9 +88,9 @@
       },
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "market_cap": 107585773568,
-      "price": 1040.0,
-      "rs_rating": 95.5
+      "market_cap": 108418531328,
+      "price": 1048.05,
+      "rs_rating": 94.8
     },
     {
       "ticker": "PLTR",
@@ -106,9 +106,9 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 498332303360,
-      "price": 206.82,
-      "rs_rating": 91.4
+      "market_cap": 502452518912,
+      "price": 208.53,
+      "rs_rating": 90.0
     },
     {
       "ticker": "PANW",
@@ -124,9 +124,27 @@
       },
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "market_cap": 410590281728,
-      "price": 500.11,
+      "market_cap": 416829898752,
+      "price": 507.71,
       "rs_rating": 99.0
+    },
+    {
+      "ticker": "SBUX",
+      "canslim_score": 58,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 10,
+        "S": 4,
+        "L": 7,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Consumer Cyclical",
+      "industry": "Restaurants",
+      "market_cap": 122925580288,
+      "price": 107.82,
+      "rs_rating": 80.3
     },
     {
       "ticker": "MU",
@@ -142,45 +160,27 @@
       },
       "sector": "Technology",
       "industry": "Semiconductors",
-      "market_cap": 843762696192,
-      "price": 746.26,
-      "rs_rating": 93.5
+      "market_cap": 805422104576,
+      "price": 712.35,
+      "rs_rating": 92.1
     },
     {
-      "ticker": "AMGN",
+      "ticker": "IDXX",
       "canslim_score": 55,
       "scores": {
         "C": 7,
         "A": 7,
         "N": 10,
-        "S": 7,
-        "L": 7,
+        "S": 4,
+        "L": 10,
         "I": 10,
         "M": 7
       },
       "sector": "Healthcare",
-      "industry": "Drug Manufacturers - General",
-      "market_cap": 256840990720,
-      "price": 474.83,
-      "rs_rating": 88.6
-    },
-    {
-      "ticker": "ABNB",
-      "canslim_score": 55,
-      "scores": {
-        "C": 10,
-        "A": 10,
-        "N": 7,
-        "S": 4,
-        "L": 7,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Consumer Cyclical",
-      "industry": "Travel Services",
-      "market_cap": 108869648384,
-      "price": 182.44,
-      "rs_rating": 87.2
+      "industry": "Diagnostics & Research",
+      "market_cap": 57454882816,
+      "price": 729.25,
+      "rs_rating": 90.7
     }
   ]
 }

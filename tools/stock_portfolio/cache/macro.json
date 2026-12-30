@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-28",
-  "phase": "RISK_ON",
-  "m_score": 10,
+  "date": "2026-12-29",
+  "phase": "RISK_OFF",
+  "m_score": 2,
   "signals": {
-    "market_trend": "BULL",
-    "market_ret3m": -0.0328,
-    "vix_level": 15.43,
+    "market_trend": "BEAR",
+    "market_ret3m": -0.0337,
+    "vix_level": 15.55,
     "volatility": "NORMAL",
-    "yield10y": 5.04,
+    "yield10y": 5.06,
     "rate_env": "HIGH",
-    "yield30y": 5.44,
+    "yield30y": 5.46,
     "yield2y": 4.85,
-    "fear_greed_score": 52.3,
+    "fear_greed_score": 49.2,
     "fear_greed_rating": "neutral",
     "dollar_trend": "FLAT"
   },
   "recommended_sectors": [
-    "Technology",
-    "Consumer Discretionary",
-    "Industrials",
-    "Financials"
+    "Utilities",
+    "Consumer Staples",
+    "Healthcare",
+    "Energy"
   ]
 }

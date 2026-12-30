@@ -1,120 +1,120 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "horizons": {
     "1w": [
       {
-        "theme": "연말 AI·빅테크 주도주 모멘텀",
+        "theme": "지수 데스크로스 및 규제 압박 속 빅테크 단기 약세",
         "sectors": [
-          "Technology",
-          "Semiconductors"
-        ],
-        "tickers": [
-          "NVDA",
-          "TSM"
-        ],
-        "rationale": "연말 거래 마감을 앞두고 증시 하락 압력 속에서도 AI 및 빅테크 관련 종목에 자금 쏠림과 주도권 지속.",
-        "risk": "미국 정부의 대중국 반도체 수출 규제 법제화 우려 가속화.",
-        "conviction": "high"
-      },
-      {
-        "theme": "EU 규제에 따른 디바이스 단기 투심 악화",
-        "sectors": [
-          "Consumer Discretionary",
           "Technology"
         ],
         "tickers": [
-          "META"
+          "MSFT",
+          "GOOGL"
         ],
-        "rationale": "네덜란드 당국의 메타 스마트글래스 판매 금지 처분으로 웨어러블 하드웨어 및 빅테크 종목의 단기 심리 악화.",
-        "risk": "유럽 타 국가로의 판매 금지 조치 확산 속도.",
+        "rationale": "미국 증시의 데스크로스 발생과 미 의회의 AI CEO 대상 규제 압박, 유럽 내 AI 코드 해킹 악재가 겹치며 단기 투심이 위축됨.",
+        "risk": "기술적 과매도에 따른 단기 반등 가능성",
         "conviction": "medium"
-      }
-    ],
-    "1m": [
-      {
-        "theme": "아시아 헬스케어 시장 GLP-1 침투 가속화",
-        "sectors": [
-          "Healthcare"
-        ],
-        "tickers": [
-          "NVO",
-          "LLY"
-        ],
-        "rationale": "중국 등 아시아 주요 시장 내 GLP-1 비만치료제 점유율 경쟁 가열 및 바이오 섹터로의 선별적 자금 유입.",
-        "risk": "중국 내 약가 인하 압박 및 규제 승인 절차 지연.",
-        "conviction": "high"
       },
       {
-        "theme": "아시아 대형 금융사의 해외 자산 M&A 모멘텀",
+        "theme": "미 국채 금리 상승에 따른 금융주 NIM 개선 모멘텀",
         "sectors": [
           "Financials"
         ],
         "tickers": [
-          "SMFG"
+          "JPM",
+          "BAC"
         ],
-        "rationale": "일본 SMFG의 인도 예스뱅크 인수 등 아시아 은행들의 적극적인 해외 시장 확장 전략이 수혜로 작용.",
-        "risk": "신흥국 금융 시장 변동성 확대 및 규제 당국의 M&A 승인 지연.",
+        "rationale": "미국 국채 금리 상승 및 은행권 예대금리차 확대로 단기 순이자마진(NIM) 개선 기대감이 반영됨.",
+        "risk": "고금리 장기화에 따른 여신 부실화 우려",
+        "conviction": "high"
+      }
+    ],
+    "1m": [
+      {
+        "theme": "관세 인상 우려 및 내수 둔화에 따른 자동차 섹터 조정",
+        "sectors": [
+          "Consumer Discretionary"
+        ],
+        "tickers": [
+          "TSLA",
+          "F",
+          "GM"
+        ],
+        "rationale": "미국의 캐나다산 자동차 50% 관세 인상 가능성 시사와 한국 등 아시아 내수 소비 위축이 자동차 업계 실적 압박으로 작용함.",
+        "risk": "관세 협상 타결 또는 완화 정책 발표",
+        "conviction": "high"
+      },
+      {
+        "theme": "탄소세 인상 및 유로존 연료 가격 급등 수혜",
+        "sectors": [
+          "Energy"
+        ],
+        "tickers": [
+          "XOM",
+          "SHEL"
+        ],
+        "rationale": "포르투갈의 탄소세 인상과 중동 지정학 리스크로 유럽 내 연료 가격이 급등하며 단기 수익성 개선 기대.",
+        "risk": "지정학 리스크 완화에 따른 유가 하락 전환",
         "conviction": "medium"
       }
     ],
     "3m": [
       {
-        "theme": "EU 디지털 규제 리스크의 빅테크 실적 파급",
+        "theme": "TSMC CapEx 기반 반도체 분기 실적 모멘텀 유지",
         "sectors": [
-          "Technology",
-          "Consumer Discretionary"
+          "Semiconductors"
         ],
         "tickers": [
-          "META"
+          "TSM",
+          "NVDA"
         ],
-        "rationale": "EU의 엄격한 개인정보 보호 규정(GDPR 등)이 빅테크 기업의 신규 AI 디바이스 출시 지연 및 분기 실적에 불확실성 부여.",
-        "risk": "빅테크 기업들의 빠르게 진행되는 규제 대응책 마련 및 소송 결과.",
-        "conviction": "medium"
+        "rationale": "TSMC의 견조한 2027년 설비투자(CapEx) 계획 발표가 글로벌 AI 및 반도체 수요 지속성을 입증하며 중기 실적을 지지함.",
+        "risk": "대만 양안 리스크 고조 및 대중국 기술 수출 규제",
+        "conviction": "high"
       },
       {
-        "theme": "아시아 중앙은행 금리 압박과 금융사 이익 차별화",
+        "theme": "중국 저가 수출 증가에 따른 소재 기업 마진 압박",
         "sectors": [
-          "Financials"
+          "Materials"
         ],
         "tickers": [
-          "SMFG"
+          "NUE",
+          "X"
         ],
-        "rationale": "한국 등 아시아 지역 내 지속되는 물가·금리 상승 압력이 대형 금융사들의 이자이익 개선 기대감 지원.",
-        "risk": "고금리 장기화에 따른 경기 둔화 및 대손충당금 부담 증가.",
+        "rationale": "중국의 산업 과잉 생산 둔화 과정에서 저가 소재 수입이 급증해 아시아 및 글로벌 철강/소재 기업의 중기 수익성 악화 우려.",
+        "risk": "중국 국유기업 중심의 과잉 생산 강제 감산 성공",
         "conviction": "medium"
       }
     ],
     "6m": [
       {
-        "theme": "AI 반도체 공급망 독점력과 견조한 수급 선순환",
+        "theme": "대중 의존도 축소 및 인도 등 신흥국 중심 공급망 재편",
         "sectors": [
-          "Semiconductors"
+          "Semiconductors",
+          "Financials"
         ],
         "tickers": [
           "TSM",
-          "NVDA",
-          "AMD",
-          "MU"
+          "JPM"
         ],
-        "rationale": "대만 TSMC의 파운드리 공급 독점력과 엔비디아·AMD 중심의 AI 수요가 미국 대중국 규제 법제화 악재를 상쇄하며 구조적 성장 견인.",
-        "risk": "미·중 지정학적 갈등 격화 및 반도체 수출 통제 조치 전면 강화.",
-        "conviction": "high"
+        "rationale": "일본 및 글로벌 기업들이 중국 리스크 회피를 위해 인도 등 신흥국으로 투자 및 공급망을 재편하는 구조적 흐름 가속화.",
+        "risk": "신흥국 인프라 부족에 따른 투자 집행 지연",
+        "conviction": "medium"
       }
     ],
     "1y": [
       {
-        "theme": "미·아시아 중심 AI 생태계와 유럽 규제 장벽 간 디커플링",
+        "theme": "AI 인프라 해킹 위협 고조에 따른 사이버 보안 투자 필수화",
         "sectors": [
           "Technology",
-          "Semiconductors"
+          "Communication Services"
         ],
         "tickers": [
-          "NVDA",
-          "TSM",
-          "META"
+          "MSFT",
+          "VOD"
         ],
-        "rationale": "미국과 아시아 중심의 강한 AI 파운드리·하드웨어 주도권과 유럽의 고강도 디지털 프라이버시 규제 간 거시적 시장 분열 심화.",
-        "risk": "글로벌 기술 규제 표준의 단권화 및 통상 마찰 가능성.",
+        "rationale": "유럽 통신망 및 빅테크 AI 코드 해킹 사례 등 크리티컬 인프라 보안 위협이 현실화되면서 관련 보안 규제 강화 및 장기 투자 패러다임 전환 유발.",
+        "risk": "빅테크 규제 강화로 인한 전반적 IT 예산 감축",
         "conviction": "high"
       }
     ]

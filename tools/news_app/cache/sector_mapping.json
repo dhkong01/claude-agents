@@ -1,16 +1,42 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "sectors": [
     {
       "name": "Semiconductors",
       "direction": "positive",
-      "score": 8.0,
-      "rationale": "대만 TSMC의 독보적인 실적과 엔비디아·AMD 향 반도체 공급 독점력이 지속 부각되는 가운데, 미국 시장에서도 AI 및 반도체 섹터가 핵심 화두로서 주도권을 유지하고 있습니다. 대중국 수출 규제 법제화 우려가 있으나 글로벌 AI 수요 모멘텀이 이를 상쇄하고 있습니다.",
+      "score": 7.0,
+      "rationale": "대만 TSMC의 견조한 2027년 설비투자(CapEx) 계획 발표가 글로벌 반도체 수요 기대감을 지지하며 긍정적 요인으로 작용함.",
       "related_tickers": [
         "TSM",
-        "NVDA",
-        "MU",
-        "AMD"
+        "NVDA"
+      ],
+      "source_regions": [
+        "ASIA"
+      ]
+    },
+    {
+      "name": "Technology",
+      "direction": "negative",
+      "score": -6.5,
+      "rationale": "미국 의회의 AI CEO 대상 규제 압박 본격화와 유럽 내 구글 AI 코드 해킹 등 사이버 보안 우려가 빅테크 투자 심리를 위축시킴.",
+      "related_tickers": [
+        "MSFT",
+        "GOOGL"
+      ],
+      "source_regions": [
+        "US",
+        "EUROPE"
+      ]
+    },
+    {
+      "name": "Consumer Discretionary",
+      "direction": "negative",
+      "score": -7.0,
+      "rationale": "미국의 캐나다산 자동차 및 부품 관세 50% 인상 가능성 시사와 한국 내수 소매판매 2달 연속 위축 등 자동차 및 소비재 전반에 악재 작용.",
+      "related_tickers": [
+        "TSLA",
+        "F",
+        "GM"
       ],
       "source_regions": [
         "US",
@@ -21,44 +47,54 @@
       "name": "Financials",
       "direction": "positive",
       "score": 5.5,
-      "rationale": "일본 SMFG의 인도 예스뱅크 인수 등 아시아 대형 은행들의 적극적인 해외 자산 확장 전략이 두드러지며, 한국의 추가 금리 인상 가능성 제기 등이 수익성 개선 기대감으로 작용하고 있습니다.",
+      "rationale": "미국 국채 금리 상승과 한국 5대 은행의 단기금리 상승에 따른 예대금리차 확대로 금융권 순이자마진(NIM) 개선 기대감 형성.",
       "related_tickers": [
-        "SMFG"
+        "JPM",
+        "BAC"
       ],
       "source_regions": [
+        "US",
         "ASIA"
       ]
     },
     {
-      "name": "Healthcare",
+      "name": "Energy",
       "direction": "positive",
       "score": 6.0,
-      "rationale": "중국 시장 내 글로벌 제약사들의 GLP-1 비만치료제 시장 점유율 경쟁 가열 등 헬스케어 및 바이오 부문으로의 선별적 자본 유입이 지속되고 있습니다.",
+      "rationale": "포르투갈의 탄소세 인상 및 중동 갈등 여파로 인한 유로존 연료 가격 급등이 에너지 기업의 단기 판매가 및 수익성에 긍정적 영향 주도.",
       "related_tickers": [
-        "NVO",
-        "LLY"
+        "XOM",
+        "SHEL"
+      ],
+      "source_regions": [
+        "EUROPE"
+      ]
+    },
+    {
+      "name": "Materials",
+      "direction": "negative",
+      "score": -5.5,
+      "rationale": "중국산 저가 수입품 급증으로 인해 일본 철강 및 제지 업계를 비롯한 아시아 소재 기업들의 실적 악화 우려 심화.",
+      "related_tickers": [
+        "NUE",
+        "X"
       ],
       "source_regions": [
         "ASIA"
       ]
     },
     {
-      "name": "Consumer Discretionary",
+      "name": "Communication Services",
       "direction": "negative",
-      "score": -5.5,
-      "rationale": "네덜란드 당국의 메타 스마트글래스 판매 금지 처분으로 EU 내 프라이버시 규제 리스크가 가시화되면서 소비자 하드웨어 및 웨어러블 디바이스 시장 전반에 악영향을 미치고 있습니다.",
+      "score": -4.5,
+      "rationale": "유럽 보다폰 쓰리(VodafoneThree) 사이버 공격 및 크리티컬 인프라 보안 우려 고조로 통신 섹터에 부담 작용.",
       "related_tickers": [
-        "META"
+        "VOD"
       ],
       "source_regions": [
-        "EU"
+        "EUROPE"
       ]
     }
   ],
-  "conflicting_signals": [
-    {
-      "sector": "Technology",
-      "note": "미국은 빅테크 및 AI 기술주가 연말 시장 주도권을 유지하며 긍정적 흐름을 보이는 반면, 유럽은 EU의 엄격한 개인정보 보호 규정 적용으로 메타 스마트글래스 판매가 금지되는 등 기술 섹터 전반에 제동이 걸려 지역 간 신호가 상충합니다."
-    }
-  ]
+  "conflicting_signals": []
 }

@@ -1,7 +1,37 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "region": "US",
   "headlines": [
+    {
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "Kering CEO s remarks about crazy consumers show the luxury industry is losing its way",
+      "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn t care so much about its wealthiest customers.",
+      "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHR5dm5FU2gyNGYzYmotVEpFVHpmZnYwUjliQXhBTHJwQ2JkVDFSZkd4VnNBckQ4M04tcmlsRXpGZ09pZ01EU0NOb194S1NtaW5HSGpkNDNmbmpjSnduSXNtcDFaUHBmRTBLUk1NVjFZX1hialZHbXdpM0k2MFZmblRzQ2tOZjg2ZEhKbmpZX0xkYjA3NXpncVJFZ19VVmhtZWJXdDFoZnJ3RXlPTExYUF9CU2U?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0dzRmVzZmFtWDlDRm1EbWhZSW1HRTQ5SV83WW5QZ1E2ZEE0WkE0bFpobFhFZHdVcUtXMWN2bWQ5d1VwcG81dk51S3ZxazhzczRRN0ZWdV92U1VTUE5ZSV9Bb3BNOEd4WTNBRHUyenlBNzNWVlJ0S0VlQTFWTnhQOWRRTHJHeXM0bDR5bmNObGw?oc=5",
+      "source": "Barron's"
+    },
     {
       "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
       "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
@@ -9,27 +39,27 @@
       "source": "CNBC"
     },
     {
-      "title": "Dow and S&P 500 see their first death crosses since April 2025",
-      "summary": "The death cross is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the tip of the iceberg",
+      "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+      "title": "Trump Issues Surprise Vetoes in New Challenge to Congress",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlo0U1FSUVBSZlpaYk43dDBkYjFwdmJXNmxDSnRTNXlzeGppQ01aT2RCcUVLaER6Tm9kMDdwUjBmTTRlSEQzVE96dS11cl9taGVydFowcGxQSHI3WS1RcUJiOXd0WE91LW9RQ1l3TjNYdUVtQ2dLNFJaYWNXdURrNTlzU1QzcXNBWnZmR0U4U3lRTkpHVEtTTERYcTJHNHFlc2JXeg?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Rubio Spoke to Castro Family Member After Strikes on Cuba",
+      "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzBLTkthcXBpX3V5MGRzQkRMcUhkVi1jUERHS0cyZ2Zra2I2dFBlc3ZqR2NpcU44c2dsM2RzYWRqekhhQmp3aEhCZzFPckdnSUpqb2ZqSkplSUpGR0p4cTZKcG1ha1lZSlhpUDdvOURHdkVTRHRmbWlzRVkwZGZEaTVMNVc4S2VCNWZySHdtbVFZOGJUc0dqWVBvNlhBdlNTNHlJajZmNmZYYURD?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "IonQ Delivers a Big Moment for Quantum Stocks",
+      "title": "Bonds Are About to Do Something They Haven’t Done Since 2001. Here’s What That Says About 2027.",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbGRWWTE4R0RSRGFEbjlMbEJFNGhxX015VmlmV2h0TUY5NS1oaUY4UFdzZUptZ0tPNGhtZGtKc1NjM0FuZF9EcFZMZ3RLNFIxSFo0T2QyV1FnZUh6b2w4MXFqbXhyMmhzVEc0aTVKODZOd1NOdUt5aXVraFFMSTZzblZSUlRKOXZFTkVQSXdYVkh5UDVtSDdTY0RKYkJBQ05icmVoNTlMV18yT2JJblNzYXdZQkh3S2ZUZDFMTloycTVtWFYwSDZiUlFsUjFFdw?oc=5",
       "source": "Barron's"
     },
     {
@@ -39,27 +69,27 @@
       "source": "CNBC"
     },
     {
-      "title": "My brother kindly took in our father but now he s evicting my sisters from our family home. What can I do?",
-      "summary": "He has given them until March 2027 to move out.",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "title": "Stocks got cheaper in 2026 without falling. But don t get too excited yet.",
+      "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+      "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "Democrats Turn Up Heat on AI’s Top Executives",
+      "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc0w0UmxZd2d4OThreUswNDY3Z1V1TTYxR2xrR01xOUhneDlFVVlhSkJVMXk5LWloay1lU1lORVBfNV9FdTl4QUVBaGVBV1diQTZ2UzdaaElqblRGTXNFU2FYNFBOdW9XT0RTYXFudS1yaE1PZ2JfWDFMWEpTNkVKWTIyT0RVdWNM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmgtRFhEVmcyYXZpa3oxMWdQMUY2eGpmdWlpUXhTZDB2YW1WMTBaWEhPYzlSZTc0dVQxeE90ci1YaGJMSmsycXVIUmY4MWZOd0lfeHVueFd3ekR6UGJpVThoV1FrUGNFZTkyVlEzQ1cwdGwteWdHUmJZSjJtVHhZSnRzRm5iOHhJSGRWank2V09va0xZQ21wY2VJZWx6N1lUWFFTaUtB?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
+      "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmlxSlB2TVRMSTdvWTZMTUhubS1JclVHSWFjYmFZZHZPaHg0R0VnSjFxR2gzcU9IcnNyUmRLeG9wVXA5MkE1dkc5X0hubHBVa1NrbHlJWWpPUm1rTXlOR3AxWW9EWThZd3A2bXRvaUlUUXY5NDFiMGxJaUQyRE04aGhpZE9rcjhTdTNqeXJzSVdtZlhfU3lQOS1PQUxiTm9JN28xVFZ2MldWMGQyOVItQ2NVTE0?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Inside the Ponzi Scheme That Ensnared NFL Players",
+      "title": "IonQ Delivers a Big Moment for Quantum Stocks",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ad0p0dWo3R0ZzUndtOUx6MXIyWXFJdWNYMmxRSWxXYnJhVlExV0tOZ0pEMS1La1BRRDZVVk5FMk5CRkNnZVlSTW5DY3AyODRNSk84c0pfSDhlUUMtWk4ydVJWRTVtR21zeHpYOVNtN296YTR3Z1U0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
       "source": "Barron's"
     },
     {
@@ -69,70 +99,39 @@
       "source": "CNBC"
     },
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "summary": "It s far easier to live off a pile of money than to wonder if you will even earn that pile.",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "title": "I have no financial safety net : I m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+      "summary": "Sometimes I wonder whether wealthier Americans should trade places with people like me.",
+      "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
+      "title": "Oura Removes Pricing, Size from IPO Filing",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamdfNlAwZXFhXzEyRHdHMm5iakg4TEMxWTB3M2JEbHFXN0xLczV6bnQ4dzhTeEpHX21hR3NOeVhoSU82RzNyODhOYlR6ZURlN0lRXy0xVldyZW41Q3JsOVI3eHF5UnZKS0h2c3R6SW9sdDRjakxYNDdzV3NSS251dDczVVI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONmdfZDVmZVZnZll5ZGJDZnhhMWJGLWRVLW1HT082TWdnYnFpZHhTcEtza1RwR1NEcTE5STVwTmJIeDloUFZKRmFvcUJOTUI3clNBV3Y3VTA4NnljeFZvSlJJVDFWckZtenZCbzNkY2pEZVdkOW52Qldwazg4dmQ4d005MEoxdw?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus",
+      "title": "What’s Behind the US Attack on Cuba",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMENIbXRqMlpVMTZOSTFHbnMwX2JzNk9VY3IyRmRtRzNBYjRJdEhwTXRTTDFpcUtWZHdtRUZMNE01Z2V5T1RscFd2ei1HdEVKOVJFX0t5aklURUVXM3pPcG5FV1FpSWNlV1NqeGxCbXBSSURXWTE0UmlzeDJ0QnlOV2tETGFYdDR0Z1A3S1g4ci1JNl9oOUppVDJqZmxuQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1oxVWdZLU1Yejc5MDBQTTU0amh4ZkJCZldWMTl1cllGLXUwQWgzaEphUDV0bkN6Yl9PZURmTkJhcFBQS3hOcDhJbjVMTGFDSFhvTkFFM1p1bjZSSEpELWk0MFd5MHBmajVwRmRJTVlEcFNyRUhMb2xFWl9OTmNSTzVlcmdIUmJtVmx1cHo2eDJMVkVKSzVRSm9maDdHOWgx?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Best Value Stocks for 2027: Microsoft, Salesforce, and Capital One Make Boyar’s Forgotten Forty",
+      "title": "Inside the Ponzi Scheme That Ensnared NFL Players",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVtN2FZeFBzNU9sQndoankyQ0RXTktPczk3NzNGVmZ1Q0ZpTHRRLWJPREx0dzdZQzNDZGcwRXQ1V3B5dTVvdm9YMVRQcHlUUEtqdVh3Y2xkRE5zTjVRUnhmYU9HLWFOQ19IbEZWN0FNVm8tNVBWYU9Kd2lOVE4wYllUOTdHcHVoc0c4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ad0p0dWo3R0ZzUndtOUx6MXIyWXFJdWNYMmxRSWxXYnJhVlExV0tOZ0pEMS1La1BRRDZVVk5FMk5CRkNnZVlSTW5DY3AyODRNSk84c0pfSDhlUUMtWk4ydVJWRTVtR21zeHpYOVNtN296YTR3Z1U0?oc=5",
       "source": "Barron's"
-    },
-    {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "summary": "Both of my brothers have struggled with mental illness throughout their lives.",
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Moderna Wins Appeal in Arbutus, Genevant Patent Case",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHZibGw4TTF3WUlZdzdDREtQUkw3aVhpVFFVeHQ2ZlEwMVdKd2ZXOUZRb1NZN3poazE0bG1sUFMxYXpWZlNzUlE2TUpsa3pKSC1xSVEzRlBDeTY2YkVxczVsNWg2R3BfM0s2ZjdaZC11ZlZHXzA2YmpGYjdXd2Nxa2tCa1M5bUtySml0SmxRWmZoZUk?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "A Cure for Artificial Intelligence Overload: Try These Mid-Cap Stocks and ETFs",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxZldPNl80cmloVE4xUVhoQUIxbjMxOVhyLWpCVURSOHJuTnhtNmVUTE9aOVMwbmVNRHdLeGVuRXpFUV9UWFlkc0ZIeFJmMlhBYkRVZnBFakhGX3pJTzJkM1VmRXprUjZ1N3JBZTlGaw?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "AI s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "summary": "Some experts see the coming hearings as just political theater, while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
-      "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-      "source": "MarketWatch"
     }
   ],
-  "trend_headline": "국채 금리 상승과 다우·S&P 데스크로스 충격",
-  "summary": "미국 국채 금리 상승과 연동된 저거래량 장세 속에서 다우존스와 S&P 500 지수가 2025년 4월 이후 처음으로 '데스크로스'를 기록하며 하락세를 보였습니다. 빅테크를 향한 의회 규제 압박과 캐나다산 자동차 관세 인상 우려 등 지정학적·정책적 리스크도 증시에 부담으로 작용했습니다.",
+  "trend_headline": "연준 매파적 기조와 인플레이션 정체 우려",
+  "summary": "연방공개시장위원회(FOMC) 의사록에서 인플레이션 진전 정체와 2027년 더 큰 폭의 금리 인상 가능성이 시사되면서 증시가 하락 압력을 받았다. 특히 10년물 국채 금리가 2001년 이후 처음으로 5%를 상회할 것으로 예상되며 연말 랠리 기대감이 약화됐다.",
   "key_points": [
-    "다우존스와 S&P 500 지수, 2025년 4월 이후 첫 데스크로스 진입",
-    "트럼프 대통령, 캐나다산 자동차 및 부품 관세 50% 인상 가능성 시사",
-    "민주당 주도 의회의 AI 최고경영자(CEO) 대상 규제 압박 본격화"
+    "연준 의사록에서 인플레이션 정체 우려와 2027년 더 공격적인 금리 인상 시그널 포착",
+    "10년물 국채 금리가 2001년 이후 처음으로 5%를 상회하며 채권 시장 긴축 장기화",
+    "연준의 매파적 스탠스 여파로 연말 랠리 기조가 꺾이며 미국 증시 하방 압력 확대"
   ],
   "sector_hints": [
-    "Technology",
     "Financials",
-    "Consumer Discretionary"
+    "Technology"
   ]
 }

@@ -1,47 +1,71 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sectors": [
     {
       "name": "Semiconductors",
       "direction": "positive",
       "score": 8.0,
-      "rationale": "TSMC의 2027년 설비투자(Capex) 800억 달러 확대 검토 및 칩 가격 인상 가능성, 후지쯔의 대규모 AI·양자컴퓨팅 투자 등 아시아 지역 중심의 강력한 반도체 인프라 투자 수요가 모멘텀을 이끌고 있습니다.",
+      "rationale": "대만 TSMC의 2027년 800억 달러 설비투자 전망과 한국의 사상 최대 반도체 수출 호조 등 아시아 중심의 공급망 및 펀더멘털 모멘텀이 매우 강력함.",
       "related_tickers": [
         "TSM",
-        "NVDA"
+        "NVDA",
+        "005930.KS"
       ],
       "source_regions": [
-        "ASIA"
-      ]
-    },
-    {
-      "name": "Technology",
-      "direction": "negative",
-      "score": -6.5,
-      "rationale": "미국 10년물 국채 금리의 5% 상회 및 연준의 장기 긴축 우려로 기술주 밸류에이션 압박이 심화된 가운데, 구글의 제미나이(Gemini) AI 소스코드 유출 악재까지 겹치며 투심이 악화되었습니다.",
-      "related_tickers": [
-        "GOOGL",
-        "MSFT"
-      ],
-      "source_regions": [
-        "US",
-        "EUROPE"
+        "ASIA",
+        "US"
       ]
     },
     {
       "name": "Consumer Discretionary",
       "direction": "negative",
-      "score": -7.0,
-      "rationale": "유럽 명품 브랜드 케어링 CEO의 악재성 발언으로 인한 주가 급락 및 스텔란티스의 지분 매각, 한국의 내수 소매판매가 6년 4개월 만에 최저를 기록하는 등 글로벌 고물가·고금리로 인한 소비 침체 우려가 확대되고 있습니다.",
+      "score": -7.5,
+      "rationale": "트럼프의 캐나다산 자동차 35~50% 관세 부과 예고로 완성차 공급망에 비상이 걸렸으며, 유럽 케어링의 주가 급락 및 스텔란티스의 북미 배터리 지분 매각 등 자동차·사치재 전반에 악재가 누적됨.",
       "related_tickers": [
-        "KER",
-        "STLA"
+        "GM",
+        "F",
+        "STLA",
+        "KER.PA"
       ],
       "source_regions": [
-        "EUROPE",
+        "US",
+        "EU"
+      ]
+    },
+    {
+      "name": "Real Estate",
+      "direction": "negative",
+      "score": -6.5,
+      "rationale": "미국 10년물 국채 금리가 5%를 상회하며 차입 비용 부담이 극대화된 데다, 한국 수도권 대출 규제 강화 등 글로벌 차원의 부동산 유동성 긴축 기조가 지속됨.",
+      "related_tickers": [
+        "VNQ",
+        "AMT"
+      ],
+      "source_regions": [
+        "US",
         "ASIA"
+      ]
+    },
+    {
+      "name": "Materials",
+      "direction": "negative",
+      "score": -4.0,
+      "rationale": "2027년 철강 규제를 둘러싼 미국과 유럽연합 간의 무역 분쟁이 재점화되며 글로벌 원자재 및 철강 산업의 불확실성이 증대됨.",
+      "related_tickers": [
+        "MT",
+        "X",
+        "NUE"
+      ],
+      "source_regions": [
+        "EU",
+        "US"
       ]
     }
   ],
-  "conflicting_signals": []
+  "conflicting_signals": [
+    {
+      "sector": "Technology",
+      "note": "미국 빅테크의 2027년 반등 모멘텀 탐색에도 불구하고, 미 10년물 국채 금리 5% 상회와 유럽의 디지털 규제 갈등, 미국의 대중국 반도체·기술 규제가 동시에 가해지며 밸류에이션 부담과 규제 불확실성이 상존함."
+    }
+  ]
 }

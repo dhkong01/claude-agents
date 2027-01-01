@@ -1,7 +1,37 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "region": "US",
   "headlines": [
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "source": "CNBC"
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "summary": "It s far easier to live off a pile of money than to wonder if you will even earn that pile.",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmo4aEw1Xy1hMERrOXRmTVhHeENKN0FORjlIdy1CclNwRzJFSENqdkk2dkRfWjFSOU90dE5RMHpJOVkxQkUyWlpUZjM4ZHBNbm0xVGFQZ2o4d2ZvQkZUQVctbXA5QUpFaW5OOTJNM2RJTmRSZk5yY1MteXAydXlTUkJoRDI3LXNXQzlvXzA1dGxFWTBqNVg0UkZfU2tKOFZvQWRzUk9MY05mQmZxTGJyV3ZiOA?oc=5",
+      "source": "WSJ"
+    },
+    {
+      "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUpPeXRfUE9oRm53emVuUmlMblFuTFp3OFZCbGNndjNxLTEwbkNBSGZaSklSa0JRODlKVm15cGxqcUNjQnd3NHNHQWczLVhXeXNjMktsY0liSmhMa0ItREtQTnR0d3lvdkFCNlVzUXRhT1BXc0VaczZrM05TQXBHQkpmUkpDeVlzSU1FY1dIbkFsZmlFdnZyWDYwQTZDaW5oUk5JMU5qa004b2JBUFpVeWpmTmk?oc=5",
+      "source": "Bloomberg"
+    },
+    {
+      "title": "The Gap Between Rich and Poor Is Narrowing. What It Means for the Market.",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rZHZ3aUZKRUtHT3kyVDNxd3ZvZF9OS0VvSlRVME5NbVN2T2VpaDE0OXE3U3BmOHItcXNJSzh0aXJiTHNOYlJ0R1BBSld3OEFXNlFNOEpqS3NjMHM4QmpBWjJ1dHB6WDFOMzR2WW5vOFVqNzNIbmJnTGFsa3lIUQ?oc=5",
+      "source": "Barron's"
+    },
     {
       "title": "Restaurant bankruptcies hit record high in 2026",
       "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
@@ -9,27 +39,27 @@
       "source": "CNBC"
     },
     {
-      "title": "Kering CEO s remarks about crazy consumers show the luxury industry is losing its way",
-      "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn t care so much about its wealthiest customers.",
-      "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+      "title": "The year s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+      "title": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaklaZHJqNkwzRlV0NE1zak44Tkl5YW1oWWJaSFJlckpnSERQYzNEXzg5YU91em56Q1BxU1UzalFCTFJ4dkZ0YnFvYjNaaGRqRjFtaVVCTHl2ZnprZlp1THJTWGM1RmFYVF9rX00yQlF5dk1TRlFvcGEwZ05QMGp3S0ZXOTJUWklkVkp4cnpMZER5QjZIREREUUtzbnRoSDQ?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+      "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHR5dm5FU2gyNGYzYmotVEpFVHpmZnYwUjliQXhBTHJwQ2JkVDFSZkd4VnNBckQ4M04tcmlsRXpGZ09pZ01EU0NOb194S1NtaW5HSGpkNDNmbmpjSnduSXNtcDFaUHBmRTBLUk1NVjFZX1hialZHbXdpM0k2MFZmblRzQ2tOZjg2ZEhKbmpZX0xkYjA3NXpncVJFZ19VVmhtZWJXdDFoZnJ3RXlPTExYUF9CU2U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
+      "title": "Bonds Are in a Sweet Spot: Barron’s Top Income Plays for 2027",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0dzRmVzZmFtWDlDRm1EbWhZSW1HRTQ5SV83WW5QZ1E2ZEE0WkE0bFpobFhFZHdVcUtXMWN2bWQ5d1VwcG81dk51S3ZxazhzczRRN0ZWdV92U1VTUE5ZSV9Bb3BNOEd4WTNBRHUyenlBNzNWVlJ0S0VlQTFWTnhQOWRRTHJHeXM0bDR5bmNObGw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGVkdkk5TWhQN3czMkI1UGdOdUp5LTFza01OTlRUb2FSTC1QamE5RUVMcno3S0xsaVNBZHVRVkZ2dHluTlM1X0NCMG9OOUZEcjc4NFV3b1NMNlZtdnlMNE1zRl8xa1loUkNmWmpqN1A3VWVUYnd5Vnl5c0JrcFJsZkdPQ010S2E2c1hSMk1UUUdMT3hERGZ4UA?oc=5",
       "source": "Barron's"
     },
     {
@@ -39,27 +69,27 @@
       "source": "CNBC"
     },
     {
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the tip of the iceberg",
-      "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "summary": "He charges between 0.75% and 1% of the value of a client s portfolio, depending on its size.",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+      "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlo0U1FSUVBSZlpaYk43dDBkYjFwdmJXNmxDSnRTNXlzeGppQ01aT2RCcUVLaER6Tm9kMDdwUjBmTTRlSEQzVE96dS11cl9taGVydFowcGxQSHI3WS1RcUJiOXd0WE91LW9RQ1l3TjNYdUVtQ2dLNFJaYWNXdURrNTlzU1QzcXNBWnZmR0U4U3lRTkpHVEtTTERYcTJHNHFlc2JXeg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkRkYzZXbXNMSV81aWdoa0FNMEhIZ0I2ckoxWGdkN3J2b2lnTEE2dWs5MkJSX3dqaGUxNTl5WDhKN3VfN1MzNjYycVpLTEFsTGg4UTNPNVJpMzV2WFczQVVnWExjZGlqaVJZSDRUcUpEU3BxWXcyb2VLXzRVVHJaWngyOW9yRzBWbTJWR3h4Y2s4d3FKYVZKalZkNjVrcjdUQ1VOc3NQZw?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdDk4bGR1X01QaXVfc2NSbS1JVHB1TGFwSzAyZGN3c0ZjUzlwZGVZSC1ZYlJqbmd4dkVXSzctNGFXeU1ndzY0VFZ6UWFybEVSLTkwYWVxdVJmM2p5a2g1emFPdFJsLUZHcXFZcmd6ZmhraEM1Zko2ODVvd3daM08zQ3k0bGVTMEUxUXl6ckpIdk1sMjJnb0Vua2RidnBtMVZsaVZLYld3RmJSMHJCYWptZGRDOHg?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "Bonds Are About to Do Something They Haven’t Done Since 2001. Here’s What That Says About 2027.",
+      "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbGRWWTE4R0RSRGFEbjlMbEJFNGhxX015VmlmV2h0TUY5NS1oaUY4UFdzZUptZ0tPNGhtZGtKc1NjM0FuZF9EcFZMZ3RLNFIxSFo0T2QyV1FnZUh6b2w4MXFqbXhyMmhzVEc0aTVKODZOd1NOdUt5aXVraFFMSTZzblZSUlRKOXZFTkVQSXdYVkh5UDVtSDdTY0RKYkJBQ05icmVoNTlMV18yT2JJblNzYXdZQkh3S2ZUZDFMTloycTVtWFYwSDZiUlFsUjFFdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmd0TkFoX1dSSkRoLWI3NjMyb2lvQ2poVVM5YkItZzI1MEFMREZqNnRESklXbmdXTTVWTkxqUnBkUXVXeFVRZUhidVBRWGUtQVhzTXRXQ0xXVEY5eHZrUVkyVDk4ZWlDRXJRbmVGOXdldlRsYW5vTEw2U3FRUWtGczBB?oc=5",
       "source": "Barron's"
     },
     {
@@ -69,69 +99,40 @@
       "source": "CNBC"
     },
     {
-      "title": "Stocks got cheaper in 2026 without falling. But don t get too excited yet.",
-      "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
-      "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "summary": "Four of MarketWatch s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
       "source": "MarketWatch"
     },
     {
-      "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+      "title": "Xi’s New Year Speech Projects Image of a Resilient, Innovative China",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmgtRFhEVmcyYXZpa3oxMWdQMUY2eGpmdWlpUXhTZDB2YW1WMTBaWEhPYzlSZTc0dVQxeE90ci1YaGJMSmsycXVIUmY4MWZOd0lfeHVueFd3ekR6UGJpVThoV1FrUGNFZTkyVlEzQ1cwdGwteWdHUmJZSjJtVHhZSnRzRm5iOHhJSGRWank2V09va0xZQ21wY2VJZWx6N1lUWFFTaUtB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak5CYU0zTVUxVE9hR0dNOHZwLXBQNlRYMEtzY1p0OFg0ZEJEZWRCZmdhRG5seTVqNjhNbzg3Y1ozYUZmSHZJWWE5UWZBNVVkM1daRDFtRUtkd25rcE9ZQmdiNkx1eVVjZHRZWmRaMm5Uc2EyTmo4NEJUNUlfd3RlVjNBbmhmNUE2dnVPVVBQMVkycmdUVDlvcnlxTTRqYkhFdWROdUV1SGVVek0?oc=5",
       "source": "WSJ"
     },
     {
-      "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+      "title": "Why Is Trump Threatening Iran’s Pickaxe Mountain Site?",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmlxSlB2TVRMSTdvWTZMTUhubS1JclVHSWFjYmFZZHZPaHg0R0VnSjFxR2gzcU9IcnNyUmRLeG9wVXA5MkE1dkc5X0hubHBVa1NrbHlJWWpPUm1rTXlOR3AxWW9EWThZd3A2bXRvaUlUUXY5NDFiMGxJaUQyRE04aGhpZE9rcjhTdTNqeXJzSVdtZlhfU3lQOS1PQUxiTm9JN28xVFZ2MldWMGQyOVItQ2NVTE0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEU2Z19DeFY4eFcyd1Z6ck95UWU5OWZDTzhOVWRmVkJKQzlpLWIzVXFGTHpPWENQbVBMTDRiZm04ZFNfazNNOWVJT0tuNDRFRnJLd0d6TUVxXy1tZjJvTk91SHBvMW9feVFHdjVnZmJWNklCX09VQ0NfUXk5UzNZRmZENWwwLXN1T0lndXdXeFRLcWh2UTEtN2lrZUdOWmJnT2FUZ2tNamZXQWRKSzVmZkdYbFFVX2VHVlE?oc=5",
       "source": "Bloomberg"
     },
     {
-      "title": "IonQ Delivers a Big Moment for Quantum Stocks",
+      "title": "Nvidia Stock Hasn’t Been So Unloved in Years. It Can Have a Better 2027.",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SblN2TjJ6SFk4eUJYMGhNX1RDanB4UXByUjhtUF9zR2lGeGRHLUtLODRlS3M0bHFkYUhjMTdtcVJhQ0VBUThQSVE0QWd5d2VrOUkwQ1NCUndaQ2g4SEtDTkdEQ2FNZXlSOEtnZ2RSQ3lWZjZNbW9ybDZB?oc=5",
-      "source": "Barron's"
-    },
-    {
-      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-      "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
-      "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-      "source": "CNBC"
-    },
-    {
-      "title": "I have no financial safety net : I m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
-      "summary": "Sometimes I wonder whether wealthier Americans should trade places with people like me.",
-      "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Oura Removes Pricing, Size from IPO Filing",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONmdfZDVmZVZnZll5ZGJDZnhhMWJGLWRVLW1HT082TWdnYnFpZHhTcEtza1RwR1NEcTE5STVwTmJIeDloUFZKRmFvcUJOTUI3clNBV3Y3VTA4NnljeFZvSlJJVDFWckZtenZCbzNkY2pEZVdkOW52Qldwazg4dmQ4d005MEoxdw?oc=5",
-      "source": "WSJ"
-    },
-    {
-      "title": "What’s Behind the US Attack on Cuba",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1oxVWdZLU1Yejc5MDBQTTU0amh4ZkJCZldWMTl1cllGLXUwQWgzaEphUDV0bkN6Yl9PZURmTkJhcFBQS3hOcDhJbjVMTGFDSFhvTkFFM1p1bjZSSEpELWk0MFd5MHBmajVwRmRJTVlEcFNyRUhMb2xFWl9OTmNSTzVlcmdIUmJtVmx1cHo2eDJMVkVKSzVRSm9maDdHOWgx?oc=5",
-      "source": "Bloomberg"
-    },
-    {
-      "title": "Inside the Ponzi Scheme That Ensnared NFL Players",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ad0p0dWo3R0ZzUndtOUx6MXIyWXFJdWNYMmxRSWxXYnJhVlExV0tOZ0pEMS1La1BRRDZVVk5FMk5CRkNnZVlSTW5DY3AyODRNSk84c0pfSDhlUUMtWk4ydVJWRTVtR21zeHpYOVNtN296YTR3Z1U0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlh6RlZpLVk5SUg2Q1U5bjJ4WnJsS2hkRENuY0d1c0F5Wm5ycnJiTVphcl9uNVVKbzd3SWtraGdJMTRBV3hHY01fOUx2UEI3R2F4SzNZRmpUUzdvSTRHNlktVE9tbm5RYjZsbW9uLTNUV0xUN0NrLVVzV2ZjUGVGUjlB?oc=5",
       "source": "Barron's"
     }
   ],
-  "trend_headline": "연준 매파적 기조와 인플레이션 정체 우려",
-  "summary": "연방공개시장위원회(FOMC) 의사록에서 인플레이션 진전 정체와 2027년 더 큰 폭의 금리 인상 가능성이 시사되면서 증시가 하락 압력을 받았다. 특히 10년물 국채 금리가 2001년 이후 처음으로 5%를 상회할 것으로 예상되며 연말 랠리 기대감이 약화됐다.",
+  "trend_headline": "관세 위협과 5% 국채금리 압박 속 증시 변동성 확대",
+  "summary": "트럼프 당선인의 캐나다산 자동차 35~50% 관세 부과 예고와 미 10년물 국채 금리의 5% 상회 마감이 겹치며 거시경제적 긴장감이 고조되고 있습니다. 빅테크 전반이 부진한 한 해를 보낸 반면, 연준의 금리 인하 기대감과 채권 시장의 향방이 2027년 주요 변수로 떠올랐습니다.",
   "key_points": [
-    "연준 의사록에서 인플레이션 정체 우려와 2027년 더 공격적인 금리 인상 시그널 포착",
-    "10년물 국채 금리가 2001년 이후 처음으로 5%를 상회하며 채권 시장 긴축 장기화",
-    "연준의 매파적 스탠스 여파로 연말 랠리 기조가 꺾이며 미국 증시 하방 압력 확대"
+    "트럼프 대통령, 캐나다산 자동차 및 부품에 35%~50% 관세 부과 계획 발표",
+    "미국 10년물 국채 금리가 5%를 상회하며 주식 시장과 경제 전반에 경고등 점명",
+    "엔비디아 등 주요 빅테크가 부진을 딛고 2027년 반등 모멘텀 모색 중"
   ],
   "sector_hints": [
-    "Financials",
-    "Technology"
+    "Automobiles",
+    "Technology",
+    "Fixed Income"
   ]
 }

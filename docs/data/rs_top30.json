@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rs90_count": 14,
   "stocks": [
     {
@@ -23,19 +23,19 @@
       "rs_rating": 96.2
     },
     {
-      "ticker": "ANET",
+      "ticker": "REGN",
       "rs_rating": 95.5
     },
     {
-      "ticker": "REGN",
+      "ticker": "ANET",
       "rs_rating": 94.8
     },
     {
-      "ticker": "AMD",
+      "ticker": "ADP",
       "rs_rating": 94.2
     },
     {
-      "ticker": "ADP",
+      "ticker": "APP",
       "rs_rating": 93.5
     },
     {
@@ -43,35 +43,35 @@
       "rs_rating": 92.8
     },
     {
-      "ticker": "PLTR",
+      "ticker": "AMD",
       "rs_rating": 92.1
     },
     {
-      "ticker": "APP",
+      "ticker": "AMGN",
       "rs_rating": 91.4
     },
     {
-      "ticker": "IDXX",
+      "ticker": "PLTR",
       "rs_rating": 90.7
     },
     {
-      "ticker": "AMGN",
+      "ticker": "IDXX",
       "rs_rating": 90.0
     },
     {
-      "ticker": "SHOP",
+      "ticker": "TLN",
       "rs_rating": 89.3
     },
     {
-      "ticker": "TLN",
+      "ticker": "CHTR",
       "rs_rating": 88.6
     },
     {
-      "ticker": "ABNB",
+      "ticker": "SHOP",
       "rs_rating": 87.9
     },
     {
-      "ticker": "CHTR",
+      "ticker": "GILD",
       "rs_rating": 87.2
     },
     {
@@ -79,7 +79,7 @@
       "rs_rating": 86.5
     },
     {
-      "ticker": "TXN",
+      "ticker": "ABNB",
       "rs_rating": 85.8
     },
     {
@@ -87,11 +87,11 @@
       "rs_rating": 85.2
     },
     {
-      "ticker": "MU",
+      "ticker": "TXN",
       "rs_rating": 84.5
     },
     {
-      "ticker": "GILD",
+      "ticker": "MU",
       "rs_rating": 83.8
     },
     {
@@ -99,36 +99,36 @@
       "rs_rating": 83.1
     },
     {
-      "ticker": "MAR",
+      "ticker": "VRSK",
       "rs_rating": 82.4
     },
     {
-      "ticker": "MPWR",
+      "ticker": "COST",
       "rs_rating": 81.7
     },
     {
-      "ticker": "COST",
+      "ticker": "PAYX",
       "rs_rating": 81.0
     },
     {
-      "ticker": "VRSK",
+      "ticker": "MAR",
       "rs_rating": 80.3
     },
     {
-      "ticker": "SBUX",
+      "ticker": "CMCSA",
       "rs_rating": 79.6
     },
     {
-      "ticker": "NXPI",
+      "ticker": "KDP",
       "rs_rating": 78.9
     }
   ],
   "portfolio_rs": {
-    "VKTX": 34.6,
-    "MRVL": 54.7,
+    "VKTX": 35.3,
+    "MRVL": 53.3,
     "CRDO": 11.1,
-    "NBIS": 12.5,
-    "RDDT": 20.8,
+    "NBIS": 11.8,
+    "RDDT": 15.2,
     "VRT": 29.8
   }
 }

@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-31",
-  "quarter": "2026-Q4",
-  "q_start": "2026-10-01",
+  "date": "2027-01-01",
+  "quarter": "2027-Q1",
+  "q_start": "2027-01-01",
   "sectors": [
     {
-      "sector": "Consumer Staples",
-      "etf": "XLP",
-      "qtd": 10.78,
-      "week1": -0.31,
+      "sector": "Technology",
+      "etf": "XLK",
+      "qtd": null,
+      "week1": -2.6,
       "rank": 1,
-      "status": "과열"
-    },
-    {
-      "sector": "Real Estate",
-      "etf": "XLRE",
-      "qtd": 9.93,
-      "week1": -0.78,
-      "rank": 2,
-      "status": "강세"
-    },
-    {
-      "sector": "Utilities",
-      "etf": "XLU",
-      "qtd": 9.26,
-      "week1": -0.81,
-      "rank": 3,
-      "status": "강세"
-    },
-    {
-      "sector": "Healthcare",
-      "etf": "XLV",
-      "qtd": 9.16,
-      "week1": 0.52,
-      "rank": 4,
-      "status": "강세"
-    },
-    {
-      "sector": "Consumer Disc.",
-      "etf": "XLY",
-      "qtd": 8.4,
-      "week1": -0.6,
-      "rank": 5,
-      "status": "강세"
-    },
-    {
-      "sector": "Communication",
-      "etf": "XLC",
-      "qtd": 4.49,
-      "week1": -1.82,
-      "rank": 6,
-      "status": "강세"
+      "status": "중립"
     },
     {
       "sector": "Financials",
       "etf": "XLF",
-      "qtd": 4.09,
-      "week1": -0.16,
-      "rank": 7,
-      "status": "강세"
-    },
-    {
-      "sector": "Materials",
-      "etf": "XLB",
-      "qtd": 2.05,
-      "week1": -0.37,
-      "rank": 8,
+      "qtd": null,
+      "week1": -1.93,
+      "rank": 2,
       "status": "중립"
     },
     {
       "sector": "Energy",
       "etf": "XLE",
-      "qtd": 0.62,
-      "week1": 1.84,
-      "rank": 9,
+      "qtd": null,
+      "week1": 0.71,
+      "rank": 3,
+      "status": "중립"
+    },
+    {
+      "sector": "Healthcare",
+      "etf": "XLV",
+      "qtd": null,
+      "week1": -0.93,
+      "rank": 4,
       "status": "중립"
     },
     {
       "sector": "Industrials",
       "etf": "XLI",
-      "qtd": -0.12,
-      "week1": -0.4,
-      "rank": 10,
-      "status": "약세"
+      "qtd": null,
+      "week1": -2.52,
+      "rank": 5,
+      "status": "중립"
     },
     {
-      "sector": "Technology",
-      "etf": "XLK",
-      "qtd": -16.33,
-      "week1": -0.94,
+      "sector": "Communication",
+      "etf": "XLC",
+      "qtd": null,
+      "week1": -2.63,
+      "rank": 6,
+      "status": "중립"
+    },
+    {
+      "sector": "Consumer Disc.",
+      "etf": "XLY",
+      "qtd": null,
+      "week1": -1.42,
+      "rank": 7,
+      "status": "중립"
+    },
+    {
+      "sector": "Real Estate",
+      "etf": "XLRE",
+      "qtd": null,
+      "week1": -3.28,
+      "rank": 8,
+      "status": "중립"
+    },
+    {
+      "sector": "Utilities",
+      "etf": "XLU",
+      "qtd": null,
+      "week1": -2.31,
+      "rank": 9,
+      "status": "중립"
+    },
+    {
+      "sector": "Materials",
+      "etf": "XLB",
+      "qtd": null,
+      "week1": -1.9,
+      "rank": 10,
+      "status": "중립"
+    },
+    {
+      "sector": "Consumer Staples",
+      "etf": "XLP",
+      "qtd": null,
+      "week1": -1.58,
       "rank": 11,
-      "status": "약세"
+      "status": "중립"
     }
   ],
   "us_by_sector": {
@@ -98,72 +98,72 @@
         "ticker": "CSCO",
         "rs": 96.2,
         "canslim": 67,
-        "price": 137.38
+        "price": 134.31
       },
       {
         "ticker": "FTNT",
         "rs": 98.3,
         "canslim": 64,
-        "price": 214.82
-      },
-      {
-        "ticker": "SHOP",
-        "rs": 89.3,
-        "canslim": 64,
-        "price": 176.06
+        "price": 213.67
       },
       {
         "ticker": "ANET",
-        "rs": 95.5,
+        "rs": 94.8,
         "canslim": 61,
-        "price": 233.24
+        "price": 228.02
       },
       {
         "ticker": "PLTR",
-        "rs": 92.1,
+        "rs": 90.7,
         "canslim": 61,
-        "price": 212.92
+        "price": 210.54
       },
       {
         "ticker": "PANW",
         "rs": 99.0,
         "canslim": 58,
-        "price": 522.92
+        "price": 514.17
+      },
+      {
+        "ticker": "SHOP",
+        "rs": 87.9,
+        "canslim": 58,
+        "price": 172.11
       }
     ],
     "Healthcare": [
       {
         "ticker": "REGN",
-        "rs": 94.8,
+        "rs": 95.5,
         "canslim": 61,
-        "price": 1038.25
-      },
-      {
-        "ticker": "IDXX",
-        "rs": 90.7,
-        "canslim": 55,
-        "price": 726.3
+        "price": 1026.73
       },
       {
         "ticker": "AMGN",
+        "rs": 91.4,
+        "canslim": 55,
+        "price": 470.33
+      },
+      {
+        "ticker": "IDXX",
         "rs": 90.0,
         "canslim": 55,
-        "price": 472.89
+        "price": 721.82
       }
     ],
     "Consumer Cyclical": [
       {
         "ticker": "ABNB",
-        "rs": 87.9,
+        "rs": 85.8,
         "canslim": 55,
-        "price": 181.71
+        "price": 178.1
       }
     ]
   },
   "macro": {
     "phase": "RISK_OFF",
-    "vix": 16.82,
-    "yield10y": 5.06,
+    "vix": 17.69,
+    "yield10y": 5.2,
     "rec_sectors": [
       "Utilities",
       "Consumer Staples",
@@ -172,7 +172,7 @@
     ]
   },
   "geo_risk": {
-    "risk_score": 7.5,
+    "risk_score": 6.5,
     "risk_level": "HIGH",
     "market_bias": "RISK_OFF"
   }

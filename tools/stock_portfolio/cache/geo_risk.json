@@ -1,30 +1,32 @@
 {
-  "date": "2026-12-30",
-  "risk_score": 7.5,
+  "date": "2026-12-31",
+  "risk_score": 6.5,
   "risk_level": "HIGH",
   "market_bias": "RISK_OFF",
-  "high_risk_signals": 2,
-  "medium_risk_signals": 2,
+  "high_risk_signals": 1,
+  "medium_risk_signals": 3,
   "sector_impacts": {
     "Energy": "ELEVATED",
-    "Semiconductors": "WATCH",
-    "Defense": "ELEVATED"
+    "Defense": "ELEVATED",
+    "Consumer": "WATCH"
   },
   "top_risk_events": [
+    "How Tehran\u2019S Secret Plans, And A Critical Mistake, Reshaped The Iran War",
+    "Iran \u2018Ready For War,\u2019 Foreign Minister Says, As Trump Considers Renewed Strikes",
     "Award-Winning Australian Writer Denies Using A.I."
   ],
   "recommendation": "\uace0\uc704\ud5d8 \uad6d\uba74 (Energy, Defense \ube44\uc911 \ucd95\uc18c). \ud3ec\uc9c0\uc158 \ucd95\uc18c \ubc0f \ud604\uae08 \ube44\uc911 \ud655\ub300 \uad8c\uc7a5.",
   "hedge": {
-    "long_pct": 40,
-    "sqqq_pct": 15,
-    "cash_pct": 45,
-    "per_stock_pct": 8.0,
-    "action": "DEFENSIVE",
+    "long_pct": 60,
+    "sqqq_pct": 10,
+    "cash_pct": 30,
+    "per_stock_pct": 12.0,
+    "action": "MODERATE_HEDGE",
     "sqqq_active": true,
     "elevated_sectors": [
       "Energy",
       "Defense"
     ],
-    "reasoning": "Risk 7.5 \u2014 SQQQ 15% \ubc29\uc5b4 \ud3ec\uc9c0\uc158, \ud604\uae08 45% \uc720\uc9c0. [Energy, Defense ELEVATED]"
+    "reasoning": "Risk 6.5 \u2014 SQQQ 10% \uc911\ud615 \ud5e4\uc9c0, \ud604\uae08 30% \ubc29\uc5b4. [Energy, Defense ELEVATED]"
   }
 }

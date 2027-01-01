@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "indices": {
     "nasdaq": {
-      "price": 24729.82,
-      "change": -206.51,
-      "change_pct": -0.83,
+      "price": 24493.17,
+      "change": -236.65,
+      "change_pct": -0.96,
       "label": "나스닥종합",
       "region": "US"
     },
     "dow": {
-      "price": 49962.51,
-      "change": -493.43,
-      "change_pct": -0.98,
+      "price": 49520.78,
+      "change": -441.73,
+      "change_pct": -0.88,
       "label": "다우존스",
       "region": "US"
     },
     "sp500": {
-      "price": 7331.44,
-      "change": -61.96,
-      "change_pct": -0.84,
+      "price": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
       "label": "S&P500",
       "region": "US"
     },
@@ -44,28 +44,28 @@
       "region": "ASIA"
     },
     "shanghai": {
-      "price": 3586.23,
-      "change": 2.66,
-      "change_pct": 0.07,
+      "price": 3610.97,
+      "change": 27.4,
+      "change_pct": 0.76,
       "label": "상해종합",
       "region": "ASIA"
     },
     "shenzhen": {
-      "price": 10410.58,
-      "change": 86.4,
-      "change_pct": 0.84,
+      "price": 10497.77,
+      "change": 173.59,
+      "change_pct": 1.68,
       "label": "심천성분",
       "region": "ASIA"
     }
   },
   "breadth": {
     "total": 515,
-    "advancers": 71,
-    "decliners": 444,
-    "unchanged": 0,
-    "adv_pct": 13.8,
+    "advancers": 62,
+    "decliners": 451,
+    "unchanged": 2,
+    "adv_pct": 12.0,
     "coverage": 99.6,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "attempts": 1,
     "status": "ok",
     "universe": "S&P500+NASDAQ100"
@@ -73,19 +73,19 @@
   "macro": {
     "phase": "RISK_OFF",
     "m_score": 2,
-    "vix": 16.82,
+    "vix": 17.69,
     "volatility": "NORMAL",
-    "fear_greed": 44.4,
+    "fear_greed": 40.8,
     "fear_greed_rating": "fear",
-    "yield2y": 4.85,
-    "yield10y": 5.06,
-    "yield30y": 5.47,
+    "yield2y": 4.83,
+    "yield10y": 5.2,
+    "yield30y": 5.58,
     "rate_env": "HIGH",
     "dollar_trend": "FLAT",
     "market_trend": "BEAR",
-    "mfi": 45.8,
+    "mfi": 46.0,
     "mfi_signal": "중립"
   },
   "guru_insights": [],
-  "guru_date": "2026-12-31"
+  "guru_date": "2027-01-01"
 }

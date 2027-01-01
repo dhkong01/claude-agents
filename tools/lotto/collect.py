@@ -17,9 +17,21 @@ if HISTORY_PATH.exists():
     for r in prev.get("data", []):
         existing[r["draw"]] = r
 
-latest = requests.get(
-    "https://smok95.github.io/lotto/results/latest.json", timeout=10
-).json()["draw_no"]
+# GitHub Pages 배포가 며칠 밀릴 수 있음(1256회: 12/26 커밋, 12/31 배포 → 12/28 예측 누락).
+# 저장소 원본(raw)과 비교해 더 최신인 쪽을 사용.
+SOURCES = [
+    "https://smok95.github.io/lotto/results",
+    "https://raw.githubusercontent.com/smok95/lotto/main/results",
+]
+heads = []
+for url in SOURCES:
+    try:
+        heads.append((requests.get(f"{url}/latest.json", timeout=10).json()["draw_no"], url))
+    except Exception as e:
+        print(f"  원본 조회 실패 {url}: {e}")
+if not heads:
+    raise SystemExit("모든 당첨번호 원본 조회 실패")
+latest, BASE_URL = max(heads, key=lambda h: h[0])
 
 print(f"최신 회차: {latest}회 | 기존 보유: {len(existing)}회")
 
@@ -28,9 +40,7 @@ for n in range(latest, 0, -1):
     if n in existing:
         continue  # 이미 보유한 회차 스킵
     try:
-        d = requests.get(
-            f"https://smok95.github.io/lotto/results/{n}.json", timeout=10
-        ).json()
+        d = requests.get(f"{BASE_URL}/{n}.json", timeout=10).json()
         existing[n] = {
             "draw":    d["draw_no"],
             "date":    d["date"][:10],

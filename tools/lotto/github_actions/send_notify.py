@@ -164,7 +164,19 @@ from notify import send_message_detailed  # noqa: E402
 _HIST = ROOT / "tools/lotto/data/prediction_history.json"
 _ph_all = json.loads(_HIST.read_text(encoding="utf-8")) if _HIST.exists() else []
 _entry = next((e for e in _ph_all if e.get("draw") == draw), None)
-if _entry and _entry.get("sent_at") and os.environ.get("LOTTO_FORCE_SEND") != "1":
+# 다음 추첨 회차(1회 = 2002-12-07 토, 매주 20:45 KST 기준). 데이터 갱신이 늦으면
+# draw가 이미 추첨된 회차에 머묾 — 예전엔 "이미 발송됨"으로 조용히 생략돼 아무것도 안 왔음.
+from datetime import datetime, timedelta, timezone
+_KST = timezone(timedelta(hours=9))
+_upcoming = (datetime.now(_KST) - datetime(2002, 12, 7, 20, 45, tzinfo=_KST)).days // 7 + 2
+
+if draw < _upcoming and os.environ.get("LOTTO_FORCE_SEND") != "1":
+    _alert_ok, _alert_detail = send_message_detailed(
+        f"⚠️ 로또 {_upcoming}회 예측 지연\n당첨 데이터가 {draw - 1}회까지만 반영돼 "
+        f"새 예측을 만들지 못했습니다. 다음 자동 실행(월·수·금)에서 다시 시도합니다.")
+    print(f"::warning::당첨 데이터 지연 — 예측 {draw}회 < 다음 회차 {_upcoming}회 (알림 {_alert_detail})")
+    _notify_ok, _notify_detail = (None if _alert_ok else False), "stale"
+elif _entry and _entry.get("sent_at") and os.environ.get("LOTTO_FORCE_SEND") != "1":
     print(f"[notify] 로또 {draw}회는 이미 발송됨 ({_entry['sent_at']}) — 중복 발송 생략")
     _notify_ok, _notify_detail = None, "skipped"
 else:

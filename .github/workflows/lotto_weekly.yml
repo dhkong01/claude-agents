@@ -3,6 +3,7 @@ name: Lotto Weekly Prediction
 on:
   schedule:
     - cron: '0 3 * * 1'   # UTC 03:00 월요일 = KST 12:00 월요일 (토요일 당첨 smok95 반영 후)
+    - cron: '0 3 * * 3,5' # 수·금 재시도 — 월요일 누락 보완(이미 보낸 회차는 생략)
   workflow_dispatch:       # Actions 탭 > Run workflow 버튼으로 수동 실행 가능
 
 permissions:

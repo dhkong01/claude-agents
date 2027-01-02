@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "data": [
     {
       "ticker": "PANW",
@@ -12,14 +12,14 @@
       "channel_width_pct": 14.9
     },
     {
-      "ticker": "IDXX",
-      "current": 721.82,
-      "donchian_upper": 732.14,
-      "donchian_lower": 699.07,
+      "ticker": "PLTR",
+      "current": 210.54,
+      "donchian_upper": 212.92,
+      "donchian_lower": 182.96,
       "signal": "HOLD",
-      "dist_to_upper_pct": 1.4,
-      "dist_to_lower_pct": 3.2,
-      "channel_width_pct": 4.7
+      "dist_to_upper_pct": 1.1,
+      "dist_to_lower_pct": 13.1,
+      "channel_width_pct": 16.4
     },
     {
       "ticker": "FTNT",
@@ -32,14 +32,14 @@
       "channel_width_pct": 23.4
     },
     {
-      "ticker": "PLTR",
-      "current": 210.54,
-      "donchian_upper": 212.92,
-      "donchian_lower": 182.96,
+      "ticker": "CSCO",
+      "current": 134.31,
+      "donchian_upper": 137.38,
+      "donchian_lower": 120.15,
       "signal": "HOLD",
-      "dist_to_upper_pct": 1.1,
-      "dist_to_lower_pct": 13.1,
-      "channel_width_pct": 16.4
+      "dist_to_upper_pct": 2.3,
+      "dist_to_lower_pct": 10.5,
+      "channel_width_pct": 14.3
     },
     {
       "ticker": "ANET",
@@ -72,16 +72,6 @@
       "channel_width_pct": 15.7
     },
     {
-      "ticker": "CSCO",
-      "current": 134.31,
-      "donchian_upper": 137.38,
-      "donchian_lower": 120.15,
-      "signal": "HOLD",
-      "dist_to_upper_pct": 2.3,
-      "dist_to_lower_pct": 10.5,
-      "channel_width_pct": 14.3
-    },
-    {
       "ticker": "REGN",
       "current": 1026.73,
       "donchian_upper": 1060.48,
@@ -100,6 +90,16 @@
       "dist_to_upper_pct": 1.2,
       "dist_to_lower_pct": 4.1,
       "channel_width_pct": 5.5
+    },
+    {
+      "ticker": "APP",
+      "current": 493.24,
+      "donchian_upper": 505.65,
+      "donchian_lower": 448.21,
+      "signal": "HOLD",
+      "dist_to_upper_pct": 2.5,
+      "dist_to_lower_pct": 9.1,
+      "channel_width_pct": 12.8
     }
   ]
 }

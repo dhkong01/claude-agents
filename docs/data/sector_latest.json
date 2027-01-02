@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "quarter": "2027-Q1",
   "q_start": "2027-01-01",
   "sectors": [
@@ -96,25 +96,25 @@
     "Technology": [
       {
         "ticker": "CSCO",
-        "rs": 96.2,
+        "rs": 96.1,
         "canslim": 67,
         "price": 134.31
       },
       {
         "ticker": "FTNT",
         "rs": 98.3,
-        "canslim": 64,
+        "canslim": 61,
         "price": 213.67
       },
       {
         "ticker": "ANET",
-        "rs": 94.8,
+        "rs": 94.7,
         "canslim": 61,
         "price": 228.02
       },
       {
         "ticker": "PLTR",
-        "rs": 90.7,
+        "rs": 90.4,
         "canslim": 61,
         "price": 210.54
       },
@@ -126,7 +126,7 @@
       },
       {
         "ticker": "SHOP",
-        "rs": 87.9,
+        "rs": 87.5,
         "canslim": 58,
         "price": 172.11
       }
@@ -134,29 +134,31 @@
     "Healthcare": [
       {
         "ticker": "REGN",
-        "rs": 95.5,
+        "rs": 95.4,
         "canslim": 61,
         "price": 1026.73
       },
       {
         "ticker": "AMGN",
-        "rs": 91.4,
+        "rs": 91.1,
         "canslim": 55,
         "price": 470.33
-      },
-      {
-        "ticker": "IDXX",
-        "rs": 90.0,
-        "canslim": 55,
-        "price": 721.82
       }
     ],
     "Consumer Cyclical": [
       {
         "ticker": "ABNB",
-        "rs": 85.8,
+        "rs": 85.4,
         "canslim": 55,
         "price": 178.1
+      }
+    ],
+    "Consumer Defensive": [
+      {
+        "ticker": "COST",
+        "rs": 81.1,
+        "canslim": 55,
+        "price": 1051.37
       }
     ]
   },
@@ -172,7 +174,7 @@
     ]
   },
   "geo_risk": {
-    "risk_score": 6.5,
+    "risk_score": 10.0,
     "risk_level": "HIGH",
     "market_bias": "RISK_OFF"
   }

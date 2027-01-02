@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "indices": {
     "nasdaq": {
       "price": 24493.17,
@@ -75,7 +75,7 @@
     "m_score": 2,
     "vix": 17.69,
     "volatility": "NORMAL",
-    "fear_greed": 40.8,
+    "fear_greed": 40.7,
     "fear_greed_rating": "fear",
     "yield2y": 4.83,
     "yield10y": 5.2,

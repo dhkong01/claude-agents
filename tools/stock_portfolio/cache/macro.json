@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "phase": "RISK_OFF",
   "m_score": 2,
   "signals": {
@@ -11,7 +11,7 @@
     "rate_env": "HIGH",
     "yield30y": 5.58,
     "yield2y": 4.83,
-    "fear_greed_score": 40.8,
+    "fear_greed_score": 40.7,
     "fear_greed_rating": "fear",
     "dollar_trend": "FLAT"
   },

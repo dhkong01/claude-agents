@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "rs90_count": 14,
+  "date": "2027-01-01",
+  "rs90_count": 13,
   "stocks": [
     {
       "ticker": "PANW",
@@ -16,111 +16,111 @@
     },
     {
       "ticker": "CRWD",
-      "rs_rating": 96.9
+      "rs_rating": 96.8
     },
     {
       "ticker": "CSCO",
-      "rs_rating": 96.2
+      "rs_rating": 96.1
     },
     {
       "ticker": "REGN",
-      "rs_rating": 95.5
+      "rs_rating": 95.4
     },
     {
       "ticker": "ANET",
-      "rs_rating": 94.8
+      "rs_rating": 94.7
     },
     {
       "ticker": "ADP",
-      "rs_rating": 94.2
+      "rs_rating": 94.0
     },
     {
       "ticker": "APP",
-      "rs_rating": 93.5
+      "rs_rating": 93.3
     },
     {
       "ticker": "INSM",
-      "rs_rating": 92.8
+      "rs_rating": 92.5
     },
     {
       "ticker": "AMD",
-      "rs_rating": 92.1
+      "rs_rating": 91.8
     },
     {
       "ticker": "AMGN",
-      "rs_rating": 91.4
+      "rs_rating": 91.1
     },
     {
       "ticker": "PLTR",
-      "rs_rating": 90.7
+      "rs_rating": 90.4
     },
     {
       "ticker": "IDXX",
-      "rs_rating": 90.0
+      "rs_rating": 89.7
     },
     {
       "ticker": "TLN",
-      "rs_rating": 89.3
+      "rs_rating": 89.0
     },
     {
       "ticker": "CHTR",
-      "rs_rating": 88.6
+      "rs_rating": 88.2
     },
     {
       "ticker": "SHOP",
-      "rs_rating": 87.9
+      "rs_rating": 87.5
     },
     {
       "ticker": "GILD",
-      "rs_rating": 87.2
+      "rs_rating": 86.8
     },
     {
       "ticker": "CTAS",
-      "rs_rating": 86.5
+      "rs_rating": 86.1
     },
     {
       "ticker": "ABNB",
-      "rs_rating": 85.8
+      "rs_rating": 85.4
     },
     {
       "ticker": "ROP",
-      "rs_rating": 85.2
+      "rs_rating": 84.7
     },
     {
       "ticker": "TXN",
-      "rs_rating": 84.5
+      "rs_rating": 83.9
     },
     {
       "ticker": "MU",
-      "rs_rating": 83.8
+      "rs_rating": 83.2
     },
     {
       "ticker": "CCEP",
-      "rs_rating": 83.1
+      "rs_rating": 82.5
     },
     {
       "ticker": "VRSK",
-      "rs_rating": 82.4
+      "rs_rating": 81.8
     },
     {
       "ticker": "COST",
-      "rs_rating": 81.7
+      "rs_rating": 81.1
     },
     {
       "ticker": "PAYX",
-      "rs_rating": 81.0
-    },
-    {
-      "ticker": "MAR",
       "rs_rating": 80.3
     },
     {
-      "ticker": "CMCSA",
+      "ticker": "MAR",
       "rs_rating": 79.6
     },
     {
-      "ticker": "KDP",
+      "ticker": "CMCSA",
       "rs_rating": 78.9
+    },
+    {
+      "ticker": "KDP",
+      "rs_rating": 78.2
     }
   ]
 }

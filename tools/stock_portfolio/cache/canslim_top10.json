@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "analyzed": 138,
   "top10": [
     {
@@ -18,16 +18,16 @@
       "industry": "Communication Equipment",
       "market_cap": 529510203392,
       "price": 134.31,
-      "rs_rating": 96.2
+      "rs_rating": 96.1
     },
     {
       "ticker": "FTNT",
-      "canslim_score": 64,
+      "canslim_score": 61,
       "scores": {
         "C": 10,
         "A": 10,
         "N": 10,
-        "S": 7,
+        "S": 4,
         "L": 10,
         "I": 10,
         "M": 7
@@ -54,7 +54,7 @@
       "industry": "Biotechnology",
       "market_cap": 106213015552,
       "price": 1026.73,
-      "rs_rating": 95.5
+      "rs_rating": 95.4
     },
     {
       "ticker": "ANET",
@@ -72,7 +72,7 @@
       "industry": "Computer Hardware",
       "market_cap": 288081018880,
       "price": 228.02,
-      "rs_rating": 94.8
+      "rs_rating": 94.7
     },
     {
       "ticker": "PLTR",
@@ -90,7 +90,7 @@
       "industry": "Software - Infrastructure",
       "market_cap": 507295596544,
       "price": 210.54,
-      "rs_rating": 90.7
+      "rs_rating": 90.4
     },
     {
       "ticker": "PANW",
@@ -126,7 +126,7 @@
       "industry": "Software - Application",
       "market_cap": 221423304704,
       "price": 172.11,
-      "rs_rating": 87.9
+      "rs_rating": 87.5
     },
     {
       "ticker": "AMGN",
@@ -144,25 +144,7 @@
       "industry": "Drug Manufacturers - General",
       "market_cap": 254406885376,
       "price": 470.33,
-      "rs_rating": 91.4
-    },
-    {
-      "ticker": "IDXX",
-      "canslim_score": 55,
-      "scores": {
-        "C": 7,
-        "A": 7,
-        "N": 10,
-        "S": 4,
-        "L": 10,
-        "I": 10,
-        "M": 7
-      },
-      "sector": "Healthcare",
-      "industry": "Diagnostics & Research",
-      "market_cap": 56869502976,
-      "price": 721.82,
-      "rs_rating": 90.0
+      "rs_rating": 91.1
     },
     {
       "ticker": "ABNB",
@@ -180,7 +162,25 @@
       "industry": "Travel Services",
       "market_cap": 106279788544,
       "price": 178.1,
-      "rs_rating": 85.8
+      "rs_rating": 85.4
+    },
+    {
+      "ticker": "COST",
+      "canslim_score": 55,
+      "scores": {
+        "C": 10,
+        "A": 10,
+        "N": 7,
+        "S": 4,
+        "L": 7,
+        "I": 10,
+        "M": 7
+      },
+      "sector": "Consumer Defensive",
+      "industry": "Discount Stores",
+      "market_cap": 466569887744,
+      "price": 1051.37,
+      "rs_rating": 81.1
     }
   ]
 }

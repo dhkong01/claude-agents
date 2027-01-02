@@ -131,8 +131,6 @@ jobs:
 
       - name: PWA 데이터 내보내기
         if: steps.guard.outputs.skip != 'true'
-        env:
-          PORTFOLIO_JSON: ${{ secrets.PORTFOLIO_JSON }}
         run: |
           cd tools/stock_portfolio
           python export_pwa_data.py

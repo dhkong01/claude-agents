@@ -92,87 +92,7 @@ def export_canslim() -> bool:
 
 
 def export_portfolio(today: str) -> bool:
-    """
-    포트폴리오 현재 가격 조회 후 JSON 생성
-    PORTFOLIO_JSON 환경변수 또는 my_portfolio.json 사용
-    """
-    import urllib.request
-
-    # 포트폴리오 로드
-    raw_env = os.environ.get("PORTFOLIO_JSON", "")
-    if raw_env:
-        try:
-            pf_raw = json.loads(raw_env)
-        except Exception:
-            pf_raw = {}
-    else:
-        pf_file = BASE_DIR / "my_portfolio.json"
-        pf_raw  = _read(pf_file) or {}
-
-    holdings_raw = pf_raw.get("holdings", [])
-    total_cost   = pf_raw.get("total_cost", 0)
-    next_rb      = pf_raw.get("next_rebalance", "")
-
-    if not holdings_raw:
-        print("[export] 포트폴리오 데이터 없음", file=sys.stderr)
-        return False
-
-    # yfinance로 현재가 조회
-    try:
-        import yfinance as yf
-        tickers = [h.get("ticker") or h.get("t") for h in holdings_raw]
-        prices  = {}
-        data    = yf.download(tickers, period="1d", progress=False, auto_adjust=True, session=YF_SESSION)
-        if "Close" in data:
-            for t in tickers:
-                try:
-                    prices[t] = float(data["Close"][t].dropna().iloc[-1])
-                except Exception:
-                    prices[t] = 0.0
-        else:
-            for t in tickers:
-                try:
-                    prices[t] = float(data["Close"].dropna().iloc[-1])
-                except Exception:
-                    prices[t] = 0.0
-    except Exception as e:
-        print(f"[export] 가격 조회 실패: {e}", file=sys.stderr)
-        prices = {}
-
-    holdings_out = []
-    for h in holdings_raw:
-        ticker = h.get("ticker") or h.get("t", "?")
-        shares = h.get("shares") or h.get("sh", 0)
-        ac     = h.get("avg_cost") or h.get("ac", 0)
-        price  = prices.get(ticker, 0)
-        value  = price * shares
-        cost   = ac * shares
-        holdings_out.append({
-            "ticker": ticker,
-            "shares": shares,
-            "avg_cost": round(ac, 4),
-            "price":   round(price, 2),
-            "value":   round(value, 2),
-            "cost":    round(cost, 2),
-        })
-
-    # total_cost 가 0이면 개별 cost 합산으로 계산
-    if not total_cost:
-        total_cost = round(sum(h["cost"] for h in holdings_out), 2)
-
-    # next_rebalance 기본값
-    if not next_rb:
-        next_rb = "2026-08-21"
-
-    out_data = {
-        "date":           today,
-        "total_cost":     total_cost,
-        "next_rebalance": next_rb,
-        "holdings":       holdings_out,
-    }
-    out = DOCS_DATA / "portfolio_latest.json"
-    out.write_text(json.dumps(out_data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[export] portfolio_latest.json → {out}")
+    """보유 정보는 공개 웹에 내보내지 않는다 (대시보드는 브라우저에 저장한 값을 사용)."""
     return True
 
 
@@ -198,12 +118,6 @@ def export_rs(top_n: int = 30) -> bool:
         "rs90_count": data.get("rs90_count", len(stocks)),
         "stocks":    stocks[:top_n],
     }
-
-    # 유저 포트폴리오 RS 보완 (RS<90 종목도 포함)
-    user_rs_file = CACHE_DIR / "user_portfolio_rs.json"
-    if user_rs_file.exists():
-        user_rs = _read(user_rs_file) or {}
-        out_data["portfolio_rs"] = user_rs.get("ratings", {})
 
     out.write_text(json.dumps(out_data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[export] rs_top30.json → {out} ({len(out_data['stocks'])}종목)")

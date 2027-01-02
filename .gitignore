@@ -132,3 +132,10 @@ docs/data/mr/
 docs/data/cycle_qqq.json
 /market-data/
 docs/data/sentiment.json
+
+# 개인 보유 정보·자동매매 (공개 저장소에 올리지 않는다)
+tools/auto_trader/
+tools/stock_portfolio/my_portfolio.json
+tools/stock_portfolio/cache/user_portfolio_rs.json
+docs/data/portfolio_latest.json
+latest_report.txt

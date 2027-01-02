@@ -28,23 +28,13 @@ def _load_portfolio():
             return data
         except Exception:
             pass
-    return {
-        "holdings": [
-            {'t':'VKTX', 'sh':350, 'ac':33.48},
-            {'t':'MRVL', 'sh':120, 'ac':236.6},
-            {'t':'CRDO', 'sh':100, 'ac':250},
-            {'t':'NBIS', 'sh':100, 'ac':225.85},
-            {'t':'RDDT', 'sh':50,  'ac':200},
-            {'t':'VRT',  'sh':50,  'ac':300},
-        ],
-        "next_rebalance": "2026-08-21",
-        "total_cost": 112695
-    }
+    # 보유 정보는 코드에 적지 않는다
+    raise SystemExit("PORTFOLIO_JSON Secret 이 없거나 형식이 잘못됐습니다")
 
 _pf        = _load_portfolio()
 PF         = _pf["holdings"]
 NEXT_RB    = _pf.get("next_rebalance", "2026-08-21")
-TOTAL_COST = _pf.get("total_cost", 152607)
+TOTAL_COST = _pf.get("total_cost") or sum(h["sh"] * h["ac"] for h in PF)
 
 # 나스닥100 대표 종목 집합 (msg4 필터용)
 NDX100_SET = {
@@ -161,7 +151,7 @@ def fetch_closes():
                 pass
         if price:
             closes.loc[latest_idx, t] = price
-            print(f"  {t} = {price:.2f}")
+            pass  # 종목은 공개 로그에 남기지 않는다
 
     return closes
 
@@ -307,45 +297,6 @@ def build_messages(closes):
     return [msg1, msg2, msg3, msg4, msg5]
 
 
-# ── Git 커밋 (충돌 안전) ──────────────────────────────────────
-def git_push(full_text):
-    KST      = timezone(timedelta(hours=9))
-    kst_date = datetime.now(KST).strftime('%Y-%m-%d')
-    path     = 'latest_report.txt'
-
-    try:
-        with open(path, 'w', encoding='utf-8') as f:
-            f.write(full_text)
-
-        subprocess.run(['git','config','user.email','github-actions@github.com'])
-        subprocess.run(['git','config','user.name', 'github-actions'])
-        subprocess.run(['git','add', path])
-
-        diff = subprocess.run(['git','diff','--cached','--quiet'])
-        if diff.returncode == 0:
-            print("[Git] 변경 없음 — 커밋 스킵")
-            return
-
-        subprocess.run(['git','commit','-m', f'report: {kst_date}'])
-
-        # push — trend_rebalancing 충돌 대비 최대 3회 재시도
-        for attempt in range(3):
-            r = subprocess.run(['git','push'])
-            if r.returncode == 0:
-                print(f"[Git] 커밋 완료 (시도 {attempt+1})")
-                return
-            print(f"[Git] push 실패(시도 {attempt+1}), rebase 후 재시도...")
-            subprocess.run(['git','pull','--rebase','--autostash'])
-        # 카카오 발송은 이미 완료됐지만, latest_report.txt 커밋 반영 실패는
-        # 조용히 넘기지 않고 워크플로 실패로 표면화해 알림이 뜨도록 한다.
-        raise RuntimeError("git push 3회 모두 실패 — latest_report.txt가 원격에 반영되지 않음")
-
-    except RuntimeError:
-        raise
-    except Exception as e:
-        print(f"[Git] 예외 발생 (무시): {e}")
-
-
 # ── 메인 ──────────────────────────────────────────────────────
 if __name__ == '__main__':
     try:
@@ -355,11 +306,6 @@ if __name__ == '__main__':
         closes      = fetch_closes()
         messages    = build_messages(closes)
         full_text   = '\n\n'.join(messages)
-
-        print("\n===== REPORT =====")
-        for msg in messages:
-            print(msg)
-            print()
 
         print("[알림 전송] Telegram 우선 / Kakao 폴백")
         sent_ok      = 0
@@ -380,7 +326,6 @@ if __name__ == '__main__':
         elif sent_ok < len(messages):
             print(f"[알림] 일부 전송 실패: {sent_ok}/{len(messages)}건 성공", file=sys.stderr)
 
-        git_push(full_text)
         print("[완료]")
 
     except Exception as e:

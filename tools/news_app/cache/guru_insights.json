@@ -1,4 +1,17 @@
 {
-  "date": "2027-01-01",
-  "insights": []
+  "date": "2027-01-02",
+  "insights": [
+    {
+      "name": "Warren Buffett",
+      "insight": "워런 버핏의 재산 증식 방식과 관련된 투자 철학을 조명하는 내용의 기사입니다.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+    },
+    {
+      "name": "Warren Buffett",
+      "insight": "워런 버핏이 생애 마지막 시기에 죽음을 마주하는 법을 어떻게 배웠는지 다룬 기사입니다.",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnFQMUNFTTZQWkx1cEhZaWJqZ1I5M3hkX05ZbDNaLTdLdlZsUWdRbmxZQklGaVg0SVBqQU5Vd2RRY0dlTTk1RGN2dWdoSThyZ2N1M3RHNWo3czAyVFZDS2ZMVXh4bS1WVzc1aVRqRHhOakhVaHAyVkxVM1hiMkdQc3hHS1ZRdWxHdDNOcEhveWExQmZtY1JiNkJQYkdUdw?oc=5"
+    }
+  ]
 }
